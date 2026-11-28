@@ -17,7 +17,7 @@
  },
  "clanLevel": 19,
  "clanPoints": 91100,
- "clanBuilderBasePoints": 34433,
+ "clanBuilderBasePoints": 34432,
  "clanCapitalPoints": 2597,
  "capitalLeague": {
   "id": 85000012,
@@ -117,7 +117,7 @@
    "builderBaseTrophies": 4186,
    "clanRank": 2,
    "previousClanRank": 2,
-   "donations": 1869,
+   "donations": 1958,
    "donationsReceived": 867,
    "playerHouse": {
     "elements": [
@@ -202,7 +202,7 @@
    "name": "Nemo",
    "role": "member",
    "townHallLevel": 18,
-   "expLevel": 193,
+   "expLevel": 194,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -325,7 +325,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png"
     }
    },
-   "trophies": 143,
+   "trophies": 225,
    "builderBaseTrophies": 3068,
    "clanRank": 6,
    "previousClanRank": 6,
@@ -485,12 +485,12 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/g7m9aF8YoYj9b0olPsyT4eUIxyYEmkqr53wYxWmzpE4.png"
     }
    },
-   "trophies": 379,
+   "trophies": 421,
    "builderBaseTrophies": 3499,
    "clanRank": 9,
    "previousClanRank": 9,
    "donations": 724,
-   "donationsReceived": 3663,
+   "donationsReceived": 3845,
    "playerHouse": {
     "elements": [
      {
@@ -750,7 +750,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
     }
    },
-   "trophies": 118,
+   "trophies": 130,
    "builderBaseTrophies": 3331,
    "clanRank": 14,
    "previousClanRank": 14,
@@ -1068,7 +1068,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/iTWXPUUFQy0uEb7NDpMTyzGMFOJvlC4SLAqlHYgC8do.png"
     }
    },
-   "trophies": 563,
+   "trophies": 583,
    "builderBaseTrophies": 4711,
    "clanRank": 20,
    "previousClanRank": 20,
@@ -1688,7 +1688,7 @@
    "name": "Pizza-Bär",
    "role": "member",
    "townHallLevel": 14,
-   "expLevel": 144,
+   "expLevel": 145,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1709,7 +1709,7 @@
    "builderBaseTrophies": 2814,
    "clanRank": 32,
    "previousClanRank": 32,
-   "donations": 211,
+   "donations": 215,
    "donationsReceived": 135,
    "playerHouse": {
     "elements": [
@@ -1759,14 +1759,14 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 1709,
+   "builderBaseTrophies": 1670,
    "clanRank": 33,
    "previousClanRank": 33,
    "donations": 0,
    "donationsReceived": 0,
    "builderBaseLeague": {
-    "id": 44000017,
-    "name": "Copper League III"
+    "id": 44000016,
+    "name": "Copper League IV"
    }
   },
   {
@@ -2061,7 +2061,7 @@
    "builderBaseTrophies": 4195,
    "clanRank": 39,
    "previousClanRank": 39,
-   "donations": 484,
+   "donations": 573,
    "donationsReceived": 0,
    "playerHouse": {
     "elements": [
