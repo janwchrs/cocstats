@@ -2,10 +2,10 @@
  "state": "ongoing",
  "startTime": "20261127T070000.000Z",
  "endTime": "20261130T070000.000Z",
- "capitalTotalLoot": 314458,
+ "capitalTotalLoot": 340219,
  "raidsCompleted": 3,
- "totalAttacks": 76,
- "enemyDistrictsDestroyed": 27,
+ "totalAttacks": 83,
+ "enemyDistrictsDestroyed": 30,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
@@ -82,6 +82,14 @@
    "capitalResourcesLooted": 33768
   },
   {
+   "tag": "#GY80CUJPP",
+   "name": "boss",
+   "attacks": 1,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 2676
+  },
+  {
    "tag": "#GJPY9CYC",
    "name": "jv2703",
    "attacks": 6,
@@ -112,6 +120,14 @@
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 11936
+  },
+  {
+   "tag": "#Q9PGY90L8",
+   "name": "Louis",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 23085
   },
   {
    "tag": "#G9VRCRULP",
@@ -1090,9 +1106,9 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/CA8ZWoWZJHELBBqCiwgITL7uJreCcSB_HZvyZkkN0Go.png"
     }
    },
-   "attackCount": 2,
+   "attackCount": 9,
    "districtCount": 9,
-   "districtsDestroyed": 0,
+   "districtsDestroyed": 3,
    "districts": [
     {
      "id": 70000000,
@@ -1152,29 +1168,89 @@
      "id": 70000006,
      "name": "Golem Quarry",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11616,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#GY80CUJPP",
+        "name": "boss"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#Q9PGY90L8",
+        "name": "Louis"
+       },
+       "destructionPercent": 80,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#Q9PGY90L8",
+        "name": "Louis"
+       },
+       "destructionPercent": 40,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000007,
      "name": "Skeleton Park",
      "districtHallLevel": 4,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 12179,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#Q9PGY90L8",
+        "name": "Louis"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#Q9PGY90L8",
+        "name": "Louis"
+       },
+       "destructionPercent": 98,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#Q9PGY90L8",
+        "name": "Louis"
+       },
+       "destructionPercent": 36,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000008,
      "name": "Goblin Mines",
      "districtHallLevel": 4,
-     "destructionPercent": 87,
-     "stars": 2,
-     "attackCount": 2,
-     "totalLooted": 10160,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 12126,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#Q9PGY90L8",
+        "name": "Louis"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
       {
        "attacker": {
         "tag": "#PLGQUCGLJ",
@@ -1429,6 +1505,140 @@
         "name": "francesco ☠️"
        },
        "destructionPercent": 33,
+       "stars": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "attacker": {
+    "tag": "#9CJ2J8GG",
+    "name": "ground n pound",
+    "level": 29,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/mCKBpYGbGOEUrfYTI48Q_twXSvIAEoULghrqJf_l77w.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/mCKBpYGbGOEUrfYTI48Q_twXSvIAEoULghrqJf_l77w.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/mCKBpYGbGOEUrfYTI48Q_twXSvIAEoULghrqJf_l77w.png"
+    }
+   },
+   "attackCount": 4,
+   "districtCount": 9,
+   "districtsDestroyed": 0,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 10,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000003,
+     "name": "Balloon Lagoon",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000004,
+     "name": "Builder's Workshop",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000005,
+     "name": "Dragon Cliffs",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000006,
+     "name": "Golem Quarry",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000007,
+     "name": "Skeleton Park",
+     "districtHallLevel": 4,
+     "destructionPercent": 82,
+     "stars": 2,
+     "attackCount": 2,
+     "totalLooted": 8270,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#8QJR29P0G",
+        "name": "Sniper"
+       },
+       "destructionPercent": 82,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#8QJR29P0G",
+        "name": "Sniper"
+       },
+       "destructionPercent": 53,
+       "stars": 1
+      }
+     ]
+    },
+    {
+     "id": 70000008,
+     "name": "Goblin Mines",
+     "districtHallLevel": 4,
+     "destructionPercent": 99,
+     "stars": 2,
+     "attackCount": 2,
+     "totalLooted": 11140,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#8QJR29P0G",
+        "name": "Sniper"
+       },
+       "destructionPercent": 99,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#8QJR29P0G",
+        "name": "Sniper"
+       },
+       "destructionPercent": 35,
        "stars": 0
       }
      ]

@@ -117,7 +117,7 @@
    "builderBaseTrophies": 4186,
    "clanRank": 2,
    "previousClanRank": 2,
-   "donations": 1958,
+   "donations": 1962,
    "donationsReceived": 867,
    "playerHouse": {
     "elements": [
@@ -485,12 +485,12 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/g7m9aF8YoYj9b0olPsyT4eUIxyYEmkqr53wYxWmzpE4.png"
     }
    },
-   "trophies": 421,
+   "trophies": 438,
    "builderBaseTrophies": 3499,
    "clanRank": 9,
    "previousClanRank": 9,
    "donations": 724,
-   "donationsReceived": 3845,
+   "donationsReceived": 3904,
    "playerHouse": {
     "elements": [
      {
@@ -676,59 +676,6 @@
    }
   },
   {
-   "tag": "#8J9C892VR",
-   "name": "Hydracor",
-   "role": "admin",
-   "townHallLevel": 18,
-   "expLevel": 232,
-   "league": {
-    "id": 29000000,
-    "name": "Unranked",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-    }
-   },
-   "leagueTier": {
-    "id": 105000027,
-    "name": "Titan League 27",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leaguetiers/125/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png",
-     "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
-    }
-   },
-   "trophies": 170,
-   "builderBaseTrophies": 3331,
-   "clanRank": 13,
-   "previousClanRank": 14,
-   "donations": 1092,
-   "donationsReceived": 208,
-   "playerHouse": {
-    "elements": [
-     {
-      "type": "ground",
-      "id": 82000086
-     },
-     {
-      "type": "walls",
-      "id": 82000049
-     },
-     {
-      "type": "roof",
-      "id": 82000031
-     },
-     {
-      "type": "decoration",
-      "id": 82000061
-     }
-    ]
-   },
-   "builderBaseLeague": {
-    "id": 44000026,
-    "name": "Steel League III"
-   }
-  },
-  {
    "tag": "#G0CG8LQUP",
    "name": "Ranya",
    "role": "coLeader",
@@ -750,9 +697,9 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
     }
    },
-   "trophies": 152,
+   "trophies": 222,
    "builderBaseTrophies": 3705,
-   "clanRank": 14,
+   "clanRank": 13,
    "previousClanRank": 13,
    "donations": 118,
    "donationsReceived": 0,
@@ -779,6 +726,59 @@
    "builderBaseLeague": {
     "id": 44000028,
     "name": "Steel League I"
+   }
+  },
+  {
+   "tag": "#8J9C892VR",
+   "name": "Hydracor",
+   "role": "admin",
+   "townHallLevel": 18,
+   "expLevel": 232,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000027,
+    "name": "Titan League 27",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
+    }
+   },
+   "trophies": 170,
+   "builderBaseTrophies": 3331,
+   "clanRank": 14,
+   "previousClanRank": 14,
+   "donations": 1092,
+   "donationsReceived": 208,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000086
+     },
+     {
+      "type": "walls",
+      "id": 82000049
+     },
+     {
+      "type": "roof",
+      "id": 82000031
+     },
+     {
+      "type": "decoration",
+      "id": 82000061
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000026,
+    "name": "Steel League III"
    }
   },
   {
@@ -860,7 +860,7 @@
    "builderBaseTrophies": 3090,
    "clanRank": 16,
    "previousClanRank": 16,
-   "donations": 917,
+   "donations": 972,
    "donationsReceived": 0,
    "playerHouse": {
     "elements": [
@@ -1281,7 +1281,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/uizNRh8glQZuAbLdCa-EQSf3oJnge3nqoXHjtQ6O8pw.png"
     }
    },
-   "trophies": 33,
+   "trophies": 43,
    "builderBaseTrophies": 1701,
    "clanRank": 24,
    "previousClanRank": 24,
@@ -2359,7 +2359,7 @@
    "name": "PizzaMine1134",
    "role": "member",
    "townHallLevel": 16,
-   "expLevel": 125,
+   "expLevel": 126,
    "league": {
     "id": 29000000,
     "name": "Unranked",

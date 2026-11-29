@@ -957,7 +957,7 @@
   },
   {
    "name": "Ruin Witch",
-   "level": 1,
+   "level": 2,
    "maxLevel": 5,
    "village": "home"
   },
@@ -969,7 +969,7 @@
   },
   {
    "name": "Druid",
-   "level": 2,
+   "level": 3,
    "maxLevel": 7,
    "village": "home"
   },

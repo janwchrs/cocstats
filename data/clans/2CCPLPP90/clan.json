@@ -16,8 +16,8 @@
   "medium": "https://api-assets.clashofclans.com/badges/200/1Pd-huhZl7FMT9QEGOmKkkB8SNHTLVxmchRuD49lgCE.png"
  },
  "clanLevel": 3,
- "clanPoints": 38050,
- "clanBuilderBasePoints": 23887,
+ "clanPoints": 36250,
+ "clanBuilderBasePoints": 23390,
  "clanCapitalPoints": 425,
  "capitalLeague": {
   "id": 85000002,
@@ -34,12 +34,12 @@
   "id": 48000011,
   "name": "Crystal League II"
  },
- "members": 24,
+ "members": 23,
  "memberList": [
   {
    "tag": "#LGR9CGL90",
    "name": "Shish@ndo",
-   "role": "coLeader",
+   "role": "leader",
    "townHallLevel": 18,
    "expLevel": 188,
    "league": {
@@ -111,7 +111,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png"
     }
    },
-   "trophies": 565,
+   "trophies": 581,
    "builderBaseTrophies": 4626,
    "clanRank": 2,
    "previousClanRank": 2,
@@ -164,7 +164,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/g7m9aF8YoYj9b0olPsyT4eUIxyYEmkqr53wYxWmzpE4.png"
     }
    },
-   "trophies": 459,
+   "trophies": 468,
    "builderBaseTrophies": 3000,
    "clanRank": 3,
    "previousClanRank": 3,
@@ -306,7 +306,7 @@
    "name": "x man seabo",
    "role": "member",
    "townHallLevel": 18,
-   "expLevel": 185,
+   "expLevel": 186,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -673,64 +673,11 @@
    }
   },
   {
-   "tag": "#YGGUGY0QV",
-   "name": "xTheDenny",
-   "role": "leader",
-   "townHallLevel": 14,
-   "expLevel": 140,
-   "league": {
-    "id": 29000000,
-    "name": "Unranked",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-    }
-   },
-   "leagueTier": {
-    "id": 105000018,
-    "name": "Witch League 18",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leaguetiers/125/GeLamlTvRYNnZp5lEW64pyaORN30rCdrxTjU7oJoTN8.png",
-     "large": "https://api-assets.clashofclans.com/leaguetiers/326/GeLamlTvRYNnZp5lEW64pyaORN30rCdrxTjU7oJoTN8.png"
-    }
-   },
-   "trophies": 302,
-   "builderBaseTrophies": 2751,
-   "clanRank": 13,
-   "previousClanRank": 13,
-   "donations": 656,
-   "donationsReceived": 77,
-   "playerHouse": {
-    "elements": [
-     {
-      "type": "ground",
-      "id": 82000002
-     },
-     {
-      "type": "walls",
-      "id": 82000049
-     },
-     {
-      "type": "roof",
-      "id": 82000085
-     },
-     {
-      "type": "decoration",
-      "id": 82000064
-     }
-    ]
-   },
-   "builderBaseLeague": {
-    "id": 44000023,
-    "name": "Iron League III"
-   }
-  },
-  {
    "tag": "#RYCJ9QCC9",
    "name": "DonJaw",
    "role": "member",
    "townHallLevel": 8,
-   "expLevel": 36,
+   "expLevel": 37,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -748,8 +695,8 @@
     }
    },
    "trophies": 240,
-   "builderBaseTrophies": 1311,
-   "clanRank": 14,
+   "builderBaseTrophies": 1388,
+   "clanRank": 13,
    "previousClanRank": 14,
    "donations": 0,
    "donationsReceived": 40,
@@ -802,7 +749,7 @@
    },
    "trophies": 11,
    "builderBaseTrophies": 738,
-   "clanRank": 15,
+   "clanRank": 14,
    "previousClanRank": 15,
    "donations": 6,
    "donationsReceived": 0,
@@ -855,7 +802,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 2372,
-   "clanRank": 16,
+   "clanRank": 15,
    "previousClanRank": 16,
    "donations": 0,
    "donationsReceived": 0,
@@ -908,7 +855,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 1329,
-   "clanRank": 17,
+   "clanRank": 16,
    "previousClanRank": 17,
    "donations": 32,
    "donationsReceived": 50,
@@ -961,7 +908,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 2902,
-   "clanRank": 18,
+   "clanRank": 17,
    "previousClanRank": 18,
    "donations": 0,
    "donationsReceived": 184,
@@ -1014,7 +961,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 4174,
-   "clanRank": 19,
+   "clanRank": 18,
    "previousClanRank": 19,
    "donations": 239,
    "donationsReceived": 0,
@@ -1067,7 +1014,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 40,
-   "clanRank": 20,
+   "clanRank": 19,
    "previousClanRank": 20,
    "donations": 47,
    "donationsReceived": 0,
@@ -1120,7 +1067,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 2851,
-   "clanRank": 21,
+   "clanRank": 20,
    "previousClanRank": 21,
    "donations": 57,
    "donationsReceived": 0,
@@ -1153,7 +1100,7 @@
    "tag": "#VVC2GCCC",
    "name": "jojo",
    "role": "member",
-   "townHallLevel": 18,
+   "townHallLevel": 19,
    "expLevel": 247,
    "league": {
     "id": 29000000,
@@ -1173,7 +1120,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 1606,
-   "clanRank": 22,
+   "clanRank": 21,
    "previousClanRank": 22,
    "donations": 100,
    "donationsReceived": 238,
@@ -1206,7 +1153,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 2063,
-   "clanRank": 23,
+   "clanRank": 22,
    "previousClanRank": 23,
    "donations": 0,
    "donationsReceived": 0,
@@ -1259,7 +1206,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 2407,
-   "clanRank": 24,
+   "clanRank": 23,
    "previousClanRank": 24,
    "donations": 0,
    "donationsReceived": 248,
