@@ -2,10 +2,10 @@
  "state": "ongoing",
  "startTime": "20261127T070000.000Z",
  "endTime": "20261130T070000.000Z",
- "capitalTotalLoot": 290232,
- "raidsCompleted": 2,
- "totalAttacks": 68,
- "enemyDistrictsDestroyed": 26,
+ "capitalTotalLoot": 314458,
+ "raidsCompleted": 3,
+ "totalAttacks": 76,
+ "enemyDistrictsDestroyed": 27,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
@@ -66,6 +66,14 @@
    "capitalResourcesLooted": 30834
   },
   {
+   "tag": "#GYJ0LULJP",
+   "name": "Emilie",
+   "attacks": 5,
+   "attackLimit": 5,
+   "bonusAttackLimit": 0,
+   "capitalResourcesLooted": 12290
+  },
+  {
    "tag": "#98VUCPJ9V",
    "name": "Mr. T",
    "attacks": 6,
@@ -96,6 +104,14 @@
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 22201
+  },
+  {
+   "tag": "#PLGQUCGLJ",
+   "name": "jajaja",
+   "attacks": 3,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 11936
   },
   {
    "tag": "#G9VRCRULP",
@@ -750,18 +766,68 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/ynh-7mjSMnxzLV4yg04gr6Kl4EINsGrH32AohjB9oRE.png"
     }
    },
-   "attackCount": 20,
+   "attackCount": 26,
    "districtCount": 9,
-   "districtsDestroyed": 8,
+   "districtsDestroyed": 9,
    "districts": [
     {
      "id": 70000000,
      "name": "Capital Peak",
      "districtHallLevel": 10,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 6,
+     "totalLooted": 14066,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#PLGQUCGLJ",
+        "name": "jajaja"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#GYJ0LULJP",
+        "name": "Emilie"
+       },
+       "destructionPercent": 95,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#GYJ0LULJP",
+        "name": "Emilie"
+       },
+       "destructionPercent": 73,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#GYJ0LULJP",
+        "name": "Emilie"
+       },
+       "destructionPercent": 58,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#GYJ0LULJP",
+        "name": "Emilie"
+       },
+       "destructionPercent": 47,
+       "stars": 0
+      },
+      {
+       "attacker": {
+        "tag": "#GYJ0LULJP",
+        "name": "Emilie"
+       },
+       "destructionPercent": 21,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000001,
@@ -1007,6 +1073,122 @@
         "name": "Nudeler"
        },
        "destructionPercent": 42,
+       "stars": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#29UJR9RQ8",
+    "name": "Euclide master",
+    "level": 21,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/CA8ZWoWZJHELBBqCiwgITL7uJreCcSB_HZvyZkkN0Go.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/CA8ZWoWZJHELBBqCiwgITL7uJreCcSB_HZvyZkkN0Go.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/CA8ZWoWZJHELBBqCiwgITL7uJreCcSB_HZvyZkkN0Go.png"
+    }
+   },
+   "attackCount": 2,
+   "districtCount": 9,
+   "districtsDestroyed": 0,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 10,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000003,
+     "name": "Balloon Lagoon",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000004,
+     "name": "Builder's Workshop",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000005,
+     "name": "Dragon Cliffs",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000006,
+     "name": "Golem Quarry",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000007,
+     "name": "Skeleton Park",
+     "districtHallLevel": 4,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000008,
+     "name": "Goblin Mines",
+     "districtHallLevel": 4,
+     "destructionPercent": 87,
+     "stars": 2,
+     "attackCount": 2,
+     "totalLooted": 10160,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#PLGQUCGLJ",
+        "name": "jajaja"
+       },
+       "destructionPercent": 87,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#PLGQUCGLJ",
+        "name": "jajaja"
+       },
+       "destructionPercent": 38,
        "stars": 0
       }
      ]

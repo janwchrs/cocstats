@@ -73,10 +73,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 2,
-   "value": 177,
+   "value": 179,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 177",
+   "completionInfo": "Total obstacles removed: 179",
    "village": "home"
   },
   {
@@ -163,10 +163,10 @@
   {
    "name": "Unbreakable",
    "stars": 0,
-   "value": 5,
+   "value": 6,
    "target": 10,
    "info": "Successfully defend against 10 attacks",
-   "completionInfo": "Total defenses won: 5",
+   "completionInfo": "Total defenses won: 6",
    "village": "home"
   },
   {
@@ -687,7 +687,7 @@
   },
   {
    "name": "Boxer Giant",
-   "level": 1,
+   "level": 4,
    "maxLevel": 20,
    "village": "builderBase"
   },
@@ -799,7 +799,7 @@
   },
   {
    "name": "Archer Queen",
-   "level": 1,
+   "level": 2,
    "maxLevel": 115,
    "equipment": [
     {

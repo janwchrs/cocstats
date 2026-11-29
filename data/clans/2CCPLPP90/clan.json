@@ -17,7 +17,7 @@
  },
  "clanLevel": 3,
  "clanPoints": 38050,
- "clanBuilderBasePoints": 23878,
+ "clanBuilderBasePoints": 23887,
  "clanCapitalPoints": 425,
  "capitalLeague": {
   "id": 85000002,
@@ -376,7 +376,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/yIfqSgrhiYRcuMbAPCoeCj1FTmfylCLxnrAljEZc8K0.png"
     }
    },
-   "trophies": 179,
+   "trophies": 199,
    "builderBaseTrophies": 3417,
    "clanRank": 7,
    "previousClanRank": 7,
@@ -783,7 +783,7 @@
    "name": "Pscxll",
    "role": "member",
    "townHallLevel": 7,
-   "expLevel": 29,
+   "expLevel": 30,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -801,7 +801,7 @@
     }
    },
    "trophies": 11,
-   "builderBaseTrophies": 662,
+   "builderBaseTrophies": 738,
    "clanRank": 15,
    "previousClanRank": 15,
    "donations": 6,
@@ -827,8 +827,8 @@
     ]
    },
    "builderBaseLeague": {
-    "id": 44000006,
-    "name": "Clay League IV"
+    "id": 44000007,
+    "name": "Clay League III"
    }
   },
   {

@@ -1,0 +1,122 @@
+{
+ "state": "ongoing",
+ "startTime": "20261127T070000.000Z",
+ "endTime": "20261130T070000.000Z",
+ "capitalTotalLoot": 7021,
+ "raidsCompleted": 0,
+ "totalAttacks": 6,
+ "enemyDistrictsDestroyed": 2,
+ "offensiveReward": 0,
+ "defensiveReward": 0,
+ "members": [
+  {
+   "tag": "#YGGUGY0QV",
+   "name": "xTheDenny",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 7021
+  }
+ ],
+ "attackLog": [
+  {
+   "defender": {
+    "tag": "#2LR8RPCYQ",
+    "name": "❤PIDE Y VETE❤",
+    "level": 8,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/nOk8H0tXgzX6AqXIxjCl9vec2LHnizpcyoaZ4g2A-YM.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/nOk8H0tXgzX6AqXIxjCl9vec2LHnizpcyoaZ4g2A-YM.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/nOk8H0tXgzX6AqXIxjCl9vec2LHnizpcyoaZ4g2A-YM.png"
+    }
+   },
+   "attackCount": 6,
+   "districtCount": 3,
+   "districtsDestroyed": 2,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 3,
+     "destructionPercent": 24,
+     "stars": 0,
+     "attackCount": 1,
+     "totalLooted": 770,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#YGGUGY0QV",
+        "name": "xTheDenny"
+       },
+       "destructionPercent": 24,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 3586,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#YGGUGY0QV",
+        "name": "xTheDenny"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#YGGUGY0QV",
+        "name": "xTheDenny"
+       },
+       "destructionPercent": 72,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#YGGUGY0QV",
+        "name": "xTheDenny"
+       },
+       "destructionPercent": 38,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 2665,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#YGGUGY0QV",
+        "name": "xTheDenny"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#YGGUGY0QV",
+        "name": "xTheDenny"
+       },
+       "destructionPercent": 35,
+       "stars": 0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "defenseLog": []
+}
