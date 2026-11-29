@@ -9,13 +9,13 @@
  "attackWins": 0,
  "defenseWins": 0,
  "builderHallLevel": 5,
- "builderBaseTrophies": 1388,
+ "builderBaseTrophies": 1381,
  "bestBuilderBaseTrophies": 1421,
  "role": "member",
  "warPreference": "in",
  "donations": 0,
  "donationsReceived": 40,
- "clanCapitalContributions": 100,
+ "clanCapitalContributions": 13169,
  "clan": {
   "tag": "#2CCPLPP90",
   "name": "Clash of Ants",
@@ -73,10 +73,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 2,
-   "value": 179,
+   "value": 183,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 179",
+   "completionInfo": "Total obstacles removed: 183",
    "village": "home"
   },
   {
@@ -91,19 +91,19 @@
   {
    "name": "Gold Grab",
    "stars": 2,
-   "value": 21744999,
+   "value": 22702103,
    "target": 100000000,
    "info": "Steal 100000000 Gold",
-   "completionInfo": "Total Gold looted: 21744999",
+   "completionInfo": "Total Gold looted: 22702103",
    "village": "home"
   },
   {
    "name": "Elixir Escapade",
    "stars": 2,
-   "value": 21109361,
+   "value": 22139579,
    "target": 100000000,
    "info": "Steal 100000000 elixir",
-   "completionInfo": "Total Elixir looted: 21109361",
+   "completionInfo": "Total Elixir looted: 22139579",
    "village": "home"
   },
   {
@@ -136,28 +136,28 @@
   {
    "name": "Humiliator",
    "stars": 1,
-   "value": 77,
+   "value": 79,
    "target": 100,
    "info": "Destroy 100 Town Halls in Multiplayer battles",
-   "completionInfo": "Total Town Halls destroyed: 77",
+   "completionInfo": "Total Town Halls destroyed: 79",
    "village": "home"
   },
   {
    "name": "Union Buster",
    "stars": 1,
-   "value": 192,
+   "value": 199,
    "target": 250,
    "info": "Destroy 250 Builder's Huts in Multiplayer battles",
-   "completionInfo": "Total Builder's Huts destroyed: 192",
+   "completionInfo": "Total Builder's Huts destroyed: 199",
    "village": "home"
   },
   {
    "name": "Conqueror",
    "stars": 1,
-   "value": 84,
+   "value": 87,
    "target": 250,
    "info": "Win 250 Multiplayer battles",
-   "completionInfo": "Total multiplayer battles won: 84",
+   "completionInfo": "Total multiplayer battles won: 87",
    "village": "home"
   },
   {
@@ -181,19 +181,19 @@
   {
    "name": "Mortar Mauler",
    "stars": 1,
-   "value": 151,
+   "value": 159,
    "target": 500,
    "info": "Destroy 500 Mortars in Multiplayer battles",
-   "completionInfo": "Total Mortars destroyed: 151",
+   "completionInfo": "Total Mortars destroyed: 159",
    "village": "home"
   },
   {
    "name": "Heroic Heist",
    "stars": 1,
-   "value": 44459,
+   "value": 48272,
    "target": 250000,
    "info": "Steal 250000 Dark Elixir",
-   "completionInfo": "Total Dark Elixir looted: 44459",
+   "completionInfo": "Total Dark Elixir looted: 48272",
    "village": "home"
   },
   {
@@ -361,10 +361,10 @@
   {
    "name": "Well Seasoned",
    "stars": 1,
-   "value": 10420,
+   "value": 10870,
    "target": 15000,
    "info": "Earn 15000 points in Season Challenges",
-   "completionInfo": "Total Season Challenges points: 10420",
+   "completionInfo": "Total Season Challenges points: 10870",
    "village": "home"
   },
   {
@@ -415,19 +415,19 @@
   {
    "name": "Aggressive Capitalism",
    "stars": 0,
-   "value": 0,
+   "value": 5140,
    "target": 20000,
    "info": "Loot 20000 Capital Gold during Raid attacks",
-   "completionInfo": "Total Capital Gold looted: 0",
+   "completionInfo": "Total Capital Gold looted: 5140",
    "village": "clanCapital"
   },
   {
    "name": "Most Valuable Clanmate",
    "stars": 0,
-   "value": 100,
+   "value": 13169,
    "target": 40000,
    "info": "Contribute 40000 Capital Gold to upgrades in the Clan Capital",
-   "completionInfo": "Total Capital Gold contributed: 100",
+   "completionInfo": "Total Capital Gold contributed: 13169",
    "village": "clanCapital"
   },
   {
@@ -538,15 +538,15 @@
    },
    {
     "type": "walls",
-    "id": 82000048
+    "id": 82000056
    },
    {
     "type": "roof",
-    "id": 82000009
+    "id": 82000029
    },
    {
     "type": "decoration",
-    "id": 82000058
+    "id": 82000063
    }
   ]
  },
@@ -675,7 +675,7 @@
   },
   {
    "name": "Sneaky Archer",
-   "level": 5,
+   "level": 6,
    "maxLevel": 20,
    "village": "builderBase"
   },
@@ -879,6 +879,12 @@
    "name": "Poison Spell",
    "level": 1,
    "maxLevel": 13,
+   "village": "home"
+  },
+  {
+   "name": "Earthquake Spell",
+   "level": 1,
+   "maxLevel": 8,
    "village": "home"
   }
  ]

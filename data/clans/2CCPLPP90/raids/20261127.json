@@ -2,13 +2,21 @@
  "state": "ongoing",
  "startTime": "20261127T070000.000Z",
  "endTime": "20261130T070000.000Z",
- "capitalTotalLoot": 7021,
- "raidsCompleted": 0,
- "totalAttacks": 6,
- "enemyDistrictsDestroyed": 2,
+ "capitalTotalLoot": 30568,
+ "raidsCompleted": 2,
+ "totalAttacks": 28,
+ "enemyDistrictsDestroyed": 8,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
+  {
+   "tag": "#2P9G09YPU",
+   "name": "odin",
+   "attacks": 4,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 3814
+  },
   {
    "tag": "#YGGUGY0QV",
    "name": "xTheDenny",
@@ -16,6 +24,30 @@
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 7021
+  },
+  {
+   "tag": "#LGR9CGL90",
+   "name": "Shish@ndo",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 8272
+  },
+  {
+   "tag": "#RYVL82G8",
+   "name": "ApothekeNord67",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 5772
+  },
+  {
+   "tag": "#RYCJ9QCC9",
+   "name": "DonJaw",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 5689
   }
  ],
  "attackLog": [
@@ -30,19 +62,51 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/nOk8H0tXgzX6AqXIxjCl9vec2LHnizpcyoaZ4g2A-YM.png"
     }
    },
-   "attackCount": 6,
+   "attackCount": 10,
    "districtCount": 3,
-   "districtsDestroyed": 2,
+   "districtsDestroyed": 3,
    "districts": [
     {
      "id": 70000000,
      "name": "Capital Peak",
      "districtHallLevel": 3,
-     "destructionPercent": 24,
-     "stars": 0,
-     "attackCount": 1,
-     "totalLooted": 770,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 5,
+     "totalLooted": 4432,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#RYVL82G8",
+        "name": "ApothekeNord67"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#RYVL82G8",
+        "name": "ApothekeNord67"
+       },
+       "destructionPercent": 92,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#RYVL82G8",
+        "name": "ApothekeNord67"
+       },
+       "destructionPercent": 78,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#RYVL82G8",
+        "name": "ApothekeNord67"
+       },
+       "destructionPercent": 44,
+       "stars": 0
+      },
       {
        "attacker": {
         "tag": "#YGGUGY0QV",
@@ -111,6 +175,248 @@
         "name": "xTheDenny"
        },
        "destructionPercent": 35,
+       "stars": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#2LV9PCVLP",
+    "name": "Tehran's Wolves",
+    "level": 5,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/77fxuljFJfVsKoLsxTmwUCpd8vnFrS79YAank6LIqlE.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/77fxuljFJfVsKoLsxTmwUCpd8vnFrS79YAank6LIqlE.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/77fxuljFJfVsKoLsxTmwUCpd8vnFrS79YAank6LIqlE.png"
+    }
+   },
+   "attackCount": 11,
+   "districtCount": 3,
+   "districtsDestroyed": 3,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 3,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 5,
+     "totalLooted": 4653,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 96,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 86,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#LGR9CGL90",
+        "name": "Shish@ndo"
+       },
+       "destructionPercent": 82,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#LGR9CGL90",
+        "name": "Shish@ndo"
+       },
+       "destructionPercent": 43,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 4060,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#LGR9CGL90",
+        "name": "Shish@ndo"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#LGR9CGL90",
+        "name": "Shish@ndo"
+       },
+       "destructionPercent": 80,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#LGR9CGL90",
+        "name": "Shish@ndo"
+       },
+       "destructionPercent": 36,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 3622,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#LGR9CGL90",
+        "name": "Shish@ndo"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#RYVL82G8",
+        "name": "ApothekeNord67"
+       },
+       "destructionPercent": 71,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#RYVL82G8",
+        "name": "ApothekeNord67"
+       },
+       "destructionPercent": 47,
+       "stars": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#2LU88L8J8",
+    "name": "ThE ChApRI",
+    "level": 3,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/qSKNpYBxc6bIsAETpUY3VZtd_-QkR9-HA7pMX8qYqsE.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/qSKNpYBxc6bIsAETpUY3VZtd_-QkR9-HA7pMX8qYqsE.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/qSKNpYBxc6bIsAETpUY3VZtd_-QkR9-HA7pMX8qYqsE.png"
+    }
+   },
+   "attackCount": 7,
+   "districtCount": 3,
+   "districtsDestroyed": 2,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 3,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 3736,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 82,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 25,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 3814,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#2P9G09YPU",
+        "name": "odin"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#2P9G09YPU",
+        "name": "odin"
+       },
+       "destructionPercent": 93,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#2P9G09YPU",
+        "name": "odin"
+       },
+       "destructionPercent": 52,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#2P9G09YPU",
+        "name": "odin"
+       },
+       "destructionPercent": 32,
        "stars": 0
       }
      ]
