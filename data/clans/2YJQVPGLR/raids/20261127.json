@@ -1,13 +1,13 @@
 {
- "state": "ongoing",
+ "state": "ended",
  "startTime": "20261127T070000.000Z",
  "endTime": "20261130T070000.000Z",
- "capitalTotalLoot": 407770,
- "raidsCompleted": 4,
- "totalAttacks": 104,
- "enemyDistrictsDestroyed": 35,
- "offensiveReward": 0,
- "defensiveReward": 0,
+ "capitalTotalLoot": 423288,
+ "raidsCompleted": 5,
+ "totalAttacks": 107,
+ "enemyDistrictsDestroyed": 37,
+ "offensiveReward": 191,
+ "defensiveReward": 200,
  "members": [
   {
    "tag": "#89VRV2PP",
@@ -132,10 +132,10 @@
   {
    "tag": "#PLGQUCGLJ",
    "name": "jajaja",
-   "attacks": 3,
+   "attacks": 6,
    "attackLimit": 5,
    "bonusAttackLimit": 1,
-   "capitalResourcesLooted": 11936
+   "capitalResourcesLooted": 27454
   },
   {
    "tag": "#Q9PGY90L8",
@@ -1122,19 +1122,27 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/CA8ZWoWZJHELBBqCiwgITL7uJreCcSB_HZvyZkkN0Go.png"
     }
    },
-   "attackCount": 30,
+   "attackCount": 31,
    "districtCount": 9,
-   "districtsDestroyed": 8,
+   "districtsDestroyed": 9,
    "districts": [
     {
      "id": 70000000,
      "name": "Capital Peak",
      "districtHallLevel": 10,
-     "destructionPercent": 78,
-     "stars": 1,
-     "attackCount": 4,
-     "totalLooted": 9180,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 5,
+     "totalLooted": 13856,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#PLGQUCGLJ",
+        "name": "jajaja"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
       {
        "attacker": {
         "tag": "#GG9VVRUJ0",
@@ -1464,6 +1472,122 @@
        "stars": 0
       }
      ]
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#22CY0U29V",
+    "name": "Sucre d'Orge",
+    "level": 16,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/OwnE-6cGyH-pD2-NJHcb0MTY5AQkAvbxJeppQ2swBRs.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/OwnE-6cGyH-pD2-NJHcb0MTY5AQkAvbxJeppQ2swBRs.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/OwnE-6cGyH-pD2-NJHcb0MTY5AQkAvbxJeppQ2swBRs.png"
+    }
+   },
+   "attackCount": 2,
+   "districtCount": 9,
+   "districtsDestroyed": 1,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 10,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 5,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 10842,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#PLGQUCGLJ",
+        "name": "jajaja"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#PLGQUCGLJ",
+        "name": "jajaja"
+       },
+       "destructionPercent": 27,
+       "stars": 1
+      }
+     ]
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 4,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000003,
+     "name": "Balloon Lagoon",
+     "districtHallLevel": 4,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000004,
+     "name": "Builder's Workshop",
+     "districtHallLevel": 4,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000005,
+     "name": "Dragon Cliffs",
+     "districtHallLevel": 4,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000006,
+     "name": "Golem Quarry",
+     "districtHallLevel": 4,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000007,
+     "name": "Skeleton Park",
+     "districtHallLevel": 3,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000008,
+     "name": "Goblin Mines",
+     "districtHallLevel": 2,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
     }
    ]
   }

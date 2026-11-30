@@ -2,19 +2,19 @@
  "tag": "#RYCJ9QCC9",
  "name": "DonJaw",
  "townHallLevel": 8,
- "expLevel": 38,
- "trophies": 240,
+ "expLevel": 39,
+ "trophies": 0,
  "bestTrophies": 303,
  "warStars": 0,
  "attackWins": 0,
  "defenseWins": 0,
  "builderHallLevel": 5,
- "builderBaseTrophies": 1442,
- "bestBuilderBaseTrophies": 1442,
+ "builderBaseTrophies": 1481,
+ "bestBuilderBaseTrophies": 1481,
  "role": "member",
  "warPreference": "in",
  "donations": 0,
- "donationsReceived": 40,
+ "donationsReceived": 0,
  "clanCapitalContributions": 13169,
  "clan": {
   "tag": "#2CCPLPP90",
@@ -27,21 +27,21 @@
   }
  },
  "leagueTier": {
-  "id": 105000002,
-  "name": "Skeleton League 2",
+  "id": 105000003,
+  "name": "Skeleton League 3",
   "iconUrls": {
-   "small": "https://api-assets.clashofclans.com/leaguetiers/125/CmM-Tihn6ojPGJstmTK_HC-QairrpYLyRhdKhQjkacQ.png",
-   "large": "https://api-assets.clashofclans.com/leaguetiers/326/CmM-Tihn6ojPGJstmTK_HC-QairrpYLyRhdKhQjkacQ.png"
+   "small": "https://api-assets.clashofclans.com/leaguetiers/125/YMnWU25Xs2SvtAkVS2WDDbcUQY-PTfCK9OSvCKJnwJU.png",
+   "large": "https://api-assets.clashofclans.com/leaguetiers/326/YMnWU25Xs2SvtAkVS2WDDbcUQY-PTfCK9OSvCKJnwJU.png"
   }
  },
  "builderBaseLeague": {
   "id": 44000014,
   "name": "Stone League I"
  },
- "currentLeagueGroupTag": "#98JUC8L",
- "currentLeagueSeasonId": 1795410000,
- "previousLeagueGroupTag": "#98RCQ0P",
- "previousLeagueSeasonId": 1794805200,
+ "currentLeagueGroupTag": "#999PPJL",
+ "currentLeagueSeasonId": 1796014800,
+ "previousLeagueGroupTag": "#98JUC8L",
+ "previousLeagueSeasonId": 1795410000,
  "achievements": [
   {
    "name": "Bigger Coffers",
@@ -73,10 +73,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 2,
-   "value": 184,
+   "value": 185,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 184",
+   "completionInfo": "Total obstacles removed: 185",
    "village": "home"
   },
   {
@@ -91,19 +91,19 @@
   {
    "name": "Gold Grab",
    "stars": 2,
-   "value": 22702103,
+   "value": 23763630,
    "target": 100000000,
    "info": "Steal 100000000 Gold",
-   "completionInfo": "Total Gold looted: 22702103",
+   "completionInfo": "Total Gold looted: 23763630",
    "village": "home"
   },
   {
    "name": "Elixir Escapade",
    "stars": 2,
-   "value": 22139579,
+   "value": 22996175,
    "target": 100000000,
    "info": "Steal 100000000 elixir",
-   "completionInfo": "Total Elixir looted: 22139579",
+   "completionInfo": "Total Elixir looted: 22996175",
    "village": "home"
   },
   {
@@ -136,28 +136,28 @@
   {
    "name": "Humiliator",
    "stars": 1,
-   "value": 79,
+   "value": 81,
    "target": 100,
    "info": "Destroy 100 Town Halls in Multiplayer battles",
-   "completionInfo": "Total Town Halls destroyed: 79",
+   "completionInfo": "Total Town Halls destroyed: 81",
    "village": "home"
   },
   {
    "name": "Union Buster",
    "stars": 1,
-   "value": 199,
+   "value": 205,
    "target": 250,
    "info": "Destroy 250 Builder's Huts in Multiplayer battles",
-   "completionInfo": "Total Builder's Huts destroyed: 199",
+   "completionInfo": "Total Builder's Huts destroyed: 205",
    "village": "home"
   },
   {
    "name": "Conqueror",
    "stars": 1,
-   "value": 87,
+   "value": 89,
    "target": 250,
    "info": "Win 250 Multiplayer battles",
-   "completionInfo": "Total multiplayer battles won: 87",
+   "completionInfo": "Total multiplayer battles won: 89",
    "village": "home"
   },
   {
@@ -181,19 +181,19 @@
   {
    "name": "Mortar Mauler",
    "stars": 1,
-   "value": 159,
+   "value": 166,
    "target": 500,
    "info": "Destroy 500 Mortars in Multiplayer battles",
-   "completionInfo": "Total Mortars destroyed: 159",
+   "completionInfo": "Total Mortars destroyed: 166",
    "village": "home"
   },
   {
    "name": "Heroic Heist",
    "stars": 1,
-   "value": 48272,
+   "value": 52388,
    "target": 250000,
    "info": "Steal 250000 Dark Elixir",
-   "completionInfo": "Total Dark Elixir looted: 48272",
+   "completionInfo": "Total Dark Elixir looted: 52388",
    "village": "home"
   },
   {
@@ -289,19 +289,19 @@
   {
    "name": "Un-Build It",
    "stars": 1,
-   "value": 58,
+   "value": 60,
    "target": 100,
    "info": "Destroy 100 Builder Halls in Builder Battles",
-   "completionInfo": "Total Builder Halls destroyed: 58",
+   "completionInfo": "Total Builder Halls destroyed: 60",
    "village": "builderBase"
   },
   {
    "name": "Champion Builder",
    "stars": 2,
-   "value": 1442,
+   "value": 1481,
    "target": 3000,
    "info": "Achieve a total of 3000 trophies in Builder Battles",
-   "completionInfo": "Builder Trophy record: 1442",
+   "completionInfo": "Builder Trophy record: 1481",
    "village": "builderBase"
   },
   {
@@ -687,7 +687,7 @@
   },
   {
    "name": "Boxer Giant",
-   "level": 4,
+   "level": 5,
    "maxLevel": 20,
    "village": "builderBase"
   },

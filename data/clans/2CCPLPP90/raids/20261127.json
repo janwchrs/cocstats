@@ -1,12 +1,12 @@
 {
- "state": "ongoing",
+ "state": "ended",
  "startTime": "20261127T070000.000Z",
  "endTime": "20261130T070000.000Z",
- "capitalTotalLoot": 34628,
- "raidsCompleted": 2,
- "totalAttacks": 33,
- "enemyDistrictsDestroyed": 8,
- "offensiveReward": 0,
+ "capitalTotalLoot": 40612,
+ "raidsCompleted": 3,
+ "totalAttacks": 39,
+ "enemyDistrictsDestroyed": 10,
+ "offensiveReward": 59,
  "defensiveReward": 0,
  "members": [
   {
@@ -32,6 +32,14 @@
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 8272
+  },
+  {
+   "tag": "#LYPGJ8Q90",
+   "name": "x man seabo",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 5984
   },
   {
    "tag": "#RYVL82G8",
@@ -338,19 +346,27 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/qSKNpYBxc6bIsAETpUY3VZtd_-QkR9-HA7pMX8qYqsE.png"
     }
    },
-   "attackCount": 12,
+   "attackCount": 13,
    "districtCount": 3,
-   "districtsDestroyed": 2,
+   "districtsDestroyed": 3,
    "districts": [
     {
      "id": 70000000,
      "name": "Capital Peak",
      "districtHallLevel": 3,
-     "destructionPercent": 85,
-     "stars": 2,
-     "attackCount": 5,
-     "totalLooted": 4060,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 6,
+     "totalLooted": 4699,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#LYPGJ8Q90",
+        "name": "x man seabo"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
       {
        "attacker": {
         "tag": "#Q8VC02UQL",
@@ -467,6 +483,94 @@
         "name": "odin"
        },
        "destructionPercent": 32,
+       "stars": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#2LCP8LRV0",
+    "name": "Gardaşlar",
+    "level": 3,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/sbBk1Dqih0_s9q6QRRv9kp3ipxAuMxuMh-GM3DaE-4M.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/sbBk1Dqih0_s9q6QRRv9kp3ipxAuMxuMh-GM3DaE-4M.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/sbBk1Dqih0_s9q6QRRv9kp3ipxAuMxuMh-GM3DaE-4M.png"
+    }
+   },
+   "attackCount": 5,
+   "districtCount": 3,
+   "districtsDestroyed": 1,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 3,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 2,
+     "destructionPercent": 59,
+     "stars": 1,
+     "attackCount": 2,
+     "totalLooted": 1800,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#LYPGJ8Q90",
+        "name": "x man seabo"
+       },
+       "destructionPercent": 59,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#LYPGJ8Q90",
+        "name": "x man seabo"
+       },
+       "destructionPercent": 44,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 3545,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#LYPGJ8Q90",
+        "name": "x man seabo"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#LYPGJ8Q90",
+        "name": "x man seabo"
+       },
+       "destructionPercent": 83,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#LYPGJ8Q90",
+        "name": "x man seabo"
+       },
+       "destructionPercent": 39,
        "stars": 0
       }
      ]

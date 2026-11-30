@@ -4,7 +4,7 @@
  "townHallLevel": 16,
  "townHallWeaponLevel": 1,
  "expLevel": 211,
- "trophies": 613,
+ "trophies": 0,
  "bestTrophies": 5073,
  "warStars": 283,
  "attackWins": 0,
@@ -14,9 +14,9 @@
  "bestBuilderBaseTrophies": 5119,
  "role": "member",
  "warPreference": "out",
- "donations": 175,
- "donationsReceived": 378,
- "clanCapitalContributions": 2288896,
+ "donations": 0,
+ "donationsReceived": 0,
+ "clanCapitalContributions": 2324800,
  "clan": {
   "tag": "#2YJQVPGLR",
   "name": "Gesundheit",
@@ -28,11 +28,11 @@
   }
  },
  "leagueTier": {
-  "id": 105000022,
-  "name": "P.E.K.K.A League 22",
+  "id": 105000023,
+  "name": "P.E.K.K.A League 23",
   "iconUrls": {
-   "small": "https://api-assets.clashofclans.com/leaguetiers/125/iTWXPUUFQy0uEb7NDpMTyzGMFOJvlC4SLAqlHYgC8do.png",
-   "large": "https://api-assets.clashofclans.com/leaguetiers/326/iTWXPUUFQy0uEb7NDpMTyzGMFOJvlC4SLAqlHYgC8do.png"
+   "small": "https://api-assets.clashofclans.com/leaguetiers/125/0eDMQmsiZ0gs8xzViGfVETnYjwzgELTKwYhH3izevT4.png",
+   "large": "https://api-assets.clashofclans.com/leaguetiers/326/0eDMQmsiZ0gs8xzViGfVETnYjwzgELTKwYhH3izevT4.png"
   }
  },
  "builderBaseLeague": {
@@ -47,13 +47,13 @@
    "trophies": 5011
   },
   "currentSeason": {
-   "trophies": 613
+   "trophies": 0
   }
  },
- "currentLeagueGroupTag": "#98R2LUJ",
- "currentLeagueSeasonId": 1795410000,
- "previousLeagueGroupTag": "#98PYJ92",
- "previousLeagueSeasonId": 1794805200,
+ "currentLeagueGroupTag": "#99GJP2R",
+ "currentLeagueSeasonId": 1796014800,
+ "previousLeagueGroupTag": "#98R2LUJ",
+ "previousLeagueSeasonId": 1795410000,
  "achievements": [
   {
    "name": "Bigger Coffers",
@@ -427,19 +427,19 @@
   {
    "name": "Aggressive Capitalism",
    "stars": 3,
-   "value": 1963410,
+   "value": 1978250,
    "target": 1000000,
    "info": "Loot 1000000 Capital Gold during Raid attacks",
-   "completionInfo": "Total Capital Gold looted: 1963410",
+   "completionInfo": "Total Capital Gold looted: 1978250",
    "village": "clanCapital"
   },
   {
    "name": "Most Valuable Clanmate",
    "stars": 3,
-   "value": 2288896,
+   "value": 2324800,
    "target": 2000000,
    "info": "Contribute 2000000 Capital Gold to upgrades in the Clan Capital",
-   "completionInfo": "Total Capital Gold contributed: 2288896",
+   "completionInfo": "Total Capital Gold contributed: 2324800",
    "village": "clanCapital"
   },
   {
@@ -517,10 +517,10 @@
   {
    "name": "Crafting Connoisseur",
    "stars": 1,
-   "value": 14,
+   "value": 15,
    "target": 25,
    "info": "Upgrade Crafted Defenses 25 times",
-   "completionInfo": "Total Crafted Defense upgrades: 14",
+   "completionInfo": "Total Crafted Defense upgrades: 15",
    "village": "home"
   },
   {
@@ -550,15 +550,15 @@
    },
    {
     "type": "walls",
-    "id": 82000052
+    "id": 82000079
    },
    {
     "type": "roof",
-    "id": 82000081
+    "id": 82000082
    },
    {
     "type": "decoration",
-    "id": 82000067
+    "id": 82000066
    }
   ]
  },
