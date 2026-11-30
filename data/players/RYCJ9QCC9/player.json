@@ -2,15 +2,15 @@
  "tag": "#RYCJ9QCC9",
  "name": "DonJaw",
  "townHallLevel": 8,
- "expLevel": 37,
+ "expLevel": 38,
  "trophies": 240,
  "bestTrophies": 303,
  "warStars": 0,
  "attackWins": 0,
  "defenseWins": 0,
  "builderHallLevel": 5,
- "builderBaseTrophies": 1381,
- "bestBuilderBaseTrophies": 1421,
+ "builderBaseTrophies": 1442,
+ "bestBuilderBaseTrophies": 1442,
  "role": "member",
  "warPreference": "in",
  "donations": 0,
@@ -35,8 +35,8 @@
   }
  },
  "builderBaseLeague": {
-  "id": 44000013,
-  "name": "Stone League II"
+  "id": 44000014,
+  "name": "Stone League I"
  },
  "currentLeagueGroupTag": "#98JUC8L",
  "currentLeagueSeasonId": 1795410000,
@@ -73,10 +73,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 2,
-   "value": 183,
+   "value": 184,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 183",
+   "completionInfo": "Total obstacles removed: 184",
    "village": "home"
   },
   {
@@ -163,10 +163,10 @@
   {
    "name": "Unbreakable",
    "stars": 0,
-   "value": 6,
+   "value": 7,
    "target": 10,
    "info": "Successfully defend against 10 attacks",
-   "completionInfo": "Total defenses won: 6",
+   "completionInfo": "Total defenses won: 7",
    "village": "home"
   },
   {
@@ -289,19 +289,19 @@
   {
    "name": "Un-Build It",
    "stars": 1,
-   "value": 55,
+   "value": 58,
    "target": 100,
    "info": "Destroy 100 Builder Halls in Builder Battles",
-   "completionInfo": "Total Builder Halls destroyed: 55",
+   "completionInfo": "Total Builder Halls destroyed: 58",
    "village": "builderBase"
   },
   {
    "name": "Champion Builder",
    "stars": 2,
-   "value": 1421,
+   "value": 1442,
    "target": 3000,
    "info": "Achieve a total of 3000 trophies in Builder Battles",
-   "completionInfo": "Builder Trophy record: 1421",
+   "completionInfo": "Builder Trophy record: 1442",
    "village": "builderBase"
   },
   {
@@ -315,10 +315,10 @@
   },
   {
    "name": "Hidden Treasures",
-   "stars": 1,
+   "stars": 3,
    "value": 1,
    "target": 1,
-   "info": "Rebuild Gem Mine",
+   "info": "Rebuild Battle Machine",
    "completionInfo": null,
    "village": "builderBase"
   },
@@ -688,6 +688,12 @@
   {
    "name": "Boxer Giant",
    "level": 4,
+   "maxLevel": 20,
+   "village": "builderBase"
+  },
+  {
+   "name": "Bomber",
+   "level": 1,
    "maxLevel": 20,
    "village": "builderBase"
   },

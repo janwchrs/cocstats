@@ -2,9 +2,9 @@
  "state": "ongoing",
  "startTime": "20261127T070000.000Z",
  "endTime": "20261130T070000.000Z",
- "capitalTotalLoot": 30568,
+ "capitalTotalLoot": 34628,
  "raidsCompleted": 2,
- "totalAttacks": 28,
+ "totalAttacks": 33,
  "enemyDistrictsDestroyed": 8,
  "offensiveReward": 0,
  "defensiveReward": 0,
@@ -40,6 +40,14 @@
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 5772
+  },
+  {
+   "tag": "#Q8VC02UQL",
+   "name": "Niels2612",
+   "attacks": 5,
+   "attackLimit": 5,
+   "bonusAttackLimit": 0,
+   "capitalResourcesLooted": 4060
   },
   {
    "tag": "#RYCJ9QCC9",
@@ -330,7 +338,7 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/qSKNpYBxc6bIsAETpUY3VZtd_-QkR9-HA7pMX8qYqsE.png"
     }
    },
-   "attackCount": 7,
+   "attackCount": 12,
    "districtCount": 3,
    "districtsDestroyed": 2,
    "districts": [
@@ -338,10 +346,52 @@
      "id": 70000000,
      "name": "Capital Peak",
      "districtHallLevel": 3,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 85,
+     "stars": 2,
+     "attackCount": 5,
+     "totalLooted": 4060,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#Q8VC02UQL",
+        "name": "Niels2612"
+       },
+       "destructionPercent": 85,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#Q8VC02UQL",
+        "name": "Niels2612"
+       },
+       "destructionPercent": 68,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#Q8VC02UQL",
+        "name": "Niels2612"
+       },
+       "destructionPercent": 61,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#Q8VC02UQL",
+        "name": "Niels2612"
+       },
+       "destructionPercent": 53,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#Q8VC02UQL",
+        "name": "Niels2612"
+       },
+       "destructionPercent": 50,
+       "stars": 1
+      }
+     ]
     },
     {
      "id": 70000001,
