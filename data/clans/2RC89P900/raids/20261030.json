@@ -1,0 +1,154 @@
+{
+ "state": "ended",
+ "startTime": "20261030T070000.000Z",
+ "endTime": "20261102T070000.000Z",
+ "capitalTotalLoot": 17373,
+ "raidsCompleted": 3,
+ "totalAttacks": 18,
+ "enemyDistrictsDestroyed": 7,
+ "offensiveReward": 60,
+ "defensiveReward": 0,
+ "attackLog": [
+  {
+   "defender": {
+    "tag": "#P2L9P9PC",
+    "name": "Jerankung",
+    "level": 4,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/t-Bfvzh2AI3-IHpQ0NQAZ9g-GbwuLMaXMRK4uonms9I.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/t-Bfvzh2AI3-IHpQ0NQAZ9g-GbwuLMaXMRK4uonms9I.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/t-Bfvzh2AI3-IHpQ0NQAZ9g-GbwuLMaXMRK4uonms9I.png"
+    }
+   },
+   "attackCount": 6,
+   "districtCount": 2,
+   "districtsDestroyed": 2,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 2927
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 1846
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#Q22YVPU0",
+    "name": "الفاروق",
+    "level": 8,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/-_JSuDcthLfsUeBRFV9fbPIIAqY6pGSci2Rk4I2l3dw.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/-_JSuDcthLfsUeBRFV9fbPIIAqY6pGSci2Rk4I2l3dw.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/-_JSuDcthLfsUeBRFV9fbPIIAqY6pGSci2Rk4I2l3dw.png"
+    }
+   },
+   "attackCount": 5,
+   "districtCount": 2,
+   "districtsDestroyed": 2,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 3271
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 1802
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#22UGJGYR0",
+    "name": "神之翼-2-荣耀之路",
+    "level": 12,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/iCBGRpSUbgFWNi0NIbr-I6WHHs-oeVFIvQB5z3YLCKo.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/iCBGRpSUbgFWNi0NIbr-I6WHHs-oeVFIvQB5z3YLCKo.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/iCBGRpSUbgFWNi0NIbr-I6WHHs-oeVFIvQB5z3YLCKo.png"
+    }
+   },
+   "attackCount": 5,
+   "districtCount": 2,
+   "districtsDestroyed": 2,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 3501
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 2137
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#RU2Y92U2",
+    "name": "autisten",
+    "level": 2,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/X0z34tdxU2a_tMs0BiQMqjhQwVIl3Mdl1lbBCUyQqAU.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/X0z34tdxU2a_tMs0BiQMqjhQwVIl3Mdl1lbBCUyQqAU.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/X0z34tdxU2a_tMs0BiQMqjhQwVIl3Mdl1lbBCUyQqAU.png"
+    }
+   },
+   "attackCount": 2,
+   "districtCount": 2,
+   "districtsDestroyed": 1,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 2,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 1889
+    }
+   ]
+  }
+ ],
+ "defenseLog": []
+}

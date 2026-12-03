@@ -1,0 +1,331 @@
+{
+ "state": "ended",
+ "startTime": "20261120T070000.000Z",
+ "endTime": "20261123T070000.000Z",
+ "capitalTotalLoot": 30117,
+ "raidsCompleted": 6,
+ "totalAttacks": 30,
+ "enemyDistrictsDestroyed": 10,
+ "offensiveReward": 51,
+ "defensiveReward": 31,
+ "attackLog": [
+  {
+   "defender": {
+    "tag": "#2CJL8YG2",
+    "name": "the catapults",
+    "level": 7,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/V2JKxsBWdUA71gs-4-xI_9DfqS0y3ju0EdfkBuNjbiw.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/V2JKxsBWdUA71gs-4-xI_9DfqS0y3ju0EdfkBuNjbiw.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/V2JKxsBWdUA71gs-4-xI_9DfqS0y3ju0EdfkBuNjbiw.png"
+    }
+   },
+   "attackCount": 5,
+   "districtCount": 2,
+   "districtsDestroyed": 2,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 3478
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 1917
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#GLUVJ0C",
+    "name": "ALTERKNACKER",
+    "level": 3,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/GMb2kQJ8u3x3HKC9zSI19kwTNqsYpCMDVa4ovFXCsnE.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/GMb2kQJ8u3x3HKC9zSI19kwTNqsYpCMDVa4ovFXCsnE.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/GMb2kQJ8u3x3HKC9zSI19kwTNqsYpCMDVa4ovFXCsnE.png"
+    }
+   },
+   "attackCount": 6,
+   "districtCount": 2,
+   "districtsDestroyed": 2,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 3597
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 2620
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#2YURR2YQ",
+    "name": "VIRUBALKI",
+    "level": 12,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/rdHy-gkcLGeJgxOPzXnRITNciWAqjsbffzNo_6zPH2c.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/rdHy-gkcLGeJgxOPzXnRITNciWAqjsbffzNo_6zPH2c.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/rdHy-gkcLGeJgxOPzXnRITNciWAqjsbffzNo_6zPH2c.png"
+    }
+   },
+   "attackCount": 6,
+   "districtCount": 2,
+   "districtsDestroyed": 2,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 3643
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 1914
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#RQCJLYQG",
+    "name": "⚡les D FroKés⚡",
+    "level": 17,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/vCo_Vw1ri0jTXMdq6JJ9Cw_pbCnOLaulfzo7Irmj1nA.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/vCo_Vw1ri0jTXMdq6JJ9Cw_pbCnOLaulfzo7Irmj1nA.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/vCo_Vw1ri0jTXMdq6JJ9Cw_pbCnOLaulfzo7Irmj1nA.png"
+    }
+   },
+   "attackCount": 7,
+   "districtCount": 2,
+   "districtsDestroyed": 2,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 3685
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 2776
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#YGGVR8UG",
+    "name": "MEGA ilkhchi",
+    "level": 3,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/esKFkq-JA9wcKNHu0b02KANzZ4z8S0YjWxEW1teZeak.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/esKFkq-JA9wcKNHu0b02KANzZ4z8S0YjWxEW1teZeak.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/esKFkq-JA9wcKNHu0b02KANzZ4z8S0YjWxEW1teZeak.png"
+    }
+   },
+   "attackCount": 6,
+   "districtCount": 3,
+   "districtsDestroyed": 2,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 3,
+     "destructionPercent": 61,
+     "stars": 1,
+     "attackCount": 1,
+     "totalLooted": 1740
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 2758
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 1989
+    }
+   ]
+  }
+ ],
+ "defenseLog": [
+  {
+   "attacker": {
+    "tag": "#2R8LUUVVY",
+    "name": "SYRIA",
+    "level": 2,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/aoXHtEWw4HfuIh4oXZwhDts6WlMjpuR_Bd7wzmKyJ98.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/aoXHtEWw4HfuIh4oXZwhDts6WlMjpuR_Bd7wzmKyJ98.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/aoXHtEWw4HfuIh4oXZwhDts6WlMjpuR_Bd7wzmKyJ98.png"
+    }
+   },
+   "attackCount": 6,
+   "districtCount": 3,
+   "districtsDestroyed": 1,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 3,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 1,
+     "destructionPercent": 95,
+     "stars": 2,
+     "attackCount": 3,
+     "totalLooted": 2315
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 2196
+    }
+   ]
+  },
+  {
+   "attacker": {
+    "tag": "#2CJQPLVQG",
+    "name": "1776 Legends",
+    "level": 2,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/w_ptMs6qEQvr3RVuzrsFsyfXkebJqWGLVxaMu1D3n0U.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/w_ptMs6qEQvr3RVuzrsFsyfXkebJqWGLVxaMu1D3n0U.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/w_ptMs6qEQvr3RVuzrsFsyfXkebJqWGLVxaMu1D3n0U.png"
+    }
+   },
+   "attackCount": 10,
+   "districtCount": 3,
+   "districtsDestroyed": 3,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 3,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 5,
+     "totalLooted": 3605
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 2665
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 2064
+    }
+   ]
+  },
+  {
+   "attacker": {
+    "tag": "#2JUYU298R",
+    "name": "افضل اصدقاء ✌️",
+    "level": 3,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/7hj04DVe1KpJpg2p9T0YVchVFQQCuldzxgWXxrevOuo.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/7hj04DVe1KpJpg2p9T0YVchVFQQCuldzxgWXxrevOuo.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/7hj04DVe1KpJpg2p9T0YVchVFQQCuldzxgWXxrevOuo.png"
+    }
+   },
+   "attackCount": 8,
+   "districtCount": 3,
+   "districtsDestroyed": 3,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 3,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 3590
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 2818
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 1971
+    }
+   ]
+  }
+ ]
+}

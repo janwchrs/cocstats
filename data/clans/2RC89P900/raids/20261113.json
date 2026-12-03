@@ -1,0 +1,154 @@
+{
+ "state": "ended",
+ "startTime": "20261113T070000.000Z",
+ "endTime": "20261116T070000.000Z",
+ "capitalTotalLoot": 21768,
+ "raidsCompleted": 3,
+ "totalAttacks": 24,
+ "enemyDistrictsDestroyed": 7,
+ "offensiveReward": 45,
+ "defensiveReward": 0,
+ "attackLog": [
+  {
+   "defender": {
+    "tag": "#G2UL2UYV",
+    "name": "p2h handball",
+    "level": 3,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/z9r5tdrIWP-U1wsQ5WoEpZKCqXCiTTyOQJuwAoW3nnE.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/z9r5tdrIWP-U1wsQ5WoEpZKCqXCiTTyOQJuwAoW3nnE.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/z9r5tdrIWP-U1wsQ5WoEpZKCqXCiTTyOQJuwAoW3nnE.png"
+    }
+   },
+   "attackCount": 7,
+   "districtCount": 2,
+   "districtsDestroyed": 2,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 3684
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 2695
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#2LQ92P22U",
+    "name": "said me jk",
+    "level": 2,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/ZyzMJw1fF2MZLayI-sXEkaJaZNrcANWQamgN_9UoueE.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/ZyzMJw1fF2MZLayI-sXEkaJaZNrcANWQamgN_9UoueE.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/ZyzMJw1fF2MZLayI-sXEkaJaZNrcANWQamgN_9UoueE.png"
+    }
+   },
+   "attackCount": 7,
+   "districtCount": 2,
+   "districtsDestroyed": 2,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 3676
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 2785
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#2LG20RPU2",
+    "name": "⚔️Lendários⚔️",
+    "level": 4,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/PhVGDsODgOSnU8OY_iZZl4LjeCHqTFmayfXi1HOrHWI.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/PhVGDsODgOSnU8OY_iZZl4LjeCHqTFmayfXi1HOrHWI.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/PhVGDsODgOSnU8OY_iZZl4LjeCHqTFmayfXi1HOrHWI.png"
+    }
+   },
+   "attackCount": 7,
+   "districtCount": 2,
+   "districtsDestroyed": 2,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 3601
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 2632
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#JL2R8PUC",
+    "name": "ملوك الظلام",
+    "level": 9,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/6r76V5lyUIANJNa20cabFFbz2B50R7KwRGpksKvDdtg.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/6r76V5lyUIANJNa20cabFFbz2B50R7KwRGpksKvDdtg.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/6r76V5lyUIANJNa20cabFFbz2B50R7KwRGpksKvDdtg.png"
+    }
+   },
+   "attackCount": 3,
+   "districtCount": 2,
+   "districtsDestroyed": 1,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 2,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 2695
+    }
+   ]
+  }
+ ],
+ "defenseLog": []
+}

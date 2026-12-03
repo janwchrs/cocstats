@@ -1,0 +1,464 @@
+[
+ {
+  "result": "win",
+  "endTime": "20261128T174419.000Z",
+  "teamSize": 5,
+  "attacksPerMember": 2,
+  "battleModifier": "none",
+  "clan": {
+   "tag": "#2RC89P900",
+   "name": "Neo Sunrise",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/0XQiFJM9Cr45I0e_JVHY8LUa8VaMoFLDi2ZwpaR8TbM.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/0XQiFJM9Cr45I0e_JVHY8LUa8VaMoFLDi2ZwpaR8TbM.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/0XQiFJM9Cr45I0e_JVHY8LUa8VaMoFLDi2ZwpaR8TbM.png"
+   },
+   "clanLevel": 3,
+   "attacks": 10,
+   "stars": 14,
+   "destructionPercentage": 95.8,
+   "expEarned": 136
+  },
+  "opponent": {
+   "tag": "#2R200Q0LJ",
+   "name": "knippa coc",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/VSJzffjLbbRT_TtEM3m1S0Mq2p8pyO-1QFVrRQjmm6s.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/VSJzffjLbbRT_TtEM3m1S0Mq2p8pyO-1QFVrRQjmm6s.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/VSJzffjLbbRT_TtEM3m1S0Mq2p8pyO-1QFVrRQjmm6s.png"
+   },
+   "clanLevel": 7,
+   "stars": 6,
+   "destructionPercentage": 55.4
+  }
+ },
+ {
+  "result": "lose",
+  "endTime": "20261126T182411.000Z",
+  "teamSize": 5,
+  "attacksPerMember": 2,
+  "battleModifier": "none",
+  "clan": {
+   "tag": "#2RC89P900",
+   "name": "Neo Sunrise",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png"
+   },
+   "clanLevel": 2,
+   "attacks": 10,
+   "stars": 14,
+   "destructionPercentage": 97.8,
+   "expEarned": 81
+  },
+  "opponent": {
+   "tag": "#208QYCRGV",
+   "name": "MY FREHDS TJK2",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/yzEGPFP5T5XQ_GNFE993EMjGEJHFgE0lYrkNvWkGnrw.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/yzEGPFP5T5XQ_GNFE993EMjGEJHFgE0lYrkNvWkGnrw.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/yzEGPFP5T5XQ_GNFE993EMjGEJHFgE0lYrkNvWkGnrw.png"
+   },
+   "clanLevel": 15,
+   "stars": 14,
+   "destructionPercentage": 98.2
+  }
+ },
+ {
+  "result": "win",
+  "endTime": "20261124T154413.000Z",
+  "teamSize": 5,
+  "attacksPerMember": 2,
+  "battleModifier": "none",
+  "clan": {
+   "tag": "#2RC89P900",
+   "name": "Neo Sunrise",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png"
+   },
+   "clanLevel": 2,
+   "attacks": 8,
+   "stars": 12,
+   "destructionPercentage": 95.8,
+   "expEarned": 127
+  },
+  "opponent": {
+   "tag": "#2GYQ8VGYV",
+   "name": "French tueur2.0",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/a-LXEhGBqTHqbN1mRJYrdU3mb4jZlUcPsfvCdCNW5Ak.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/a-LXEhGBqTHqbN1mRJYrdU3mb4jZlUcPsfvCdCNW5Ak.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/a-LXEhGBqTHqbN1mRJYrdU3mb4jZlUcPsfvCdCNW5Ak.png"
+   },
+   "clanLevel": 9,
+   "stars": 11,
+   "destructionPercentage": 77.0
+  }
+ },
+ {
+  "result": "win",
+  "endTime": "20261121T153851.000Z",
+  "teamSize": 5,
+  "attacksPerMember": 2,
+  "battleModifier": "none",
+  "clan": {
+   "tag": "#2RC89P900",
+   "name": "Neo Sunrise",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png"
+   },
+   "clanLevel": 2,
+   "attacks": 8,
+   "stars": 15,
+   "destructionPercentage": 100.0,
+   "expEarned": 131
+  },
+  "opponent": {
+   "tag": "#2R9UJQPUQ",
+   "name": "AKATSUKI",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/pXBWx1_jnxKGBuC66WaNPW8vfNT6JcH0s8y427gn-Gw.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/pXBWx1_jnxKGBuC66WaNPW8vfNT6JcH0s8y427gn-Gw.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/pXBWx1_jnxKGBuC66WaNPW8vfNT6JcH0s8y427gn-Gw.png"
+   },
+   "clanLevel": 4,
+   "stars": 14,
+   "destructionPercentage": 99.2
+  }
+ },
+ {
+  "result": "tie",
+  "endTime": "20261119T143111.000Z",
+  "teamSize": 5,
+  "attacksPerMember": 2,
+  "battleModifier": "none",
+  "clan": {
+   "tag": "#2RC89P900",
+   "name": "Neo Sunrise",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png"
+   },
+   "clanLevel": 2,
+   "attacks": 7,
+   "stars": 15,
+   "destructionPercentage": 100.0,
+   "expEarned": 74
+  },
+  "opponent": {
+   "tag": "#2G22YR2GG",
+   "name": "iran king",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/4EGFYL-W0P_cFSpeMDlmNpaLMtuenuJx8Oym32vxnEk.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/4EGFYL-W0P_cFSpeMDlmNpaLMtuenuJx8Oym32vxnEk.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/4EGFYL-W0P_cFSpeMDlmNpaLMtuenuJx8Oym32vxnEk.png"
+   },
+   "clanLevel": 15,
+   "stars": 15,
+   "destructionPercentage": 100.0
+  }
+ },
+ {
+  "result": "lose",
+  "endTime": "20261115T193319.000Z",
+  "teamSize": 5,
+  "attacksPerMember": 2,
+  "battleModifier": "none",
+  "clan": {
+   "tag": "#2RC89P900",
+   "name": "Neo Sunrise",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png"
+   },
+   "clanLevel": 2,
+   "attacks": 8,
+   "stars": 12,
+   "destructionPercentage": 95.6,
+   "expEarned": 74
+  },
+  "opponent": {
+   "tag": "#8U2G0Y2P",
+   "name": "wasHiNgtoN dc",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/OwnE-6cGyH-pD2-NJHcb0MTY5AQkAvbxJeppQ2swBRs.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/OwnE-6cGyH-pD2-NJHcb0MTY5AQkAvbxJeppQ2swBRs.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/OwnE-6cGyH-pD2-NJHcb0MTY5AQkAvbxJeppQ2swBRs.png"
+   },
+   "clanLevel": 16,
+   "stars": 14,
+   "destructionPercentage": 99.6
+  }
+ },
+ {
+  "result": "lose",
+  "endTime": "20261112T135348.000Z",
+  "teamSize": 5,
+  "attacksPerMember": 2,
+  "battleModifier": "none",
+  "clan": {
+   "tag": "#2RC89P900",
+   "name": "Neo Sunrise",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png"
+   },
+   "clanLevel": 2,
+   "attacks": 6,
+   "stars": 13,
+   "destructionPercentage": 94.0,
+   "expEarned": 63
+  },
+  "opponent": {
+   "tag": "#2U8JQ2J28",
+   "name": "........",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/JOnEdb8kMGHdd6Rv2FVNSCSMM3CCxdzXuJw8rZid4ZE.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/JOnEdb8kMGHdd6Rv2FVNSCSMM3CCxdzXuJw8rZid4ZE.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/JOnEdb8kMGHdd6Rv2FVNSCSMM3CCxdzXuJw8rZid4ZE.png"
+   },
+   "clanLevel": 2,
+   "stars": 14,
+   "destructionPercentage": 97.8
+  }
+ },
+ {
+  "result": "lose",
+  "endTime": "20261109T092835.000Z",
+  "teamSize": 5,
+  "attacksPerMember": 2,
+  "battleModifier": "none",
+  "clan": {
+   "tag": "#2RC89P900",
+   "name": "Neo Sunrise",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png"
+   },
+   "clanLevel": 2,
+   "attacks": 5,
+   "stars": 13,
+   "destructionPercentage": 95.4,
+   "expEarned": 64
+  },
+  "opponent": {
+   "tag": "#2CPPGVYC0",
+   "name": "CELESTIAL",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/0Tn2LL5viQAxS_aXZoTj9KXnpuwlpboejgZuRmfodlM.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/0Tn2LL5viQAxS_aXZoTj9KXnpuwlpboejgZuRmfodlM.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/0Tn2LL5viQAxS_aXZoTj9KXnpuwlpboejgZuRmfodlM.png"
+   },
+   "clanLevel": 3,
+   "stars": 15,
+   "destructionPercentage": 100.0
+  }
+ },
+ {
+  "result": "lose",
+  "endTime": "20261107T065408.000Z",
+  "teamSize": 5,
+  "attacksPerMember": 2,
+  "battleModifier": "none",
+  "clan": {
+   "tag": "#2RC89P900",
+   "name": "Neo Sunrise",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png"
+   },
+   "clanLevel": 2,
+   "attacks": 5,
+   "stars": 14,
+   "destructionPercentage": 93.0,
+   "expEarned": 58
+  },
+  "opponent": {
+   "tag": "#2LUYCG0Y2",
+   "name": "Heat the wave",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/EozidtVIfthmj6KTyf3njfEf7Vr7QR0G33qKvGkb4hM.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/EozidtVIfthmj6KTyf3njfEf7Vr7QR0G33qKvGkb4hM.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/EozidtVIfthmj6KTyf3njfEf7Vr7QR0G33qKvGkb4hM.png"
+   },
+   "clanLevel": 2,
+   "stars": 14,
+   "destructionPercentage": 95.0
+  }
+ },
+ {
+  "result": "win",
+  "endTime": "20261031T120203.000Z",
+  "teamSize": 5,
+  "attacksPerMember": 2,
+  "battleModifier": "none",
+  "clan": {
+   "tag": "#2RC89P900",
+   "name": "Neo Sunrise",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png"
+   },
+   "clanLevel": 2,
+   "attacks": 5,
+   "stars": 15,
+   "destructionPercentage": 100.0,
+   "expEarned": 110
+  },
+  "opponent": {
+   "tag": "#2CJG9PG0L",
+   "name": "بهترین ها",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/1ureMMNUP25dexUSk6R1EPSmaOskQFDxP-guI-kDN5g.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/1ureMMNUP25dexUSk6R1EPSmaOskQFDxP-guI-kDN5g.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/1ureMMNUP25dexUSk6R1EPSmaOskQFDxP-guI-kDN5g.png"
+   },
+   "clanLevel": 2,
+   "stars": 13,
+   "destructionPercentage": 93.0
+  }
+ },
+ {
+  "result": "win",
+  "endTime": "20261029T113804.000Z",
+  "teamSize": 5,
+  "attacksPerMember": 2,
+  "battleModifier": "none",
+  "clan": {
+   "tag": "#2RC89P900",
+   "name": "Neo Sunrise",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/p8aQrA2iVBvm_7kq8ISC-4-Bqotd8S2vug2YtUDnESU.png"
+   },
+   "clanLevel": 2,
+   "attacks": 6,
+   "stars": 14,
+   "destructionPercentage": 98.2,
+   "expEarned": 110
+  },
+  "opponent": {
+   "tag": "#2JP8LY9YG",
+   "name": "پراچان",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/JY373iarerfFfuLFE9CLSp8XgmPhsEs5bbiKj_nUF8M.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/JY373iarerfFfuLFE9CLSp8XgmPhsEs5bbiKj_nUF8M.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/JY373iarerfFfuLFE9CLSp8XgmPhsEs5bbiKj_nUF8M.png"
+   },
+   "clanLevel": 2,
+   "stars": 8,
+   "destructionPercentage": 78.6
+  }
+ },
+ {
+  "result": "win",
+  "endTime": "20261022T122153.000Z",
+  "teamSize": 5,
+  "attacksPerMember": 2,
+  "battleModifier": "none",
+  "clan": {
+   "tag": "#2RC89P900",
+   "name": "Neo Sunrise",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/s0eiy-eMiC617auw46oUsDTnr8qa7KLCw3CJJ2SZNsQ.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/s0eiy-eMiC617auw46oUsDTnr8qa7KLCw3CJJ2SZNsQ.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/s0eiy-eMiC617auw46oUsDTnr8qa7KLCw3CJJ2SZNsQ.png"
+   },
+   "clanLevel": 1,
+   "attacks": 8,
+   "stars": 15,
+   "destructionPercentage": 100.0,
+   "expEarned": 110
+  },
+  "opponent": {
+   "tag": "#2RCUJL0CL",
+   "name": "SHARK",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/kGMxUu71-wsTeVOudupsQMyXBaReSEkSlL8LsIpA5Cc.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/kGMxUu71-wsTeVOudupsQMyXBaReSEkSlL8LsIpA5Cc.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/kGMxUu71-wsTeVOudupsQMyXBaReSEkSlL8LsIpA5Cc.png"
+   },
+   "clanLevel": 2,
+   "stars": 14,
+   "destructionPercentage": 98.6
+  }
+ },
+ {
+  "result": "lose",
+  "endTime": "20261020T113933.000Z",
+  "teamSize": 5,
+  "attacksPerMember": 2,
+  "battleModifier": "none",
+  "clan": {
+   "tag": "#2RC89P900",
+   "name": "Neo Sunrise",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/s0eiy-eMiC617auw46oUsDTnr8qa7KLCw3CJJ2SZNsQ.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/s0eiy-eMiC617auw46oUsDTnr8qa7KLCw3CJJ2SZNsQ.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/s0eiy-eMiC617auw46oUsDTnr8qa7KLCw3CJJ2SZNsQ.png"
+   },
+   "clanLevel": 1,
+   "attacks": 9,
+   "stars": 14,
+   "destructionPercentage": 97.2,
+   "expEarned": 56
+  },
+  "opponent": {
+   "tag": "#2ULRJ9Y8V",
+   "name": "ShanksMyanmar",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/DcHcgP14dK0OPmf_G77JtangGL7_5u6oAOWUbbXP8Yw.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/DcHcgP14dK0OPmf_G77JtangGL7_5u6oAOWUbbXP8Yw.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/DcHcgP14dK0OPmf_G77JtangGL7_5u6oAOWUbbXP8Yw.png"
+   },
+   "clanLevel": 1,
+   "stars": 14,
+   "destructionPercentage": 98.2
+  }
+ },
+ {
+  "result": "win",
+  "endTime": "20261018T092721.000Z",
+  "teamSize": 5,
+  "attacksPerMember": 2,
+  "battleModifier": "none",
+  "clan": {
+   "tag": "#2RC89P900",
+   "name": "Neo Sunrise",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/s0eiy-eMiC617auw46oUsDTnr8qa7KLCw3CJJ2SZNsQ.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/s0eiy-eMiC617auw46oUsDTnr8qa7KLCw3CJJ2SZNsQ.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/s0eiy-eMiC617auw46oUsDTnr8qa7KLCw3CJJ2SZNsQ.png"
+   },
+   "clanLevel": 1,
+   "attacks": 7,
+   "stars": 13,
+   "destructionPercentage": 96.2,
+   "expEarned": 106
+  },
+  "opponent": {
+   "tag": "#2RV2V022U",
+   "name": "king shipon",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/DcHcgP14dK0OPmf_G77JtangGL7_5u6oAOWUbbXP8Yw.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/DcHcgP14dK0OPmf_G77JtangGL7_5u6oAOWUbbXP8Yw.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/DcHcgP14dK0OPmf_G77JtangGL7_5u6oAOWUbbXP8Yw.png"
+   },
+   "clanLevel": 1,
+   "stars": 4,
+   "destructionPercentage": 40.6
+  }
+ }
+]

@@ -1,0 +1,154 @@
+{
+ "state": "ended",
+ "startTime": "20261106T070000.000Z",
+ "endTime": "20261109T070000.000Z",
+ "capitalTotalLoot": 18445,
+ "raidsCompleted": 3,
+ "totalAttacks": 18,
+ "enemyDistrictsDestroyed": 6,
+ "offensiveReward": 53,
+ "defensiveReward": 0,
+ "attackLog": [
+  {
+   "defender": {
+    "tag": "#20GUY2L",
+    "name": "DUMPA FAMILY",
+    "level": 5,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/5ivMsP9isIGTNT1fgwHtoRe_45rNvRpE0AYnw_KV2Y0.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/5ivMsP9isIGTNT1fgwHtoRe_45rNvRpE0AYnw_KV2Y0.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/5ivMsP9isIGTNT1fgwHtoRe_45rNvRpE0AYnw_KV2Y0.png"
+    }
+   },
+   "attackCount": 4,
+   "districtCount": 2,
+   "districtsDestroyed": 2,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 3060
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 1872
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#2CPJUP8V",
+    "name": "Leagend Malaya",
+    "level": 9,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/6r76V5lyUIANJNa20cabFFbz2B50R7KwRGpksKvDdtg.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/6r76V5lyUIANJNa20cabFFbz2B50R7KwRGpksKvDdtg.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/6r76V5lyUIANJNa20cabFFbz2B50R7KwRGpksKvDdtg.png"
+    }
+   },
+   "attackCount": 6,
+   "districtCount": 2,
+   "districtsDestroyed": 2,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 3727
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 1817
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#92J0R8U9",
+    "name": "GTA clan",
+    "level": 6,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/6nMTcfkFAnMU4m5iqEyWT5_YP9nWWReUX7FL6zZPWJg.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/6nMTcfkFAnMU4m5iqEyWT5_YP9nWWReUX7FL6zZPWJg.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/6nMTcfkFAnMU4m5iqEyWT5_YP9nWWReUX7FL6zZPWJg.png"
+    }
+   },
+   "attackCount": 6,
+   "districtCount": 2,
+   "districtsDestroyed": 2,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 3496
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 2628
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#Y8P80GLJ",
+    "name": "Hatty's Gems",
+    "level": 5,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/M_TQGTABYb6X7pT1E0vUEjN0bfQ_g4eYaqHxoUibNqU.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/M_TQGTABYb6X7pT1E0vUEjN0bfQ_g4eYaqHxoUibNqU.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/M_TQGTABYb6X7pT1E0vUEjN0bfQ_g4eYaqHxoUibNqU.png"
+    }
+   },
+   "attackCount": 2,
+   "districtCount": 2,
+   "districtsDestroyed": 0,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 2,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 1,
+     "destructionPercent": 83,
+     "stars": 2,
+     "attackCount": 2,
+     "totalLooted": 1845
+    }
+   ]
+  }
+ ],
+ "defenseLog": []
+}

@@ -2,28 +2,28 @@
  "tag": "#RYCJ9QCC9",
  "name": "DonJaw",
  "townHallLevel": 8,
- "expLevel": 40,
- "trophies": 64,
+ "expLevel": 41,
+ "trophies": 104,
  "bestTrophies": 303,
  "warStars": 0,
  "attackWins": 0,
  "defenseWins": 0,
  "builderHallLevel": 5,
- "builderBaseTrophies": 1561,
- "bestBuilderBaseTrophies": 1561,
+ "builderBaseTrophies": 1578,
+ "bestBuilderBaseTrophies": 1612,
  "role": "member",
  "warPreference": "in",
- "donations": 0,
+ "donations": 15,
  "donationsReceived": 0,
  "clanCapitalContributions": 13169,
  "clan": {
-  "tag": "#2CCPLPP90",
-  "name": "Clash of Ants",
+  "tag": "#2RC89P900",
+  "name": "Neo Sunrise",
   "clanLevel": 3,
   "badgeUrls": {
-   "small": "https://api-assets.clashofclans.com/badges/70/1Pd-huhZl7FMT9QEGOmKkkB8SNHTLVxmchRuD49lgCE.png",
-   "large": "https://api-assets.clashofclans.com/badges/512/1Pd-huhZl7FMT9QEGOmKkkB8SNHTLVxmchRuD49lgCE.png",
-   "medium": "https://api-assets.clashofclans.com/badges/200/1Pd-huhZl7FMT9QEGOmKkkB8SNHTLVxmchRuD49lgCE.png"
+   "small": "https://api-assets.clashofclans.com/badges/70/0XQiFJM9Cr45I0e_JVHY8LUa8VaMoFLDi2ZwpaR8TbM.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/0XQiFJM9Cr45I0e_JVHY8LUa8VaMoFLDi2ZwpaR8TbM.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/0XQiFJM9Cr45I0e_JVHY8LUa8VaMoFLDi2ZwpaR8TbM.png"
   }
  },
  "leagueTier": {
@@ -73,10 +73,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 2,
-   "value": 205,
+   "value": 208,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 205",
+   "completionInfo": "Total obstacles removed: 208",
    "village": "home"
   },
   {
@@ -91,19 +91,19 @@
   {
    "name": "Gold Grab",
    "stars": 2,
-   "value": 24434630,
+   "value": 28103735,
    "target": 100000000,
    "info": "Steal 100000000 Gold",
-   "completionInfo": "Total Gold looted: 24434630",
+   "completionInfo": "Total Gold looted: 28103735",
    "village": "home"
   },
   {
    "name": "Elixir Escapade",
    "stars": 2,
-   "value": 24234175,
+   "value": 28003840,
    "target": 100000000,
    "info": "Steal 100000000 elixir",
-   "completionInfo": "Total Elixir looted: 24234175",
+   "completionInfo": "Total Elixir looted: 28003840",
    "village": "home"
   },
   {
@@ -117,47 +117,47 @@
   },
   {
    "name": "Empire Builder",
-   "stars": 2,
-   "value": 3,
+   "stars": 3,
+   "value": 4,
    "target": 4,
    "info": "Upgrade Clan Castle to level 4",
-   "completionInfo": "Current Clan Castle level: 3",
+   "completionInfo": "Current Clan Castle level: 4",
    "village": "home"
   },
   {
    "name": "Wall Buster",
    "stars": 2,
-   "value": 131,
+   "value": 132,
    "target": 2000,
    "info": "Destroy 2000 Walls in Multiplayer battles",
-   "completionInfo": "Total Walls destroyed: 131",
+   "completionInfo": "Total Walls destroyed: 132",
    "village": "home"
   },
   {
    "name": "Humiliator",
    "stars": 1,
-   "value": 83,
+   "value": 88,
    "target": 100,
    "info": "Destroy 100 Town Halls in Multiplayer battles",
-   "completionInfo": "Total Town Halls destroyed: 83",
+   "completionInfo": "Total Town Halls destroyed: 88",
    "village": "home"
   },
   {
    "name": "Union Buster",
    "stars": 1,
-   "value": 209,
+   "value": 222,
    "target": 250,
    "info": "Destroy 250 Builder's Huts in Multiplayer battles",
-   "completionInfo": "Total Builder's Huts destroyed: 209",
+   "completionInfo": "Total Builder's Huts destroyed: 222",
    "village": "home"
   },
   {
    "name": "Conqueror",
    "stars": 1,
-   "value": 91,
+   "value": 96,
    "target": 250,
    "info": "Win 250 Multiplayer battles",
-   "completionInfo": "Total multiplayer battles won: 91",
+   "completionInfo": "Total multiplayer battles won: 96",
    "village": "home"
   },
   {
@@ -172,28 +172,28 @@
   {
    "name": "Friend in Need",
    "stars": 0,
-   "value": 0,
+   "value": 15,
    "target": 100,
    "info": "Donate 100 capacity worth of reinforcements to Clanmates",
-   "completionInfo": "Total capacity donated: 0",
+   "completionInfo": "Total capacity donated: 15",
    "village": "home"
   },
   {
    "name": "Mortar Mauler",
    "stars": 1,
-   "value": 172,
+   "value": 187,
    "target": 500,
    "info": "Destroy 500 Mortars in Multiplayer battles",
-   "completionInfo": "Total Mortars destroyed: 172",
+   "completionInfo": "Total Mortars destroyed: 187",
    "village": "home"
   },
   {
    "name": "Heroic Heist",
    "stars": 1,
-   "value": 61548,
+   "value": 71000,
    "target": 250000,
    "info": "Steal 250000 Dark Elixir",
-   "completionInfo": "Total Dark Elixir looted: 61548",
+   "completionInfo": "Total Dark Elixir looted: 71000",
    "village": "home"
   },
   {
@@ -235,10 +235,10 @@
   {
    "name": "Clan War Wealth",
    "stars": 1,
-   "value": 12959178,
+   "value": 13359178,
    "target": 15000000,
    "info": "Collect 15000000 Gold from the Clan Castle",
-   "completionInfo": "Total Gold collected in Clan War bonuses: 12959178",
+   "completionInfo": "Total Gold collected in Clan War bonuses: 13359178",
    "village": "home"
   },
   {
@@ -289,19 +289,19 @@
   {
    "name": "Un-Build It",
    "stars": 1,
-   "value": 64,
+   "value": 67,
    "target": 100,
    "info": "Destroy 100 Builder Halls in Builder Battles",
-   "completionInfo": "Total Builder Halls destroyed: 64",
+   "completionInfo": "Total Builder Halls destroyed: 67",
    "village": "builderBase"
   },
   {
    "name": "Champion Builder",
    "stars": 2,
-   "value": 1561,
+   "value": 1612,
    "target": 3000,
    "info": "Achieve a total of 3000 trophies in Builder Battles",
-   "completionInfo": "Builder Trophy record: 1561",
+   "completionInfo": "Builder Trophy record: 1612",
    "village": "builderBase"
   },
   {
@@ -361,10 +361,10 @@
   {
    "name": "Well Seasoned",
    "stars": 1,
-   "value": 11590,
+   "value": 11770,
    "target": 15000,
    "info": "Earn 15000 points in Season Challenges",
-   "completionInfo": "Total Season Challenges points: 11590",
+   "completionInfo": "Total Season Challenges points: 11770",
    "village": "home"
   },
   {
@@ -579,13 +579,13 @@
  "troops": [
   {
    "name": "Barbarian",
-   "level": 4,
+   "level": 5,
    "maxLevel": 14,
    "village": "home"
   },
   {
    "name": "Archer",
-   "level": 4,
+   "level": 5,
    "maxLevel": 15,
    "village": "home"
   },
@@ -609,7 +609,7 @@
   },
   {
    "name": "Balloon",
-   "level": 4,
+   "level": 5,
    "maxLevel": 14,
    "village": "home"
   },
@@ -687,7 +687,7 @@
   },
   {
    "name": "Boxer Giant",
-   "level": 6,
+   "level": 8,
    "maxLevel": 20,
    "village": "builderBase"
   },
@@ -785,7 +785,7 @@
  "heroes": [
   {
    "name": "Barbarian King",
-   "level": 12,
+   "level": 13,
    "maxLevel": 115,
    "equipment": [
     {
@@ -805,12 +805,12 @@
   },
   {
    "name": "Archer Queen",
-   "level": 4,
+   "level": 6,
    "maxLevel": 115,
    "equipment": [
     {
      "name": "Invisibility Vial",
-     "level": 7,
+     "level": 8,
      "maxLevel": 18,
      "village": "home"
     },
@@ -833,7 +833,7 @@
  "heroEquipment": [
   {
    "name": "Invisibility Vial",
-   "level": 7,
+   "level": 8,
    "maxLevel": 18,
    "village": "home"
   },
@@ -877,7 +877,7 @@
   },
   {
    "name": "Rage Spell",
-   "level": 4,
+   "level": 5,
    "maxLevel": 7,
    "village": "home"
   },
