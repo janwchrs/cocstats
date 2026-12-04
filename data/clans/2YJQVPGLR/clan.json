@@ -16,7 +16,7 @@
   "medium": "https://api-assets.clashofclans.com/badges/200/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png"
  },
  "clanLevel": 19,
- "clanPoints": 90850,
+ "clanPoints": 90750,
  "clanBuilderBasePoints": 34509,
  "clanCapitalPoints": 2644,
  "capitalLeague": {
@@ -59,7 +59,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
     }
    },
-   "trophies": 591,
+   "trophies": 624,
    "builderBaseTrophies": 3782,
    "clanRank": 1,
    "previousClanRank": 1,
@@ -113,12 +113,12 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
     }
    },
-   "trophies": 787,
+   "trophies": 827,
    "builderBaseTrophies": 4267,
    "clanRank": 2,
    "previousClanRank": 2,
-   "donations": 350,
-   "donationsReceived": 259,
+   "donations": 488,
+   "donationsReceived": 274,
    "playerHouse": {
     "elements": [
      {
@@ -223,7 +223,7 @@
    "builderBaseTrophies": 3231,
    "clanRank": 4,
    "previousClanRank": 4,
-   "donations": 0,
+   "donations": 53,
    "donationsReceived": 0,
    "playerHouse": {
     "elements": [
@@ -276,7 +276,7 @@
    "builderBaseTrophies": 2989,
    "clanRank": 5,
    "previousClanRank": 5,
-   "donations": 227,
+   "donations": 282,
    "donationsReceived": 0,
    "playerHouse": {
     "elements": [
@@ -325,7 +325,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png"
     }
    },
-   "trophies": 112,
+   "trophies": 130,
    "builderBaseTrophies": 3068,
    "clanRank": 6,
    "previousClanRank": 6,
@@ -485,12 +485,12 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/g7m9aF8YoYj9b0olPsyT4eUIxyYEmkqr53wYxWmzpE4.png"
     }
    },
-   "trophies": 213,
+   "trophies": 252,
    "builderBaseTrophies": 3499,
    "clanRank": 9,
    "previousClanRank": 9,
    "donations": 144,
-   "donationsReceived": 606,
+   "donationsReceived": 750,
    "playerHouse": {
     "elements": [
      {
@@ -591,12 +591,12 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png"
     }
    },
-   "trophies": 365,
+   "trophies": 379,
    "builderBaseTrophies": 3377,
    "clanRank": 11,
    "previousClanRank": 11,
    "donations": 539,
-   "donationsReceived": 226,
+   "donationsReceived": 256,
    "playerHouse": {
     "elements": [
      {
@@ -644,7 +644,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png"
     }
    },
-   "trophies": 88,
+   "trophies": 114,
    "builderBaseTrophies": 2906,
    "clanRank": 12,
    "previousClanRank": 12,
@@ -697,7 +697,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
     }
    },
-   "trophies": 356,
+   "trophies": 372,
    "builderBaseTrophies": 3705,
    "clanRank": 13,
    "previousClanRank": 13,
@@ -909,7 +909,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/yIfqSgrhiYRcuMbAPCoeCj1FTmfylCLxnrAljEZc8K0.png"
     }
    },
-   "trophies": 59,
+   "trophies": 135,
    "builderBaseTrophies": 2997,
    "clanRank": 17,
    "previousClanRank": 17,
@@ -1068,12 +1068,12 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/0eDMQmsiZ0gs8xzViGfVETnYjwzgELTKwYhH3izevT4.png"
     }
    },
-   "trophies": 105,
+   "trophies": 165,
    "builderBaseTrophies": 4711,
    "clanRank": 20,
    "previousClanRank": 20,
-   "donations": 0,
-   "donationsReceived": 53,
+   "donations": 15,
+   "donationsReceived": 212,
    "playerHouse": {
     "elements": [
      {
@@ -1391,7 +1391,7 @@
    "builderBaseTrophies": 3506,
    "clanRank": 26,
    "previousClanRank": 26,
-   "donations": 4,
+   "donations": 34,
    "donationsReceived": 0,
    "playerHouse": {
     "elements": [
@@ -1592,18 +1592,18 @@
     }
    },
    "leagueTier": {
-    "id": 105000016,
-    "name": "Witch League 16",
+    "id": 105000015,
+    "name": "Valkyrie League 15",
     "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leaguetiers/125/a3zg3PSqri2WrWD8tGzKs0hJ5OrND1Rx1SJ45f5O0gE.png",
-     "large": "https://api-assets.clashofclans.com/leaguetiers/326/a3zg3PSqri2WrWD8tGzKs0hJ5OrND1Rx1SJ45f5O0gE.png"
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/vT-0ssHYx5zJbBbbjB5NHPXnlHk76MDxJmG7iKmghc4.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/vT-0ssHYx5zJbBbbjB5NHPXnlHk76MDxJmG7iKmghc4.png"
     }
    },
    "trophies": 0,
    "builderBaseTrophies": 2866,
    "clanRank": 30,
    "previousClanRank": 30,
-   "donations": 0,
+   "donations": 4,
    "donationsReceived": 0,
    "playerHouse": {
     "elements": [
@@ -2359,7 +2359,7 @@
    "name": "PizzaMine1134",
    "role": "member",
    "townHallLevel": 16,
-   "expLevel": 126,
+   "expLevel": 127,
    "league": {
     "id": 29000000,
     "name": "Unranked",

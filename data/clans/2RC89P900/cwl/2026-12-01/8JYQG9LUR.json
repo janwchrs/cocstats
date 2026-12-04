@@ -1,5 +1,5 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "preparationStartTime": "20261202T082641.000Z",
  "startTime": "20261203T082639.000Z",
@@ -13,22 +13,40 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/1Q84dGwmA8X0I7t1PGoL1keU5x1znFp2Wfcjnb6VKQQ.png"
   },
   "clanLevel": 7,
-  "attacks": 1,
-  "stars": 3,
-  "destructionPercentage": 6.666666666666667,
+  "attacks": 3,
+  "stars": 9,
+  "destructionPercentage": 20.0,
   "members": [
    {
     "tag": "#Q8C9VGQVQ",
     "name": "fhedan",
     "townhallLevel": 16,
     "mapPosition": 3,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#YGP9JUPQG",
+     "defenderTag": "#Q8C9VGQVQ",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 5,
+     "duration": 145
+    }
    },
    {
     "tag": "#LVQJPRYR0",
     "name": "SIR SAUD",
     "townhallLevel": 13,
     "mapPosition": 9,
+    "attacks": [
+     {
+      "attackerTag": "#LVQJPRYR0",
+      "defenderTag": "#R8JRJVCQL",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 7,
+      "duration": 73
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -68,35 +86,85 @@
       "duration": 124
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#YQ2GUR2J",
+     "defenderTag": "#2L9YU2PGQ",
+     "stars": 2,
+     "destructionPercentage": 92,
+     "order": 9,
+     "duration": 158
+    }
    },
    {
     "tag": "#LR9LJRC8U",
     "name": "3z",
     "townhallLevel": 16,
     "mapPosition": 2,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#LR9LJRC8U",
+      "defenderTag": "#PGYGYVP0J",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 6,
+      "duration": 108
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#9VUP9Y0YV",
+     "defenderTag": "#LR9LJRC8U",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 10,
+     "duration": 138
+    }
    },
    {
     "tag": "#QUJG0U029",
     "name": "Muslim",
     "townhallLevel": 13,
     "mapPosition": 7,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0YRQ9C8G",
+     "defenderTag": "#QUJG0U029",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 13,
+     "duration": 96
+    }
    },
    {
     "tag": "#QUU2GPY88",
     "name": "بابلو سكوبار",
     "townhallLevel": 10,
     "mapPosition": 14,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#QQQP0GGRQ",
+     "defenderTag": "#QUU2GPY88",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 8,
+     "duration": 86
+    }
    },
    {
     "tag": "#9CCLC0QU8",
     "name": "القبطان",
     "townhallLevel": 12,
     "mapPosition": 10,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#G00VPYRP9",
+     "defenderTag": "#9CCLC0QU8",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 14,
+     "duration": 79
+    }
    },
    {
     "tag": "#908PQGCC8",
@@ -125,7 +193,15 @@
     "name": "S o p r n o s",
     "townhallLevel": 11,
     "mapPosition": 12,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#PGYGYVP0J",
+     "defenderTag": "#G88C0LCLU",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 11,
+     "duration": 73
+    }
    },
    {
     "tag": "#8899YGJ8C",
@@ -147,7 +223,15 @@
     "name": "Mstrynw",
     "townhallLevel": 13,
     "mapPosition": 6,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#PLGPJ02PQ",
+     "defenderTag": "#9Q0UPJCQJ",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 12,
+     "duration": 72
+    }
    },
    {
     "tag": "#Q889P0UVG",
@@ -167,16 +251,34 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/POTGM5VeTUKTx4j2fWEC2Ab26fA2FU2F7B87lezpsO0.png"
   },
   "clanLevel": 11,
-  "attacks": 3,
-  "stars": 9,
-  "destructionPercentage": 20.0,
+  "attacks": 11,
+  "stars": 32,
+  "destructionPercentage": 72.8,
   "members": [
    {
     "tag": "#PGYGYVP0J",
     "name": "GANG",
     "townhallLevel": 13,
     "mapPosition": 8,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#PGYGYVP0J",
+      "defenderTag": "#G88C0LCLU",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 11,
+      "duration": 73
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#LR9LJRC8U",
+     "defenderTag": "#PGYGYVP0J",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 6,
+     "duration": 108
+    }
    },
    {
     "tag": "#20RQ9YUUG",
@@ -222,6 +324,16 @@
     "name": "AKASH",
     "townhallLevel": 17,
     "mapPosition": 1,
+    "attacks": [
+     {
+      "attackerTag": "#9VUP9Y0YV",
+      "defenderTag": "#LR9LJRC8U",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 10,
+      "duration": 138
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -236,6 +348,16 @@
     "name": "RAJ",
     "townhallLevel": 18,
     "mapPosition": 2,
+    "attacks": [
+     {
+      "attackerTag": "#PLGPJ02PQ",
+      "defenderTag": "#9Q0UPJCQJ",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 12,
+      "duration": 72
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -243,6 +365,16 @@
     "name": "mahabul Islam",
     "townhallLevel": 10,
     "mapPosition": 9,
+    "attacks": [
+     {
+      "attackerTag": "#QQQP0GGRQ",
+      "defenderTag": "#QUU2GPY88",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 8,
+      "duration": 86
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -260,13 +392,31 @@
       "duration": 145
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#LVQJPRYR0",
+     "defenderTag": "#R8JRJVCQL",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 7,
+     "duration": 73
+    }
    },
    {
     "tag": "#YQ2GUR2J",
     "name": "Dx Sabbir",
     "townhallLevel": 15,
     "mapPosition": 4,
+    "attacks": [
+     {
+      "attackerTag": "#YQ2GUR2J",
+      "defenderTag": "#2L9YU2PGQ",
+      "stars": 2,
+      "destructionPercentage": 92,
+      "order": 9,
+      "duration": 158
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -281,6 +431,16 @@
     "name": "SHADOW",
     "townhallLevel": 15,
     "mapPosition": 6,
+    "attacks": [
+     {
+      "attackerTag": "#P0YRQ9C8G",
+      "defenderTag": "#QUJG0U029",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 13,
+      "duration": 96
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -305,6 +465,16 @@
     "name": "Speed Star",
     "townhallLevel": 13,
     "mapPosition": 7,
+    "attacks": [
+     {
+      "attackerTag": "#G00VPYRP9",
+      "defenderTag": "#9CCLC0QU8",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 14,
+      "duration": 79
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -312,6 +482,16 @@
     "name": "MD MAHABUL",
     "townhallLevel": 16,
     "mapPosition": 3,
+    "attacks": [
+     {
+      "attackerTag": "#YGP9JUPQG",
+      "defenderTag": "#Q8C9VGQVQ",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 5,
+      "duration": 145
+     }
+    ],
     "opponentAttacks": 0
    }
   ]

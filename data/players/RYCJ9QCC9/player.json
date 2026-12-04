@@ -2,7 +2,7 @@
  "tag": "#RYCJ9QCC9",
  "name": "DonJaw",
  "townHallLevel": 8,
- "expLevel": 41,
+ "expLevel": 42,
  "trophies": 104,
  "bestTrophies": 303,
  "warStars": 0,
@@ -13,8 +13,8 @@
  "bestBuilderBaseTrophies": 1612,
  "role": "member",
  "warPreference": "in",
- "donations": 15,
- "donationsReceived": 0,
+ "donations": 53,
+ "donationsReceived": 26,
  "clanCapitalContributions": 13169,
  "clan": {
   "tag": "#2RC89P900",
@@ -73,10 +73,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 2,
-   "value": 208,
+   "value": 211,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 208",
+   "completionInfo": "Total obstacles removed: 211",
    "village": "home"
   },
   {
@@ -91,19 +91,19 @@
   {
    "name": "Gold Grab",
    "stars": 2,
-   "value": 28103735,
+   "value": 29637733,
    "target": 100000000,
    "info": "Steal 100000000 Gold",
-   "completionInfo": "Total Gold looted: 28103735",
+   "completionInfo": "Total Gold looted: 29637733",
    "village": "home"
   },
   {
    "name": "Elixir Escapade",
    "stars": 2,
-   "value": 28003840,
+   "value": 29320406,
    "target": 100000000,
    "info": "Steal 100000000 elixir",
-   "completionInfo": "Total Elixir looted: 28003840",
+   "completionInfo": "Total Elixir looted: 29320406",
    "village": "home"
   },
   {
@@ -127,73 +127,73 @@
   {
    "name": "Wall Buster",
    "stars": 2,
-   "value": 132,
+   "value": 133,
    "target": 2000,
    "info": "Destroy 2000 Walls in Multiplayer battles",
-   "completionInfo": "Total Walls destroyed: 132",
+   "completionInfo": "Total Walls destroyed: 133",
    "village": "home"
   },
   {
    "name": "Humiliator",
    "stars": 1,
-   "value": 88,
+   "value": 90,
    "target": 100,
    "info": "Destroy 100 Town Halls in Multiplayer battles",
-   "completionInfo": "Total Town Halls destroyed: 88",
+   "completionInfo": "Total Town Halls destroyed: 90",
    "village": "home"
   },
   {
    "name": "Union Buster",
    "stars": 1,
-   "value": 222,
+   "value": 228,
    "target": 250,
    "info": "Destroy 250 Builder's Huts in Multiplayer battles",
-   "completionInfo": "Total Builder's Huts destroyed: 222",
+   "completionInfo": "Total Builder's Huts destroyed: 228",
    "village": "home"
   },
   {
    "name": "Conqueror",
    "stars": 1,
-   "value": 96,
+   "value": 98,
    "target": 250,
    "info": "Win 250 Multiplayer battles",
-   "completionInfo": "Total multiplayer battles won: 96",
+   "completionInfo": "Total multiplayer battles won: 98",
    "village": "home"
   },
   {
    "name": "Unbreakable",
    "stars": 0,
-   "value": 7,
+   "value": 8,
    "target": 10,
    "info": "Successfully defend against 10 attacks",
-   "completionInfo": "Total defenses won: 7",
+   "completionInfo": "Total defenses won: 8",
    "village": "home"
   },
   {
    "name": "Friend in Need",
    "stars": 0,
-   "value": 15,
+   "value": 53,
    "target": 100,
    "info": "Donate 100 capacity worth of reinforcements to Clanmates",
-   "completionInfo": "Total capacity donated: 15",
+   "completionInfo": "Total capacity donated: 53",
    "village": "home"
   },
   {
    "name": "Mortar Mauler",
    "stars": 1,
-   "value": 187,
+   "value": 194,
    "target": 500,
    "info": "Destroy 500 Mortars in Multiplayer battles",
-   "completionInfo": "Total Mortars destroyed: 187",
+   "completionInfo": "Total Mortars destroyed: 194",
    "village": "home"
   },
   {
    "name": "Heroic Heist",
    "stars": 1,
-   "value": 71000,
+   "value": 75337,
    "target": 250000,
    "info": "Steal 250000 Dark Elixir",
-   "completionInfo": "Total Dark Elixir looted: 71000",
+   "completionInfo": "Total Dark Elixir looted: 75337",
    "village": "home"
   },
   {
@@ -361,10 +361,10 @@
   {
    "name": "Well Seasoned",
    "stars": 1,
-   "value": 11770,
+   "value": 11780,
    "target": 15000,
    "info": "Earn 15000 points in Season Challenges",
-   "completionInfo": "Total Season Challenges points: 11770",
+   "completionInfo": "Total Season Challenges points: 11780",
    "village": "home"
   },
   {
@@ -871,7 +871,7 @@
   },
   {
    "name": "Healing Spell",
-   "level": 3,
+   "level": 4,
    "maxLevel": 13,
    "village": "home"
   },
@@ -889,7 +889,7 @@
   },
   {
    "name": "Earthquake Spell",
-   "level": 1,
+   "level": 2,
    "maxLevel": 8,
    "village": "home"
   }

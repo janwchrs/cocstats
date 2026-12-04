@@ -1,5 +1,5 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "preparationStartTime": "20261202T082709.000Z",
  "startTime": "20261203T082639.000Z",
@@ -57,7 +57,15 @@
       "duration": 76
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#RP2UG880Q",
+     "defenderTag": "#GVQJ0GJCQ",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 24,
+     "duration": 90
+    }
    },
    {
     "tag": "#G2J9LLGC0",
@@ -319,9 +327,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/oTg23bB276Xe9I3w-bYzQHzemoq0PXfNjroh40LX5w0.png"
   },
   "clanLevel": 7,
-  "attacks": 14,
-  "stars": 25,
-  "destructionPercentage": 62.93333333333333,
+  "attacks": 15,
+  "stars": 28,
+  "destructionPercentage": 69.6,
   "members": [
    {
     "tag": "#GC0UVG98U",
@@ -588,6 +596,16 @@
     "name": "#Draizen1731",
     "townhallLevel": 12,
     "mapPosition": 7,
+    "attacks": [
+     {
+      "attackerTag": "#RP2UG880Q",
+      "defenderTag": "#GVQJ0GJCQ",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 24,
+      "duration": 90
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#GYQ9JV9P2",

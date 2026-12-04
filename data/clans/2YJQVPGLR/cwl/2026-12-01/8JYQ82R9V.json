@@ -1,5 +1,5 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "preparationStartTime": "20261201T213644.000Z",
  "startTime": "20261202T213642.000Z",
@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/2BfMFU1aqtln6DfNpzm8OxVNesm7ILIwh42pAow4zNo.png"
   },
   "clanLevel": 29,
-  "attacks": 12,
-  "stars": 28,
-  "destructionPercentage": 68.0,
+  "attacks": 13,
+  "stars": 30,
+  "destructionPercentage": 72.73333333333333,
   "members": [
    {
     "tag": "#9U0JQ22V",
@@ -169,6 +169,16 @@
     "name": "Gilthanas",
     "townhallLevel": 18,
     "mapPosition": 14,
+    "attacks": [
+     {
+      "attackerTag": "#YP888LVG",
+      "defenderTag": "#QV88QLPR9",
+      "stars": 2,
+      "destructionPercentage": 71,
+      "order": 26,
+      "duration": 180
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#QV88QLPR9",
@@ -441,7 +451,15 @@
       "duration": 77
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#YP888LVG",
+     "defenderTag": "#QV88QLPR9",
+     "stars": 2,
+     "destructionPercentage": 71,
+     "order": 26,
+     "duration": 180
+    }
    },
    {
     "tag": "#LVQLVLVRL",

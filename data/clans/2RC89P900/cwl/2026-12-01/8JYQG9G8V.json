@@ -1,5 +1,5 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "preparationStartTime": "20261202T082643.000Z",
  "startTime": "20261203T082641.000Z",
@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/0XQiFJM9Cr45I0e_JVHY8LUa8VaMoFLDi2ZwpaR8TbM.png"
   },
   "clanLevel": 3,
-  "attacks": 9,
-  "stars": 24,
-  "destructionPercentage": 54.93333333333333,
+  "attacks": 11,
+  "stars": 29,
+  "destructionPercentage": 65.66666666666667,
   "members": [
    {
     "tag": "#LCJV2QC88",
@@ -62,7 +62,25 @@
     "name": "nuja",
     "townhallLevel": 11,
     "mapPosition": 7,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#C0J8QL0R",
+      "defenderTag": "#RP22CVYP9",
+      "stars": 2,
+      "destructionPercentage": 85,
+      "order": 22,
+      "duration": 106
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#R9C08P9U9",
+     "defenderTag": "#C0J8QL0R",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 21,
+     "duration": 60
+    }
    },
    {
     "tag": "#LQJ88V8YY",
@@ -210,13 +228,31 @@
       "duration": 98
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#RP22CVYP9",
+     "defenderTag": "#QGGQRVVP9",
+     "stars": 2,
+     "destructionPercentage": 92,
+     "order": 20,
+     "duration": 130
+    }
    },
    {
     "tag": "#RPLJ2VQ9J",
     "name": "Ambooos91",
     "townhallLevel": 8,
     "mapPosition": 12,
+    "attacks": [
+     {
+      "attackerTag": "#RPLJ2VQ9J",
+      "defenderTag": "#G092GJ88U",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 23,
+      "duration": 92
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#R0289QQCG",
@@ -257,7 +293,15 @@
       "duration": 104
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#R00R8J8JU",
+     "defenderTag": "#RPVY9RCRV",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 19,
+     "duration": 138
+    }
    },
    {
     "tag": "#QL0ULQVQQ",
@@ -295,23 +339,23 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/t-Bfvzh2AI3-IHpQ0NQAZ9g-GbwuLMaXMRK4uonms9I.png"
   },
   "clanLevel": 4,
-  "attacks": 9,
-  "stars": 25,
-  "destructionPercentage": 57.46666666666667,
+  "attacks": 12,
+  "stars": 33,
+  "destructionPercentage": 76.93333333333334,
   "members": [
    {
     "tag": "#G092GJ88U",
     "name": "SAKURA",
     "townhallLevel": 8,
     "mapPosition": 14,
-    "opponentAttacks": 1,
+    "opponentAttacks": 2,
     "bestOpponentAttack": {
-     "attackerTag": "#RP299VJ8L",
+     "attackerTag": "#RPLJ2VQ9J",
      "defenderTag": "#G092GJ88U",
-     "stars": 0,
-     "destructionPercentage": 24,
-     "order": 3,
-     "duration": 87
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 23,
+     "duration": 92
     }
    },
    {
@@ -435,6 +479,16 @@
     "name": "CAPLAN",
     "townhallLevel": 15,
     "mapPosition": 1,
+    "attacks": [
+     {
+      "attackerTag": "#R9C08P9U9",
+      "defenderTag": "#C0J8QL0R",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 21,
+      "duration": 60
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#L0YYCPLQ8",
@@ -450,7 +504,25 @@
     "name": "nasim",
     "townhallLevel": 11,
     "mapPosition": 7,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#RP22CVYP9",
+      "defenderTag": "#QGGQRVVP9",
+      "stars": 2,
+      "destructionPercentage": 92,
+      "order": 20,
+      "duration": 130
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#C0J8QL0R",
+     "defenderTag": "#RP22CVYP9",
+     "stars": 2,
+     "destructionPercentage": 85,
+     "order": 22,
+     "duration": 106
+    }
    },
    {
     "tag": "#RYQU0JG9P",
@@ -556,6 +628,16 @@
     "name": "Sama",
     "townhallLevel": 11,
     "mapPosition": 3,
+    "attacks": [
+     {
+      "attackerTag": "#R00R8J8JU",
+      "defenderTag": "#RPVY9RCRV",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 19,
+      "duration": 138
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#LU9QVUCQG",

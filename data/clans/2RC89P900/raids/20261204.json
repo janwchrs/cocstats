@@ -1,0 +1,384 @@
+{
+ "state": "ongoing",
+ "startTime": "20261204T070000.000Z",
+ "endTime": "20261207T070000.000Z",
+ "capitalTotalLoot": 21064,
+ "raidsCompleted": 2,
+ "totalAttacks": 24,
+ "enemyDistrictsDestroyed": 6,
+ "offensiveReward": 0,
+ "defensiveReward": 0,
+ "members": [
+  {
+   "tag": "#C0J8QL0R",
+   "name": "nuja",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 3743
+  },
+  {
+   "tag": "#PYLVC9J8",
+   "name": "Marco",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 7550
+  },
+  {
+   "tag": "#QVJQC2PRU",
+   "name": "oleg",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 3972
+  },
+  {
+   "tag": "#LRRV88QP2",
+   "name": "It With Deal",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 5799
+  }
+ ],
+ "attackLog": [
+  {
+   "defender": {
+    "tag": "#2LYPGY0G0",
+    "name": "Knights",
+    "level": 2,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/F_I5RDPYZM6EZ_YZ_5BuZTQiv4ikboss96zBDRxfcYE.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/F_I5RDPYZM6EZ_YZ_5BuZTQiv4ikboss96zBDRxfcYE.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/F_I5RDPYZM6EZ_YZ_5BuZTQiv4ikboss96zBDRxfcYE.png"
+    }
+   },
+   "attackCount": 11,
+   "districtCount": 3,
+   "districtsDestroyed": 3,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 3,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 3821,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#PYLVC9J8",
+        "name": "Marco"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#PYLVC9J8",
+        "name": "Marco"
+       },
+       "destructionPercent": 96,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#PYLVC9J8",
+        "name": "Marco"
+       },
+       "destructionPercent": 82,
+       "stars": 1
+      }
+     ]
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 3219,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#PYLVC9J8",
+        "name": "Marco"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#PYLVC9J8",
+        "name": "Marco"
+       },
+       "destructionPercent": 48,
+       "stars": 0
+      },
+      {
+       "attacker": {
+        "tag": "#QVJQC2PRU",
+        "name": "oleg"
+       },
+       "destructionPercent": 20,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 5,
+     "totalLooted": 3742,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#QVJQC2PRU",
+        "name": "oleg"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#QVJQC2PRU",
+        "name": "oleg"
+       },
+       "destructionPercent": 81,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#QVJQC2PRU",
+        "name": "oleg"
+       },
+       "destructionPercent": 59,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#QVJQC2PRU",
+        "name": "oleg"
+       },
+       "destructionPercent": 25,
+       "stars": 0
+      },
+      {
+       "attacker": {
+        "tag": "#QVJQC2PRU",
+        "name": "oleg"
+       },
+       "destructionPercent": 22,
+       "stars": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#2LLLQURJP",
+    "name": "хмык",
+    "level": 3,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/cncSgf85ULZMTP2RoXb3tGoRNa4KItSl8ugziOCuTCA.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/cncSgf85ULZMTP2RoXb3tGoRNa4KItSl8ugziOCuTCA.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/cncSgf85ULZMTP2RoXb3tGoRNa4KItSl8ugziOCuTCA.png"
+    }
+   },
+   "attackCount": 13,
+   "districtCount": 3,
+   "districtsDestroyed": 3,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 3,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 7,
+     "totalLooted": 4566,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#C0J8QL0R",
+        "name": "nuja"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#C0J8QL0R",
+        "name": "nuja"
+       },
+       "destructionPercent": 92,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#C0J8QL0R",
+        "name": "nuja"
+       },
+       "destructionPercent": 84,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#C0J8QL0R",
+        "name": "nuja"
+       },
+       "destructionPercent": 75,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#C0J8QL0R",
+        "name": "nuja"
+       },
+       "destructionPercent": 70,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#LRRV88QP2",
+        "name": "It With Deal"
+       },
+       "destructionPercent": 67,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#LRRV88QP2",
+        "name": "It With Deal"
+       },
+       "destructionPercent": 48,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 3679,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#LRRV88QP2",
+        "name": "It With Deal"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#LRRV88QP2",
+        "name": "It With Deal"
+       },
+       "destructionPercent": 78,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#LRRV88QP2",
+        "name": "It With Deal"
+       },
+       "destructionPercent": 48,
+       "stars": 0
+      },
+      {
+       "attacker": {
+        "tag": "#LRRV88QP2",
+        "name": "It With Deal"
+       },
+       "destructionPercent": 37,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 2037,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#C0J8QL0R",
+        "name": "nuja"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#PYLVC9J8",
+        "name": "Marco"
+       },
+       "destructionPercent": 40,
+       "stars": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#2Q0ULUVYQ",
+    "name": "Falkenstein",
+    "level": 2,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/ABhfQ1KntQkuVKAJVUGA1ISd76guTNCeNB7nyi9qMog.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/ABhfQ1KntQkuVKAJVUGA1ISd76guTNCeNB7nyi9qMog.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/ABhfQ1KntQkuVKAJVUGA1ISd76guTNCeNB7nyi9qMog.png"
+    }
+   },
+   "attackCount": 0,
+   "districtCount": 3,
+   "districtsDestroyed": 0,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 3,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 2,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 1,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    }
+   ]
+  }
+ ],
+ "defenseLog": []
+}

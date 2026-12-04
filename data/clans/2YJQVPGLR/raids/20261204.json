@@ -1,0 +1,389 @@
+{
+ "state": "ongoing",
+ "startTime": "20261204T070000.000Z",
+ "endTime": "20261207T070000.000Z",
+ "capitalTotalLoot": 54635,
+ "raidsCompleted": 0,
+ "totalAttacks": 11,
+ "enemyDistrictsDestroyed": 6,
+ "offensiveReward": 0,
+ "defensiveReward": 0,
+ "members": [
+  {
+   "tag": "#R2CGJJLJ",
+   "name": "Iris",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 30933
+  },
+  {
+   "tag": "#L9PVP880Y",
+   "name": "Nemo",
+   "attacks": 4,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 19530
+  },
+  {
+   "tag": "#QJLYV2R0Y",
+   "name": "Nemo",
+   "attacks": 1,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 4172
+  }
+ ],
+ "attackLog": [
+  {
+   "defender": {
+    "tag": "#2922QL29G",
+    "name": "Golden Nation",
+    "level": 18,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/6RhNCzAal8J2gEPoDXryQboHV4BmQPw7X_xGCeClFt4.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/6RhNCzAal8J2gEPoDXryQboHV4BmQPw7X_xGCeClFt4.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/6RhNCzAal8J2gEPoDXryQboHV4BmQPw7X_xGCeClFt4.png"
+    }
+   },
+   "attackCount": 11,
+   "districtCount": 9,
+   "districtsDestroyed": 6,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 9,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 4,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 9392,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#R2CGJJLJ",
+        "name": "Iris"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#R2CGJJLJ",
+        "name": "Iris"
+       },
+       "destructionPercent": 80,
+       "stars": 2
+      }
+     ]
+    },
+    {
+     "id": 70000003,
+     "name": "Balloon Lagoon",
+     "districtHallLevel": 4,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 9402,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#QJLYV2R0Y",
+        "name": "Nemo"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#R2CGJJLJ",
+        "name": "Iris"
+       },
+       "destructionPercent": 59,
+       "stars": 2
+      }
+     ]
+    },
+    {
+     "id": 70000004,
+     "name": "Builder's Workshop",
+     "districtHallLevel": 4,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 10302,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#R2CGJJLJ",
+        "name": "Iris"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#R2CGJJLJ",
+        "name": "Iris"
+       },
+       "destructionPercent": 84,
+       "stars": 2
+      }
+     ]
+    },
+    {
+     "id": 70000005,
+     "name": "Dragon Cliffs",
+     "districtHallLevel": 4,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000006,
+     "name": "Golem Quarry",
+     "districtHallLevel": 4,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 9851,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#L9PVP880Y",
+        "name": "Nemo"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#L9PVP880Y",
+        "name": "Nemo"
+       },
+       "destructionPercent": 56,
+       "stars": 2
+      }
+     ]
+    },
+    {
+     "id": 70000007,
+     "name": "Skeleton Park",
+     "districtHallLevel": 3,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 9679,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#L9PVP880Y",
+        "name": "Nemo"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#L9PVP880Y",
+        "name": "Nemo"
+       },
+       "destructionPercent": 59,
+       "stars": 2
+      }
+     ]
+    },
+    {
+     "id": 70000008,
+     "name": "Goblin Mines",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 1,
+     "totalLooted": 6009,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#R2CGJJLJ",
+        "name": "Iris"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "defenseLog": [
+  {
+   "attacker": {
+    "tag": "#CLCPC89",
+    "name": "Lucky egg",
+    "level": 37,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/54wBwOak7yuQNPWHdbBMWBMm3MYBnZm4YGWuHn2t86c.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/54wBwOak7yuQNPWHdbBMWBMm3MYBnZm4YGWuHn2t86c.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/54wBwOak7yuQNPWHdbBMWBMm3MYBnZm4YGWuHn2t86c.png"
+    }
+   },
+   "attackCount": 6,
+   "districtCount": 9,
+   "districtsDestroyed": 2,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 10,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000003,
+     "name": "Balloon Lagoon",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000004,
+     "name": "Builder's Workshop",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000005,
+     "name": "Dragon Cliffs",
+     "districtHallLevel": 5,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11434,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#2VYPJUL0",
+        "name": "Panda Cheese"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#2VYPJUL0",
+        "name": "Panda Cheese"
+       },
+       "destructionPercent": 88,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#2VYPJUL0",
+        "name": "Panda Cheese"
+       },
+       "destructionPercent": 41,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000006,
+     "name": "Golem Quarry",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000007,
+     "name": "Skeleton Park",
+     "districtHallLevel": 4,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000008,
+     "name": "Goblin Mines",
+     "districtHallLevel": 4,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 12030,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#2VYPJUL0",
+        "name": "Panda Cheese"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#2VYPJUL0",
+        "name": "Panda Cheese"
+       },
+       "destructionPercent": 99,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#2VYPJUL0",
+        "name": "Panda Cheese"
+       },
+       "destructionPercent": 32,
+       "stars": 0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

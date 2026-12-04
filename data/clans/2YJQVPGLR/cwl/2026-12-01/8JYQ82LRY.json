@@ -1,5 +1,5 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "preparationStartTime": "20261201T213642.000Z",
  "startTime": "20261202T213641.000Z",
@@ -57,7 +57,15 @@
       "duration": 136
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#YRRJ08PLR",
+     "defenderTag": "#LGRG222P2",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 27,
+     "duration": 73
+    }
    },
    {
     "tag": "#PRPRJPP2R",
@@ -275,7 +283,15 @@
       "duration": 117
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#Q9PGY90L8",
+     "defenderTag": "#YYL289CUL",
+     "stars": 1,
+     "destructionPercentage": 90,
+     "order": 26,
+     "duration": 168
+    }
    },
    {
     "tag": "#92LY0RYC9",
@@ -363,9 +379,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png"
   },
   "clanLevel": 19,
-  "attacks": 10,
-  "stars": 27,
-  "destructionPercentage": 63.13333333333333,
+  "attacks": 12,
+  "stars": 31,
+  "destructionPercentage": 75.8,
   "members": [
    {
     "tag": "#JL09Q2RJ",
@@ -667,6 +683,16 @@
     "name": "Louis",
     "townhallLevel": 18,
     "mapPosition": 18,
+    "attacks": [
+     {
+      "attackerTag": "#Q9PGY90L8",
+      "defenderTag": "#YYL289CUL",
+      "stars": 1,
+      "destructionPercentage": 90,
+      "order": 26,
+      "duration": 168
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#92YV9LYCV",
@@ -682,6 +708,16 @@
     "name": "Shadow",
     "townhallLevel": 16,
     "mapPosition": 21,
+    "attacks": [
+     {
+      "attackerTag": "#YRRJ08PLR",
+      "defenderTag": "#LGRG222P2",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 27,
+      "duration": 73
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#988V2JV0U",
