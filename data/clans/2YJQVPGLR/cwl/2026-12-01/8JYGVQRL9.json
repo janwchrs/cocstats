@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/mh7kRvHZvhouNssGb9sxtVxnprbleYwyxFGDzihgj5g.png"
   },
   "clanLevel": 21,
-  "attacks": 10,
-  "stars": 26,
-  "destructionPercentage": 64.4,
+  "attacks": 13,
+  "stars": 35,
+  "destructionPercentage": 84.4,
   "members": [
    {
     "tag": "#Q8VL8RJYL",
@@ -97,6 +97,16 @@
     "name": "عبدالله السرحان",
     "townhallLevel": 18,
     "mapPosition": 25,
+    "attacks": [
+     {
+      "attackerTag": "#QV88QLPR9",
+      "defenderTag": "#YYL289CUL",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 28,
+      "duration": 101
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#92LY0RYC9",
@@ -187,6 +197,16 @@
     "name": "ABOALMAJD",
     "townhallLevel": 19,
     "mapPosition": 4,
+    "attacks": [
+     {
+      "attackerTag": "#9VCR8ULU2",
+      "defenderTag": "#Y9290J2VP",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 27,
+      "duration": 146
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#Y9290J2VP",
@@ -317,6 +337,16 @@
     "name": "jak",
     "townhallLevel": 18,
     "mapPosition": 17,
+    "attacks": [
+     {
+      "attackerTag": "#GLP2CJVJR",
+      "defenderTag": "#PRPRJPP2R",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 26,
+      "duration": 143
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#PLVVJUG0R",
@@ -422,7 +452,15 @@
       "duration": 100
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#GLP2CJVJR",
+     "defenderTag": "#PRPRJPP2R",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 26,
+     "duration": 143
+    }
    },
    {
     "tag": "#29VUJ8L8P",
@@ -481,7 +519,15 @@
       "duration": 104
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#9VCR8ULU2",
+     "defenderTag": "#Y9290J2VP",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 27,
+     "duration": 146
+    }
    },
    {
     "tag": "#92YV9LYCV",
@@ -623,7 +669,15 @@
       "duration": 131
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#QV88QLPR9",
+     "defenderTag": "#YYL289CUL",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 28,
+     "duration": 101
+    }
    },
    {
     "tag": "#92LY0RYC9",

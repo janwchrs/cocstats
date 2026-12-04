@@ -1,0 +1,249 @@
+{
+ "state": "preparation",
+ "teamSize": 15,
+ "preparationStartTime": "20261204T111047.000Z",
+ "startTime": "20261205T111046.000Z",
+ "endTime": "20261206T111046.000Z",
+ "clan": {
+  "tag": "#L29PP2PG",
+  "name": "şanslılar#✌✌✌",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/d60nUTkExn4zzlytroPzXHol3qZQphC71-WMgZfe7_A.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/d60nUTkExn4zzlytroPzXHol3qZQphC71-WMgZfe7_A.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/d60nUTkExn4zzlytroPzXHol3qZQphC71-WMgZfe7_A.png"
+  },
+  "clanLevel": 16,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0.0,
+  "members": [
+   {
+    "tag": "#9PG0RG0UG",
+    "name": "Berat21",
+    "townhallLevel": 14,
+    "mapPosition": 12,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#PU8J8G2P",
+    "name": "BURAK",
+    "townhallLevel": 15,
+    "mapPosition": 7,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#LLPGPUGJ",
+    "name": "umut",
+    "townhallLevel": 18,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#PG28QCJC",
+    "name": "ONURCAN",
+    "townhallLevel": 17,
+    "mapPosition": 3,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QLUVJ80R",
+    "name": "+GÜL+",
+    "townhallLevel": 16,
+    "mapPosition": 8,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#LRLGPVQ8L",
+    "name": "ARCHİ",
+    "townhallLevel": 13,
+    "mapPosition": 14,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QL92C0220",
+    "name": "mamiiii",
+    "townhallLevel": 16,
+    "mapPosition": 5,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#20RRGCPJY",
+    "name": "HAKAN",
+    "townhallLevel": 17,
+    "mapPosition": 4,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#9PG0802Y2",
+    "name": "⚔☠HARUN☠⚔",
+    "townhallLevel": 15,
+    "mapPosition": 10,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#YVCGYQVCU",
+    "name": "YUSUF",
+    "townhallLevel": 15,
+    "mapPosition": 9,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#889QC0VR",
+    "name": "Deryaa--",
+    "townhallLevel": 18,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#YRPQQULG",
+    "name": "Requ",
+    "townhallLevel": 15,
+    "mapPosition": 11,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2CLV9YJRR",
+    "name": "savaşcı",
+    "townhallLevel": 13,
+    "mapPosition": 13,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#L0C0PLLG2",
+    "name": "muhammedmenek",
+    "townhallLevel": 16,
+    "mapPosition": 6,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#8LV8UUJL2",
+    "name": "bekomut",
+    "townhallLevel": 12,
+    "mapPosition": 15,
+    "opponentAttacks": 0
+   }
+  ]
+ },
+ "opponent": {
+  "tag": "#VLYUYGYV",
+  "name": "WOKKA★WOW",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/POTGM5VeTUKTx4j2fWEC2Ab26fA2FU2F7B87lezpsO0.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/POTGM5VeTUKTx4j2fWEC2Ab26fA2FU2F7B87lezpsO0.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/POTGM5VeTUKTx4j2fWEC2Ab26fA2FU2F7B87lezpsO0.png"
+  },
+  "clanLevel": 11,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0.0,
+  "members": [
+   {
+    "tag": "#PGYGYVP0J",
+    "name": "GANG",
+    "townhallLevel": 13,
+    "mapPosition": 8,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#20RQ9YUUG",
+    "name": "rasel islam....",
+    "townhallLevel": 15,
+    "mapPosition": 5,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#G9V2JJL0G",
+    "name": "Buczer_",
+    "townhallLevel": 3,
+    "mapPosition": 14,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#G9U0GGLVP",
+    "name": "BEK_039_INSTA",
+    "townhallLevel": 3,
+    "mapPosition": 15,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#9VUP9Y0YV",
+    "name": "AKASH",
+    "townhallLevel": 17,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GPPCVGLL2",
+    "name": "KHUDGARZ",
+    "townhallLevel": 6,
+    "mapPosition": 12,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#PLGPJ02PQ",
+    "name": "RAJ",
+    "townhallLevel": 18,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QQQP0GGRQ",
+    "name": "mahabul Islam",
+    "townhallLevel": 10,
+    "mapPosition": 10,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R8JRJVCQL",
+    "name": "Zubayer",
+    "townhallLevel": 10,
+    "mapPosition": 11,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#YQ2GUR2J",
+    "name": "Dx Sabbir",
+    "townhallLevel": 15,
+    "mapPosition": 4,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GQ089GR8V",
+    "name": "yeg",
+    "townhallLevel": 4,
+    "mapPosition": 13,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0YRQ9C8G",
+    "name": "SHADOW",
+    "townhallLevel": 15,
+    "mapPosition": 6,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R2PLGPU09",
+    "name": "ZADU",
+    "townhallLevel": 10,
+    "mapPosition": 9,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#G00VPYRP9",
+    "name": "Speed Star",
+    "townhallLevel": 13,
+    "mapPosition": 7,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#YGP9JUPQG",
+    "name": "MD MAHABUL",
+    "townhallLevel": 16,
+    "mapPosition": 3,
+    "opponentAttacks": 0
+   }
+  ]
+ },
+ "warStartTime": "20261205T111046.000Z",
+ "warTag": "#8JYUY20RC"
+}
