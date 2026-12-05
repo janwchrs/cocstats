@@ -1,5 +1,5 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "preparationStartTime": "20261203T104655.000Z",
  "startTime": "20261204T104623.000Z",
@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/W8BvRqPqTWTNkYPivv8tZiQsUXX6bg9QY3-EWwoq_A4.png"
   },
   "clanLevel": 16,
-  "attacks": 14,
-  "stars": 42,
-  "destructionPercentage": 93.33333333333333,
+  "attacks": 15,
+  "stars": 45,
+  "destructionPercentage": 100.0,
   "members": [
    {
     "tag": "#9PG0RG0UG",
@@ -258,6 +258,16 @@
     "name": "savaşcı",
     "townhallLevel": 13,
     "mapPosition": 13,
+    "attacks": [
+     {
+      "attackerTag": "#2CLV9YJRR",
+      "defenderTag": "#RPUJUGR8J",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 23,
+      "duration": 66
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#RP22CVYP9",
@@ -545,7 +555,15 @@
     "name": "رسول احمد یوسفی",
     "townhallLevel": 10,
     "mapPosition": 13,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#2CLV9YJRR",
+     "defenderTag": "#RPUJUGR8J",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 23,
+     "duration": 66
+    }
    },
    {
     "tag": "#GJGJ8QVG8",

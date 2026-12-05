@@ -13,15 +13,25 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/i1oLGAC3_qs6Alt0hBLZPjb2wMiad3QrXgCa5RBVku4.png"
   },
   "clanLevel": 30,
-  "attacks": 8,
-  "stars": 23,
-  "destructionPercentage": 52.8,
+  "attacks": 12,
+  "stars": 34,
+  "destructionPercentage": 78.46666666666667,
   "members": [
    {
     "tag": "#J808JRYG",
     "name": "troymenudan",
     "townhallLevel": 19,
     "mapPosition": 2,
+    "attacks": [
+     {
+      "attackerTag": "#J808JRYG",
+      "defenderTag": "#9028L0282",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 26,
+      "duration": 89
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#Y9290J2VP",
@@ -37,6 +47,16 @@
     "name": "Xto",
     "townhallLevel": 19,
     "mapPosition": 10,
+    "attacks": [
+     {
+      "attackerTag": "#9QGYCRU9",
+      "defenderTag": "#Y9290J2VP",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 27,
+      "duration": 133
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#P9VQYCR8U",
@@ -67,6 +87,16 @@
     "name": "birgit",
     "townhallLevel": 18,
     "mapPosition": 17,
+    "attacks": [
+     {
+      "attackerTag": "#CU9C0YG2",
+      "defenderTag": "#YYL289CUL",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 24,
+      "duration": 145
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#988V2JV0U",
@@ -122,6 +152,16 @@
     "name": "HungrigerKobold",
     "townhallLevel": 19,
     "mapPosition": 6,
+    "attacks": [
+     {
+      "attackerTag": "#QRC2QRV89",
+      "defenderTag": "#PLVVJUG0R",
+      "stars": 2,
+      "destructionPercentage": 85,
+      "order": 25,
+      "duration": 102
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#YYL289CUL",
@@ -436,7 +476,15 @@
       "duration": 105
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#QRC2QRV89",
+     "defenderTag": "#PLVVJUG0R",
+     "stars": 2,
+     "destructionPercentage": 85,
+     "order": 25,
+     "duration": 102
+    }
    },
    {
     "tag": "#Y9290J2VP",
@@ -453,7 +501,15 @@
       "duration": 106
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#9QGYCRU9",
+     "defenderTag": "#Y9290J2VP",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 27,
+     "duration": 133
+    }
    },
    {
     "tag": "#92YV9LYCV",
@@ -570,7 +626,15 @@
       "duration": 99
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#J808JRYG",
+     "defenderTag": "#9028L0282",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 26,
+     "duration": 89
+    }
    },
    {
     "tag": "#YYL289CUL",
@@ -587,7 +651,15 @@
       "duration": 88
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#CU9C0YG2",
+     "defenderTag": "#YYL289CUL",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 24,
+     "duration": 145
+    }
    },
    {
     "tag": "#92LY0RYC9",

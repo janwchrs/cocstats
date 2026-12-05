@@ -2,10 +2,10 @@
  "state": "ongoing",
  "startTime": "20261204T070000.000Z",
  "endTime": "20261207T070000.000Z",
- "capitalTotalLoot": 222246,
+ "capitalTotalLoot": 247204,
  "raidsCompleted": 3,
- "totalAttacks": 52,
- "enemyDistrictsDestroyed": 21,
+ "totalAttacks": 58,
+ "enemyDistrictsDestroyed": 23,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
@@ -72,6 +72,14 @@
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 29071
+  },
+  {
+   "tag": "#P0LG9JRGL",
+   "name": "TSCHASDIN",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 24958
   },
   {
    "tag": "#G9VRCRULP",
@@ -710,9 +718,9 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/oUO2zfORfpZMFhd_YkRVwGWMAvf3bNFv1wWBsf7zJsE.png"
     }
    },
-   "attackCount": 6,
+   "attackCount": 12,
    "districtCount": 9,
-   "districtsDestroyed": 3,
+   "districtsDestroyed": 5,
    "districts": [
     {
      "id": 70000000,
@@ -727,19 +735,55 @@
      "id": 70000001,
      "name": "Barbarian Camp",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 55,
+     "stars": 2,
+     "attackCount": 1,
+     "totalLooted": 5450,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#P0LG9JRGL",
+        "name": "TSCHASDIN"
+       },
+       "destructionPercent": 55,
+       "stars": 2
+      }
+     ]
     },
     {
      "id": 70000002,
      "name": "Wizard Valley",
      "districtHallLevel": 4,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 9068,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#P0LG9JRGL",
+        "name": "TSCHASDIN"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#P0LG9JRGL",
+        "name": "TSCHASDIN"
+       },
+       "destructionPercent": 67,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#P0LG9JRGL",
+        "name": "TSCHASDIN"
+       },
+       "destructionPercent": 38,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000003,
@@ -835,10 +879,28 @@
      "id": 70000007,
      "name": "Skeleton Park",
      "districtHallLevel": 4,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 10440,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#P0LG9JRGL",
+        "name": "TSCHASDIN"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#P0LG9JRGL",
+        "name": "TSCHASDIN"
+       },
+       "destructionPercent": 50,
+       "stars": 2
+      }
+     ]
     },
     {
      "id": 70000008,
@@ -1196,9 +1258,9 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/_Cn3d373xYHB1O05eOTb5ZXOC-3my9trq79s45KaA20.png"
     }
    },
-   "attackCount": 5,
+   "attackCount": 13,
    "districtCount": 9,
-   "districtsDestroyed": 2,
+   "districtsDestroyed": 3,
    "districts": [
     {
      "id": 70000000,
@@ -1222,28 +1284,82 @@
      "id": 70000002,
      "name": "Wizard Valley",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 10265,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#GCUP8VQP9",
+        "name": "AK PANWAR"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#2RYYRU8Y",
+        "name": "Akku"
+       },
+       "destructionPercent": 64,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#2RYYRU8Y",
+        "name": "Akku"
+       },
+       "destructionPercent": 34,
+       "stars": 1
+      }
+     ]
     },
     {
      "id": 70000003,
      "name": "Balloon Lagoon",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 46,
+     "stars": 1,
+     "attackCount": 1,
+     "totalLooted": 3710,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#GCUP8VQP9",
+        "name": "AK PANWAR"
+       },
+       "destructionPercent": 46,
+       "stars": 1
+      }
+     ]
     },
     {
      "id": 70000004,
      "name": "Builder's Workshop",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 94,
+     "stars": 2,
+     "attackCount": 2,
+     "totalLooted": 10400,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#GLLGV2Y9U",
+        "name": "uk04t34"
+       },
+       "destructionPercent": 94,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#GLLGV2Y9U",
+        "name": "uk04t34"
+       },
+       "destructionPercent": 41,
+       "stars": 1
+      }
+     ]
     },
     {
      "id": 70000005,
@@ -1258,10 +1374,28 @@
      "id": 70000006,
      "name": "Golem Quarry",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 95,
+     "stars": 2,
+     "attackCount": 2,
+     "totalLooted": 10145,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#GLLGV2Y9U",
+        "name": "uk04t34"
+       },
+       "destructionPercent": 95,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#GLLGV2Y9U",
+        "name": "uk04t34"
+       },
+       "destructionPercent": 48,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000007,

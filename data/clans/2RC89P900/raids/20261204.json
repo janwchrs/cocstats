@@ -2,10 +2,10 @@
  "state": "ongoing",
  "startTime": "20261204T070000.000Z",
  "endTime": "20261207T070000.000Z",
- "capitalTotalLoot": 80437,
- "raidsCompleted": 7,
- "totalAttacks": 76,
- "enemyDistrictsDestroyed": 23,
+ "capitalTotalLoot": 86759,
+ "raidsCompleted": 8,
+ "totalAttacks": 82,
+ "enemyDistrictsDestroyed": 24,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
@@ -80,6 +80,14 @@
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 10037
+  },
+  {
+   "tag": "#RYCJ9QCC9",
+   "name": "DonJaw",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 6322
   },
   {
    "tag": "#LRRV88QP2",
@@ -1036,18 +1044,52 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/PhVGDsODgOSnU8OY_iZZl4LjeCHqTFmayfXi1HOrHWI.png"
     }
    },
-   "attackCount": 6,
+   "attackCount": 10,
    "districtCount": 3,
-   "districtsDestroyed": 2,
+   "districtsDestroyed": 3,
    "districts": [
     {
      "id": 70000000,
      "name": "Capital Peak",
      "districtHallLevel": 3,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 4552,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 50,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 36,
+       "stars": 0
+      },
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 19,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000001,
@@ -1118,6 +1160,68 @@
        "stars": 0
       }
      ]
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#2QJLRL08V",
+    "name": "سلاطین غرب",
+    "level": 3,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/Fp58afDivMmWoBQqOyB5F_O2uodzPssTCTlKCpvkl68.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/Fp58afDivMmWoBQqOyB5F_O2uodzPssTCTlKCpvkl68.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/Fp58afDivMmWoBQqOyB5F_O2uodzPssTCTlKCpvkl68.png"
+    }
+   },
+   "attackCount": 2,
+   "districtCount": 3,
+   "districtsDestroyed": 0,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 3,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 2,
+     "destructionPercent": 43,
+     "stars": 0,
+     "attackCount": 2,
+     "totalLooted": 1770,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 43,
+       "stars": 0
+      },
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 24,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 1,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
     }
    ]
   }

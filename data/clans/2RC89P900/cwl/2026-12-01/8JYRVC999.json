@@ -1,5 +1,5 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "preparationStartTime": "20261203T104623.000Z",
  "startTime": "20261204T104622.000Z",
@@ -13,15 +13,25 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/POTGM5VeTUKTx4j2fWEC2Ab26fA2FU2F7B87lezpsO0.png"
   },
   "clanLevel": 11,
-  "attacks": 8,
-  "stars": 22,
-  "destructionPercentage": 53.06666666666667,
+  "attacks": 11,
+  "stars": 31,
+  "destructionPercentage": 73.06666666666666,
   "members": [
    {
     "tag": "#PGYGYVP0J",
     "name": "GANG",
     "townhallLevel": 13,
     "mapPosition": 8,
+    "attacks": [
+     {
+      "attackerTag": "#PGYGYVP0J",
+      "defenderTag": "#QGGQRVVP9",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 22,
+      "duration": 82
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#QGGQRVVP9",
@@ -124,6 +134,16 @@
     "name": "RAJ",
     "townhallLevel": 18,
     "mapPosition": 2,
+    "attacks": [
+     {
+      "attackerTag": "#PLGPJ02PQ",
+      "defenderTag": "#LVLLY0QPC",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 20,
+      "duration": 57
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -205,6 +225,16 @@
     "name": "SHADOW",
     "townhallLevel": 15,
     "mapPosition": 6,
+    "attacks": [
+     {
+      "attackerTag": "#P0YRQ9C8G",
+      "defenderTag": "#C0J8QL0R",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 21,
+      "duration": 57
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -344,7 +374,15 @@
       "duration": 88
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0YRQ9C8G",
+     "defenderTag": "#C0J8QL0R",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 21,
+     "duration": 57
+    }
    },
    {
     "tag": "#LQJ88V8YY",
@@ -451,7 +489,15 @@
     "name": "Marc",
     "townhallLevel": 11,
     "mapPosition": 6,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#PLGPJ02PQ",
+     "defenderTag": "#LVLLY0QPC",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 20,
+     "duration": 57
+    }
    },
    {
     "tag": "#RP299VJ8L",
@@ -500,7 +546,15 @@
       "duration": 180
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#PGYGYVP0J",
+     "defenderTag": "#QGGQRVVP9",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 22,
+     "duration": 82
+    }
    },
    {
     "tag": "#RPLJ2VQ9J",
