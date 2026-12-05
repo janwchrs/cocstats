@@ -13,15 +13,25 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/2BfMFU1aqtln6DfNpzm8OxVNesm7ILIwh42pAow4zNo.png"
   },
   "clanLevel": 29,
-  "attacks": 4,
-  "stars": 8,
-  "destructionPercentage": 24.866666666666667,
+  "attacks": 7,
+  "stars": 14,
+  "destructionPercentage": 38.733333333333334,
   "members": [
    {
     "tag": "#9U0JQ22V",
     "name": "drater",
     "townhallLevel": 18,
     "mapPosition": 10,
+    "attacks": [
+     {
+      "attackerTag": "#9U0JQ22V",
+      "defenderTag": "#P0LG9JRGL",
+      "stars": 2,
+      "destructionPercentage": 54,
+      "order": 8,
+      "duration": 87
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#P0LG9JRGL",
@@ -86,13 +96,31 @@
       "duration": 146
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#R2CGJJLJ",
+     "defenderTag": "#RYY2UPC",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 9,
+     "duration": 113
+    }
    },
    {
     "tag": "#20YL8Q0GL",
     "name": "Ghengis Dalton",
     "townhallLevel": 19,
     "mapPosition": 5,
+    "attacks": [
+     {
+      "attackerTag": "#20YL8Q0GL",
+      "defenderTag": "#JL09Q2RJ",
+      "stars": 2,
+      "destructionPercentage": 86,
+      "order": 12,
+      "duration": 147
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -145,7 +173,25 @@
     "name": "JackAttack",
     "townhallLevel": 18,
     "mapPosition": 9,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#Q8C0U2R8Y",
+      "defenderTag": "#89VRV2PP",
+      "stars": 2,
+      "destructionPercentage": 68,
+      "order": 10,
+      "duration": 86
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#R9YRLGGV",
+     "defenderTag": "#Q8C0U2R8Y",
+     "stars": 2,
+     "destructionPercentage": 88,
+     "order": 11,
+     "duration": 180
+    }
    },
    {
     "tag": "#9U00YJ20Q",
@@ -162,7 +208,15 @@
       "duration": 154
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#G22P88JVG",
+     "defenderTag": "#9U00YJ20Q",
+     "stars": 2,
+     "destructionPercentage": 82,
+     "order": 13,
+     "duration": 158
+    }
    },
    {
     "tag": "#9YR09YV0",
@@ -197,29 +251,55 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png"
   },
   "clanLevel": 19,
-  "attacks": 3,
-  "stars": 7,
-  "destructionPercentage": 18.466666666666665,
+  "attacks": 6,
+  "stars": 14,
+  "destructionPercentage": 36.46666666666667,
   "members": [
    {
     "tag": "#JL09Q2RJ",
     "name": "Жако",
     "townhallLevel": 19,
     "mapPosition": 5,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#20YL8Q0GL",
+     "defenderTag": "#JL09Q2RJ",
+     "stars": 2,
+     "destructionPercentage": 86,
+     "order": 12,
+     "duration": 147
+    }
    },
    {
     "tag": "#89VRV2PP",
     "name": "Nudeler",
     "townhallLevel": 19,
     "mapPosition": 2,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#Q8C0U2R8Y",
+     "defenderTag": "#89VRV2PP",
+     "stars": 2,
+     "destructionPercentage": 68,
+     "order": 10,
+     "duration": 86
+    }
    },
    {
     "tag": "#R2CGJJLJ",
     "name": "Iris",
     "townhallLevel": 18,
     "mapPosition": 9,
+    "attacks": [
+     {
+      "attackerTag": "#R2CGJJLJ",
+      "defenderTag": "#RYY2UPC",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 9,
+      "duration": 113
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#RYY2UPC",
@@ -257,6 +337,16 @@
     "name": "William Wallace",
     "townhallLevel": 18,
     "mapPosition": 10,
+    "attacks": [
+     {
+      "attackerTag": "#R9YRLGGV",
+      "defenderTag": "#Q8C0U2R8Y",
+      "stars": 2,
+      "destructionPercentage": 88,
+      "order": 11,
+      "duration": 180
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -310,6 +400,16 @@
     "name": "Jay",
     "townhallLevel": 19,
     "mapPosition": 1,
+    "attacks": [
+     {
+      "attackerTag": "#G22P88JVG",
+      "defenderTag": "#9U00YJ20Q",
+      "stars": 2,
+      "destructionPercentage": 82,
+      "order": 13,
+      "duration": 158
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#9U00YJ20Q",
@@ -342,7 +442,15 @@
       "duration": 180
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#9U0JQ22V",
+     "defenderTag": "#P0LG9JRGL",
+     "stars": 2,
+     "destructionPercentage": 54,
+     "order": 8,
+     "duration": 87
+    }
    },
    {
     "tag": "#LJQ90GG0Q",

@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/1Q84dGwmA8X0I7t1PGoL1keU5x1znFp2Wfcjnb6VKQQ.png"
   },
   "clanLevel": 7,
-  "attacks": 2,
-  "stars": 5,
-  "destructionPercentage": 12.133333333333333,
+  "attacks": 3,
+  "stars": 6,
+  "destructionPercentage": 17.666666666666668,
   "members": [
    {
     "tag": "#Q8C9VGQVQ",
@@ -76,6 +76,16 @@
     "name": "ذيبان",
     "townhallLevel": 15,
     "mapPosition": 4,
+    "attacks": [
+     {
+      "attackerTag": "#2L9YU2PGQ",
+      "defenderTag": "#9VPQCQ29V",
+      "stars": 1,
+      "destructionPercentage": 83,
+      "order": 11,
+      "duration": 169
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -159,7 +169,15 @@
     "name": "S o p r n o s",
     "townhallLevel": 11,
     "mapPosition": 12,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#2QC8UU89J",
+     "defenderTag": "#G88C0LCLU",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 10,
+     "duration": 90
+    }
    },
    {
     "tag": "#8899YGJ8C",
@@ -209,9 +227,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/WBgTPTo2kfecrBul-ASip-VQgrTazPMjiej4a6RgtH0.png"
   },
   "clanLevel": 12,
-  "attacks": 7,
-  "stars": 18,
-  "destructionPercentage": 42.53333333333333,
+  "attacks": 8,
+  "stars": 21,
+  "destructionPercentage": 49.2,
   "members": [
    {
     "tag": "#GQY800PGP",
@@ -281,6 +299,16 @@
     "name": "ANH_CÔNG36",
     "townhallLevel": 14,
     "mapPosition": 8,
+    "attacks": [
+     {
+      "attackerTag": "#2QC8UU89J",
+      "defenderTag": "#G88C0LCLU",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 10,
+      "duration": 90
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -346,7 +374,15 @@
       "duration": 69
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#2L9YU2PGQ",
+     "defenderTag": "#9VPQCQ29V",
+     "stars": 1,
+     "destructionPercentage": 83,
+     "order": 11,
+     "duration": 169
+    }
    },
    {
     "tag": "#QPUQY2VP8",

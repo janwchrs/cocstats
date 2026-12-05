@@ -2,13 +2,13 @@
  "tag": "#RYCJ9QCC9",
  "name": "DonJaw",
  "townHallLevel": 8,
- "expLevel": 42,
+ "expLevel": 43,
  "trophies": 144,
  "bestTrophies": 303,
  "warStars": 0,
  "attackWins": 0,
  "defenseWins": 0,
- "builderHallLevel": 5,
+ "builderHallLevel": 6,
  "builderBaseTrophies": 1648,
  "bestBuilderBaseTrophies": 1658,
  "role": "member",
@@ -73,10 +73,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 2,
-   "value": 212,
+   "value": 214,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 212",
+   "completionInfo": "Total obstacles removed: 214",
    "village": "home"
   },
   {
@@ -271,10 +271,10 @@
   {
    "name": "Master Engineering",
    "stars": 2,
-   "value": 5,
+   "value": 6,
    "target": 8,
    "info": "Upgrade Builder Hall to level 8",
-   "completionInfo": "Current Builder Hall level: 5",
+   "completionInfo": "Current Builder Hall level: 6",
    "village": "builderBase"
   },
   {
@@ -361,10 +361,10 @@
   {
    "name": "Well Seasoned",
    "stars": 1,
-   "value": 11860,
+   "value": 11890,
    "target": 15000,
    "info": "Earn 15000 points in Season Challenges",
-   "completionInfo": "Total Season Challenges points: 11860",
+   "completionInfo": "Total Season Challenges points: 11890",
    "village": "home"
   },
   {
@@ -681,7 +681,7 @@
   },
   {
    "name": "Sneaky Archer",
-   "level": 7,
+   "level": 8,
    "maxLevel": 20,
    "village": "builderBase"
   },

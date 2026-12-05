@@ -17,7 +17,7 @@
  },
  "clanLevel": 3,
  "clanPoints": 13400,
- "clanBuilderBasePoints": 18023,
+ "clanBuilderBasePoints": 18043,
  "clanCapitalPoints": 453,
  "capitalLeague": {
   "id": 85000002,
@@ -115,7 +115,7 @@
    "builderBaseTrophies": 2890,
    "clanRank": 2,
    "previousClanRank": 2,
-   "donations": 198,
+   "donations": 203,
    "donationsReceived": 0,
    "playerHouse": {
     "elements": [
@@ -197,7 +197,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/7AbbZbiV6whmfa6CZtqt6Ml4NgFH1B-UqCxc59ziqfk.png"
     }
    },
-   "trophies": 313,
+   "trophies": 367,
    "builderBaseTrophies": 3089,
    "clanRank": 4,
    "previousClanRank": 4,
@@ -264,7 +264,7 @@
      },
      {
       "type": "walls",
-      "id": 82000053
+      "id": 82000049
      },
      {
       "type": "roof",
@@ -304,7 +304,7 @@
     }
    },
    "trophies": 372,
-   "builderBaseTrophies": 2393,
+   "builderBaseTrophies": 2382,
    "clanRank": 6,
    "previousClanRank": 6,
    "donations": 51,
@@ -356,7 +356,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/x1c7byHQmOHQVKGxAn1sqOW2XOCzTYW-e6OKjq-FBco.png"
     }
    },
-   "trophies": 234,
+   "trophies": 274,
    "builderBaseTrophies": 829,
    "clanRank": 7,
    "previousClanRank": 7,
@@ -390,7 +390,7 @@
     }
    },
    "trophies": 140,
-   "builderBaseTrophies": 2530,
+   "builderBaseTrophies": 2580,
    "clanRank": 8,
    "previousClanRank": 8,
    "donations": 161,
@@ -637,7 +637,7 @@
    "name": "DonJaw",
    "role": "member",
    "townHallLevel": 8,
-   "expLevel": 42,
+   "expLevel": 43,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1419,7 +1419,7 @@
    "name": "felix",
    "role": "member",
    "townHallLevel": 5,
-   "expLevel": 14,
+   "expLevel": 15,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1452,7 +1452,7 @@
    "name": "Gamers2002",
    "role": "member",
    "townHallLevel": 4,
-   "expLevel": 12,
+   "expLevel": 13,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1485,7 +1485,7 @@
    "name": "guizo",
    "role": "member",
    "townHallLevel": 4,
-   "expLevel": 10,
+   "expLevel": 11,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1551,7 +1551,7 @@
    "name": "Gene",
    "role": "member",
    "townHallLevel": 4,
-   "expLevel": 11,
+   "expLevel": 12,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1703,7 +1703,7 @@
    "name": "annE",
    "role": "member",
    "townHallLevel": 5,
-   "expLevel": 16,
+   "expLevel": 17,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1802,7 +1802,7 @@
    "name": "AlKi",
    "role": "member",
    "townHallLevel": 6,
-   "expLevel": 21,
+   "expLevel": 23,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1824,7 +1824,7 @@
    "clanRank": 41,
    "previousClanRank": 0,
    "donations": 10,
-   "donationsReceived": 15,
+   "donationsReceived": 20,
    "builderBaseLeague": {
     "id": 44000002,
     "name": "Wood League III"
@@ -1954,7 +1954,7 @@
    "name": "Bömuslus",
    "role": "member",
    "townHallLevel": 4,
-   "expLevel": 11,
+   "expLevel": 12,
    "league": {
     "id": 29000000,
     "name": "Unranked",
