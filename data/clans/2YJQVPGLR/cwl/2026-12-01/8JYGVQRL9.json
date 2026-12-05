@@ -1,5 +1,5 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "preparationStartTime": "20261202T213652.000Z",
  "startTime": "20261203T213649.000Z",
@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/mh7kRvHZvhouNssGb9sxtVxnprbleYwyxFGDzihgj5g.png"
   },
   "clanLevel": 21,
-  "attacks": 13,
-  "stars": 35,
-  "destructionPercentage": 84.4,
+  "attacks": 15,
+  "stars": 41,
+  "destructionPercentage": 97.73333333333333,
   "members": [
    {
     "tag": "#Q8VL8RJYL",
@@ -222,6 +222,16 @@
     "name": "彡۝لابأس۝彡",
     "townhallLevel": 18,
     "mapPosition": 12,
+    "attacks": [
+     {
+      "attackerTag": "#8V0UQ90RU",
+      "defenderTag": "#29VUJ8L8P",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 30,
+      "duration": 83
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#90LLGPG29",
@@ -362,6 +372,16 @@
     "name": "Abu Khaled",
     "townhallLevel": 19,
     "mapPosition": 2,
+    "attacks": [
+     {
+      "attackerTag": "#98RPPRCG9",
+      "defenderTag": "#92LY0RYC9",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 29,
+      "duration": 127
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#9CJGJQUYV",
@@ -477,7 +497,15 @@
       "duration": 120
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#8V0UQ90RU",
+     "defenderTag": "#29VUJ8L8P",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 30,
+     "duration": 83
+    }
    },
    {
     "tag": "#PLVVJUG0R",
@@ -694,7 +722,15 @@
       "duration": 92
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#98RPPRCG9",
+     "defenderTag": "#92LY0RYC9",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 29,
+     "duration": 127
+    }
    },
    {
     "tag": "#90LLGPG29",

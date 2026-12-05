@@ -1,5 +1,5 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "preparationStartTime": "20261202T213654.000Z",
  "startTime": "20261203T213651.000Z",
@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/79M8QxFPhua4QWOHqimB0-qjeI5A8Wgwac1KEvtsy3w.png"
   },
   "clanLevel": 25,
-  "attacks": 11,
-  "stars": 31,
-  "destructionPercentage": 72.66666666666667,
+  "attacks": 15,
+  "stars": 42,
+  "destructionPercentage": 98.33333333333333,
   "members": [
    {
     "tag": "#LC28UJUQ8",
@@ -47,6 +47,16 @@
     "name": "Reza zed",
     "townhallLevel": 19,
     "mapPosition": 1,
+    "attacks": [
+     {
+      "attackerTag": "#QUQRLJQRJ",
+      "defenderTag": "#G22P88JVG",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 27,
+      "duration": 158
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#G22P88JVG",
@@ -97,13 +107,31 @@
       "duration": 168
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#G0CG8LQUP",
+     "defenderTag": "#Q99VCPLYV",
+     "stars": 1,
+     "destructionPercentage": 42,
+     "order": 28,
+     "duration": 78
+    }
    },
    {
     "tag": "#G2YLQ9YUJ",
     "name": "®eza Zed¥",
     "townhallLevel": 19,
     "mapPosition": 3,
+    "attacks": [
+     {
+      "attackerTag": "#G2YLQ9YUJ",
+      "defenderTag": "#Q0R92PVC",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 29,
+      "duration": 154
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#Q0R92PVC",
@@ -169,7 +197,25 @@
     "name": "¥Mohammad¥",
     "townhallLevel": 19,
     "mapPosition": 2,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#2G8ULURYR",
+      "defenderTag": "#JL09Q2RJ",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 26,
+      "duration": 116
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#89VRV2PP",
+     "defenderTag": "#2G8ULURYR",
+     "stars": 1,
+     "destructionPercentage": 78,
+     "order": 24,
+     "duration": 102
+    }
    },
    {
     "tag": "#2VLC90RRY",
@@ -243,6 +289,16 @@
     "name": "¥petros¥",
     "townhallLevel": 19,
     "mapPosition": 5,
+    "attacks": [
+     {
+      "attackerTag": "#2RL0C2JPP",
+      "defenderTag": "#GG9VVRUJ0",
+      "stars": 2,
+      "destructionPercentage": 85,
+      "order": 25,
+      "duration": 180
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#GG9VVRUJ0",
@@ -339,9 +395,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png"
   },
   "clanLevel": 19,
-  "attacks": 12,
-  "stars": 26,
-  "destructionPercentage": 68.93333333333334,
+  "attacks": 14,
+  "stars": 28,
+  "destructionPercentage": 76.93333333333334,
   "members": [
    {
     "tag": "#JL09Q2RJ",
@@ -358,13 +414,31 @@
       "duration": 168
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#2G8ULURYR",
+     "defenderTag": "#JL09Q2RJ",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 26,
+     "duration": 116
+    }
    },
    {
     "tag": "#89VRV2PP",
     "name": "Nudeler",
     "townhallLevel": 19,
     "mapPosition": 2,
+    "attacks": [
+     {
+      "attackerTag": "#89VRV2PP",
+      "defenderTag": "#2G8ULURYR",
+      "stars": 1,
+      "destructionPercentage": 78,
+      "order": 24,
+      "duration": 102
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#G2YC28YCU",
@@ -465,7 +539,15 @@
       "duration": 177
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#G2YLQ9YUJ",
+     "defenderTag": "#Q0R92PVC",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 29,
+     "duration": 154
+    }
    },
    {
     "tag": "#R9YRLGGV",
@@ -557,7 +639,15 @@
       "duration": 179
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#2RL0C2JPP",
+     "defenderTag": "#GG9VVRUJ0",
+     "stars": 2,
+     "destructionPercentage": 85,
+     "order": 25,
+     "duration": 180
+    }
    },
    {
     "tag": "#G22P88JVG",
@@ -574,13 +664,31 @@
       "duration": 174
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#QUQRLJQRJ",
+     "defenderTag": "#G22P88JVG",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 27,
+     "duration": 158
+    }
    },
    {
     "tag": "#G0CG8LQUP",
     "name": "Ranya",
     "townhallLevel": 18,
     "mapPosition": 15,
+    "attacks": [
+     {
+      "attackerTag": "#G0CG8LQUP",
+      "defenderTag": "#Q99VCPLYV",
+      "stars": 1,
+      "destructionPercentage": 42,
+      "order": 28,
+      "duration": 78
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#Q9JLJPYRY",

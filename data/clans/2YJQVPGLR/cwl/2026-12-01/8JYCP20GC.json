@@ -1,5 +1,5 @@
 {
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "preparationStartTime": "20261203T213931.000Z",
  "startTime": "20261204T213929.000Z",
@@ -13,16 +13,24 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/2BfMFU1aqtln6DfNpzm8OxVNesm7ILIwh42pAow4zNo.png"
   },
   "clanLevel": 29,
-  "attacks": 0,
-  "stars": 0,
-  "destructionPercentage": 0.0,
+  "attacks": 4,
+  "stars": 8,
+  "destructionPercentage": 24.866666666666667,
   "members": [
    {
     "tag": "#9U0JQ22V",
     "name": "drater",
     "townhallLevel": 18,
     "mapPosition": 10,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0LG9JRGL",
+     "defenderTag": "#9U0JQ22V",
+     "stars": 2,
+     "destructionPercentage": 94,
+     "order": 4,
+     "duration": 180
+    }
    },
    {
     "tag": "#9GVV0PYJ",
@@ -36,6 +44,16 @@
     "name": "Clark Kent",
     "townhallLevel": 19,
     "mapPosition": 4,
+    "attacks": [
+     {
+      "attackerTag": "#P28GLRLC",
+      "defenderTag": "#9J9JRGRG8",
+      "stars": 2,
+      "destructionPercentage": 86,
+      "order": 6,
+      "duration": 180
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -43,13 +61,31 @@
     "name": "#Popeye",
     "townhallLevel": 17,
     "mapPosition": 15,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#Q9PGY90L8",
+     "defenderTag": "#R90QYJ8G",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 2,
+     "duration": 141
+    }
    },
    {
     "tag": "#RYY2UPC",
     "name": "7shot",
     "townhallLevel": 19,
     "mapPosition": 8,
+    "attacks": [
+     {
+      "attackerTag": "#RYY2UPC",
+      "defenderTag": "#R2CGJJLJ",
+      "stars": 1,
+      "destructionPercentage": 91,
+      "order": 5,
+      "duration": 146
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -92,6 +128,16 @@
     "name": "mook",
     "townhallLevel": 16,
     "mapPosition": 17,
+    "attacks": [
+     {
+      "attackerTag": "#LQQY0JQ28",
+      "defenderTag": "#Y200JJJ88",
+      "stars": 2,
+      "destructionPercentage": 96,
+      "order": 7,
+      "duration": 137
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -106,6 +152,16 @@
     "name": "Crosby1000",
     "townhallLevel": 19,
     "mapPosition": 1,
+    "attacks": [
+     {
+      "attackerTag": "#9U00YJ20Q",
+      "defenderTag": "#G22P88JVG",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 3,
+      "duration": 154
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -120,7 +176,15 @@
     "name": "That’s Cap!",
     "townhallLevel": 18,
     "mapPosition": 12,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#YUR0LVGV",
+     "defenderTag": "#LYC9P0RYU",
+     "stars": 2,
+     "destructionPercentage": 83,
+     "order": 1,
+     "duration": 136
+    }
    }
   ]
  },
@@ -133,9 +197,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png"
   },
   "clanLevel": 19,
-  "attacks": 0,
-  "stars": 0,
-  "destructionPercentage": 0.0,
+  "attacks": 3,
+  "stars": 7,
+  "destructionPercentage": 18.466666666666665,
   "members": [
    {
     "tag": "#JL09Q2RJ",
@@ -156,14 +220,30 @@
     "name": "Iris",
     "townhallLevel": 18,
     "mapPosition": 9,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#RYY2UPC",
+     "defenderTag": "#R2CGJJLJ",
+     "stars": 1,
+     "destructionPercentage": 91,
+     "order": 5,
+     "duration": 146
+    }
    },
    {
     "tag": "#Y200JJJ88",
     "name": "Samu435",
     "townhallLevel": 16,
     "mapPosition": 23,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#LQQY0JQ28",
+     "defenderTag": "#Y200JJJ88",
+     "stars": 2,
+     "destructionPercentage": 96,
+     "order": 7,
+     "duration": 137
+    }
    },
    {
     "tag": "#Q0R92PVC",
@@ -191,6 +271,16 @@
     "name": "OHG",
     "townhallLevel": 19,
     "mapPosition": 16,
+    "attacks": [
+     {
+      "attackerTag": "#YUR0LVGV",
+      "defenderTag": "#LYC9P0RYU",
+      "stars": 2,
+      "destructionPercentage": 83,
+      "order": 1,
+      "duration": 136
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -205,14 +295,30 @@
     "name": "Ghost Winner",
     "townhallLevel": 19,
     "mapPosition": 4,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P28GLRLC",
+     "defenderTag": "#9J9JRGRG8",
+     "stars": 2,
+     "destructionPercentage": 86,
+     "order": 6,
+     "duration": 180
+    }
    },
    {
     "tag": "#G22P88JVG",
     "name": "Jay",
     "townhallLevel": 19,
     "mapPosition": 1,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#9U00YJ20Q",
+     "defenderTag": "#G22P88JVG",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 3,
+     "duration": 154
+    }
    },
    {
     "tag": "#G0CG8LQUP",
@@ -226,6 +332,16 @@
     "name": "TSCHASDIN",
     "townhallLevel": 18,
     "mapPosition": 12,
+    "attacks": [
+     {
+      "attackerTag": "#P0LG9JRGL",
+      "defenderTag": "#9U0JQ22V",
+      "stars": 2,
+      "destructionPercentage": 94,
+      "order": 4,
+      "duration": 180
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -240,6 +356,16 @@
     "name": "Louis",
     "townhallLevel": 18,
     "mapPosition": 18,
+    "attacks": [
+     {
+      "attackerTag": "#Q9PGY90L8",
+      "defenderTag": "#R90QYJ8G",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 2,
+      "duration": 141
+     }
+    ],
     "opponentAttacks": 0
    }
   ]

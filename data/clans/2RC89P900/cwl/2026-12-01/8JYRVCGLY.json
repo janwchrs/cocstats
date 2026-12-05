@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/W8BvRqPqTWTNkYPivv8tZiQsUXX6bg9QY3-EWwoq_A4.png"
   },
   "clanLevel": 16,
-  "attacks": 13,
-  "stars": 39,
-  "destructionPercentage": 86.66666666666667,
+  "attacks": 14,
+  "stars": 42,
+  "destructionPercentage": 93.33333333333333,
   "members": [
    {
     "tag": "#9PG0RG0UG",
@@ -91,7 +91,15 @@
       "duration": 80
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#R00R8J8JU",
+     "defenderTag": "#PG28QCJC",
+     "stars": 1,
+     "destructionPercentage": 45,
+     "order": 22,
+     "duration": 84
+    }
    },
    {
     "tag": "#QLUVJ80R",
@@ -208,6 +216,16 @@
     "name": "Deryaa--",
     "townhallLevel": 18,
     "mapPosition": 2,
+    "attacks": [
+     {
+      "attackerTag": "#889QC0VR",
+      "defenderTag": "#R2YQGV0QC",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 21,
+      "duration": 53
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -303,9 +321,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/t-Bfvzh2AI3-IHpQ0NQAZ9g-GbwuLMaXMRK4uonms9I.png"
   },
   "clanLevel": 4,
-  "attacks": 7,
-  "stars": 8,
-  "destructionPercentage": 22.2,
+  "attacks": 8,
+  "stars": 9,
+  "destructionPercentage": 25.2,
   "members": [
    {
     "tag": "#G092GJ88U",
@@ -367,7 +385,15 @@
       "duration": 98
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#889QC0VR",
+     "defenderTag": "#R2YQGV0QC",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 21,
+     "duration": 53
+    }
    },
    {
     "tag": "#R8QJY9G0V",
@@ -576,6 +602,16 @@
     "name": "Sama",
     "townhallLevel": 11,
     "mapPosition": 3,
+    "attacks": [
+     {
+      "attackerTag": "#R00R8J8JU",
+      "defenderTag": "#PG28QCJC",
+      "stars": 1,
+      "destructionPercentage": 45,
+      "order": 22,
+      "duration": 84
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#PG28QCJC",

@@ -1,5 +1,5 @@
 {
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "preparationStartTime": "20261203T213928.000Z",
  "startTime": "20261204T213925.000Z",
@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/i1oLGAC3_qs6Alt0hBLZPjb2wMiad3QrXgCa5RBVku4.png"
   },
   "clanLevel": 30,
-  "attacks": 0,
-  "stars": 0,
-  "destructionPercentage": 0.0,
+  "attacks": 4,
+  "stars": 11,
+  "destructionPercentage": 26.133333333333333,
   "members": [
    {
     "tag": "#J808JRYG",
@@ -36,7 +36,15 @@
     "name": "ImOsaft",
     "townhallLevel": 19,
     "mapPosition": 1,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#8JR0JLG0Q",
+     "defenderTag": "#GY808829",
+     "stars": 2,
+     "destructionPercentage": 54,
+     "order": 7,
+     "duration": 57
+    }
    },
    {
     "tag": "#CU9C0YG2",
@@ -78,6 +86,16 @@
     "name": "Supergirl ⭐CTF",
     "townhallLevel": 19,
     "mapPosition": 8,
+    "attacks": [
+     {
+      "attackerTag": "#88YPG0QRJ",
+      "defenderTag": "#90LLGPG29",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 3,
+      "duration": 92
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -92,14 +110,50 @@
     "name": "✴Amonidas✴",
     "townhallLevel": 19,
     "mapPosition": 4,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#JL890CYJ",
+      "defenderTag": "#92YV9LYCV",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 1,
+      "duration": 104
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#LGRG222P2",
+     "defenderTag": "#JL890CYJ",
+     "stars": 2,
+     "destructionPercentage": 76,
+     "order": 6,
+     "duration": 180
+    }
    },
    {
     "tag": "#2ULQLQJRP",
     "name": "Terminator⭐ CTF",
     "townhallLevel": 19,
     "mapPosition": 3,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#2ULQLQJRP",
+      "defenderTag": "#988V2JV0U",
+      "stars": 2,
+      "destructionPercentage": 92,
+      "order": 4,
+      "duration": 143
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#9CJGJQUYV",
+     "defenderTag": "#2ULQLQJRP",
+     "stars": 2,
+     "destructionPercentage": 65,
+     "order": 5,
+     "duration": 180
+    }
    },
    {
     "tag": "#98C0UUP2Y",
@@ -120,6 +174,16 @@
     "name": "Amonidas",
     "townhallLevel": 15,
     "mapPosition": 28,
+    "attacks": [
+     {
+      "attackerTag": "#L9Q9J8RRC",
+      "defenderTag": "#9CJGJQUYV",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 2,
+      "duration": 123
+     }
+    ],
     "opponentAttacks": 0
    }
   ]
@@ -133,9 +197,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/k9OjtsYY1RnBUBnUDPOcJrynkqPz8OeM6F0c-lKbXlw.png"
   },
   "clanLevel": 13,
-  "attacks": 0,
-  "stars": 0,
-  "destructionPercentage": 0.0,
+  "attacks": 3,
+  "stars": 6,
+  "destructionPercentage": 13.0,
   "members": [
    {
     "tag": "#PQCP90JQG",
@@ -149,6 +213,16 @@
     "name": "Joker❤️",
     "townhallLevel": 16,
     "mapPosition": 14,
+    "attacks": [
+     {
+      "attackerTag": "#LGRG222P2",
+      "defenderTag": "#JL890CYJ",
+      "stars": 2,
+      "destructionPercentage": 76,
+      "order": 6,
+      "duration": 180
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -184,14 +258,30 @@
     "name": "The PEACE",
     "townhallLevel": 19,
     "mapPosition": 1,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#JL890CYJ",
+     "defenderTag": "#92YV9LYCV",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 1,
+     "duration": 104
+    }
    },
    {
     "tag": "#988V2JV0U",
     "name": "Langging",
     "townhallLevel": 17,
     "mapPosition": 3,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#2ULQLQJRP",
+     "defenderTag": "#988V2JV0U",
+     "stars": 2,
+     "destructionPercentage": 92,
+     "order": 4,
+     "duration": 143
+    }
    },
    {
     "tag": "#P9VQYCR8U",
@@ -205,7 +295,25 @@
     "name": "A.47",
     "townhallLevel": 15,
     "mapPosition": 15,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#9CJGJQUYV",
+      "defenderTag": "#2ULQLQJRP",
+      "stars": 2,
+      "destructionPercentage": 65,
+      "order": 5,
+      "duration": 180
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#L9Q9J8RRC",
+     "defenderTag": "#9CJGJQUYV",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 2,
+     "duration": 123
+    }
    },
    {
     "tag": "#9028L0282",
@@ -233,13 +341,31 @@
     "name": "Langgin2",
     "townhallLevel": 17,
     "mapPosition": 8,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#88YPG0QRJ",
+     "defenderTag": "#90LLGPG29",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 3,
+     "duration": 92
+    }
    },
    {
     "tag": "#8JR0JLG0Q",
     "name": "Gerio",
     "townhallLevel": 17,
     "mapPosition": 11,
+    "attacks": [
+     {
+      "attackerTag": "#8JR0JLG0Q",
+      "defenderTag": "#GY808829",
+      "stars": 2,
+      "destructionPercentage": 54,
+      "order": 7,
+      "duration": 57
+     }
+    ],
     "opponentAttacks": 0
    }
   ]

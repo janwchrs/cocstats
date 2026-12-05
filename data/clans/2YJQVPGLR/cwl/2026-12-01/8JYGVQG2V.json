@@ -1,5 +1,5 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "preparationStartTime": "20261202T213651.000Z",
  "startTime": "20261203T213647.000Z",
@@ -13,15 +13,25 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/i1oLGAC3_qs6Alt0hBLZPjb2wMiad3QrXgCa5RBVku4.png"
   },
   "clanLevel": 30,
-  "attacks": 13,
-  "stars": 32,
-  "destructionPercentage": 78.13333333333334,
+  "attacks": 15,
+  "stars": 36,
+  "destructionPercentage": 89.46666666666667,
   "members": [
    {
     "tag": "#J808JRYG",
     "name": "troymenudan",
     "townhallLevel": 19,
     "mapPosition": 2,
+    "attacks": [
+     {
+      "attackerTag": "#J808JRYG",
+      "defenderTag": "#2L8UC9RJV",
+      "stars": 2,
+      "destructionPercentage": 92,
+      "order": 27,
+      "duration": 173
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#QCPLU0Y8",
@@ -306,13 +316,31 @@
       "duration": 116
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#URC02UG0",
+     "defenderTag": "#98C0UUP2Y",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 26,
+     "duration": 101
+    }
    },
    {
     "tag": "#9J0JUC8QP",
     "name": "SUPRATIM",
     "townhallLevel": 19,
     "mapPosition": 13,
+    "attacks": [
+     {
+      "attackerTag": "#9J0JUC8QP",
+      "defenderTag": "#QCPLU0Y8",
+      "stars": 2,
+      "destructionPercentage": 78,
+      "order": 28,
+      "duration": 165
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#2V0G2RPJ",
@@ -359,9 +387,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/q_gLNlfrDNiShG59vXwBEc4_Zl9jABEZnGx66IXv_Y4.png"
   },
   "clanLevel": 24,
-  "attacks": 12,
-  "stars": 21,
-  "destructionPercentage": 57.13333333333333,
+  "attacks": 13,
+  "stars": 24,
+  "destructionPercentage": 63.8,
   "members": [
    {
     "tag": "#GCVJYQYL",
@@ -478,7 +506,15 @@
       "duration": 157
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#9J0JUC8QP",
+     "defenderTag": "#QCPLU0Y8",
+     "stars": 2,
+     "destructionPercentage": 78,
+     "order": 28,
+     "duration": 165
+    }
    },
    {
     "tag": "#G8R0088C",
@@ -615,6 +651,16 @@
     "name": "Franklin",
     "townhallLevel": 19,
     "mapPosition": 9,
+    "attacks": [
+     {
+      "attackerTag": "#URC02UG0",
+      "defenderTag": "#98C0UUP2Y",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 26,
+      "duration": 101
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#98C0UUP2Y",
@@ -690,7 +736,15 @@
       "duration": 97
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#J808JRYG",
+     "defenderTag": "#2L8UC9RJV",
+     "stars": 2,
+     "destructionPercentage": 92,
+     "order": 27,
+     "duration": 173
+    }
    }
   ]
  },

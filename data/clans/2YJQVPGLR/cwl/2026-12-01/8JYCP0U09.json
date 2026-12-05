@@ -1,5 +1,5 @@
 {
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "preparationStartTime": "20261203T213930.000Z",
  "startTime": "20261204T213927.000Z",
@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/q_gLNlfrDNiShG59vXwBEc4_Zl9jABEZnGx66IXv_Y4.png"
   },
   "clanLevel": 24,
-  "attacks": 0,
-  "stars": 0,
-  "destructionPercentage": 0.0,
+  "attacks": 3,
+  "stars": 7,
+  "destructionPercentage": 16.666666666666668,
   "members": [
    {
     "tag": "#GCVJYQYL",
@@ -29,6 +29,16 @@
     "name": "torosaenz",
     "townhallLevel": 19,
     "mapPosition": 5,
+    "attacks": [
+     {
+      "attackerTag": "#P20LG9L2",
+      "defenderTag": "#92Q2R9JCV",
+      "stars": 2,
+      "destructionPercentage": 65,
+      "order": 2,
+      "duration": 79
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -57,6 +67,16 @@
     "name": "*Golden King*",
     "townhallLevel": 19,
     "mapPosition": 8,
+    "attacks": [
+     {
+      "attackerTag": "#G8R0088C",
+      "defenderTag": "#LC28UJUQ8",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 1,
+      "duration": 106
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -88,10 +108,10 @@
     "opponentAttacks": 0
    },
    {
-    "tag": "#YRYL222CG",
-    "name": "The Cr@zy Byte",
-    "townhallLevel": 18,
-    "mapPosition": 18,
+    "tag": "#PJQR9V00L",
+    "name": "ALEJANDRO",
+    "townhallLevel": 19,
+    "mapPosition": 17,
     "opponentAttacks": 0
    },
    {
@@ -120,6 +140,16 @@
     "name": "leito",
     "townhallLevel": 19,
     "mapPosition": 7,
+    "attacks": [
+     {
+      "attackerTag": "#2L8UC9RJV",
+      "defenderTag": "#QU89UGL09",
+      "stars": 2,
+      "destructionPercentage": 85,
+      "order": 3,
+      "duration": 167
+     }
+    ],
     "opponentAttacks": 0
    }
   ]
@@ -142,7 +172,15 @@
     "name": "mohammad❤️",
     "townhallLevel": 19,
     "mapPosition": 8,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#G8R0088C",
+     "defenderTag": "#LC28UJUQ8",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 1,
+     "duration": 106
+    }
    },
    {
     "tag": "#QUQRLJQRJ",
@@ -184,7 +222,15 @@
     "name": "mohammad",
     "townhallLevel": 19,
     "mapPosition": 5,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P20LG9L2",
+     "defenderTag": "#92Q2R9JCV",
+     "stars": 2,
+     "destructionPercentage": 65,
+     "order": 2,
+     "duration": 79
+    }
    },
    {
     "tag": "#2G8ULURYR",
@@ -205,7 +251,15 @@
     "name": "❤️¥مجید¥❤️",
     "townhallLevel": 19,
     "mapPosition": 7,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#2L8UC9RJV",
+     "defenderTag": "#QU89UGL09",
+     "stars": 2,
+     "destructionPercentage": 85,
+     "order": 3,
+     "duration": 167
+    }
    },
    {
     "tag": "#8YJYVPRV",

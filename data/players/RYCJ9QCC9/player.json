@@ -73,10 +73,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 2,
-   "value": 211,
+   "value": 212,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 211",
+   "completionInfo": "Total obstacles removed: 212",
    "village": "home"
   },
   {
@@ -91,19 +91,19 @@
   {
    "name": "Gold Grab",
    "stars": 2,
-   "value": 29930733,
+   "value": 30905647,
    "target": 100000000,
    "info": "Steal 100000000 Gold",
-   "completionInfo": "Total Gold looted: 29930733",
+   "completionInfo": "Total Gold looted: 30905647",
    "village": "home"
   },
   {
    "name": "Elixir Escapade",
    "stars": 2,
-   "value": 29613406,
+   "value": 30221574,
    "target": 100000000,
    "info": "Steal 100000000 elixir",
-   "completionInfo": "Total Elixir looted: 29613406",
+   "completionInfo": "Total Elixir looted: 30221574",
    "village": "home"
   },
   {
@@ -136,28 +136,28 @@
   {
    "name": "Humiliator",
    "stars": 1,
-   "value": 91,
+   "value": 92,
    "target": 100,
    "info": "Destroy 100 Town Halls in Multiplayer battles",
-   "completionInfo": "Total Town Halls destroyed: 91",
+   "completionInfo": "Total Town Halls destroyed: 92",
    "village": "home"
   },
   {
    "name": "Union Buster",
    "stars": 1,
-   "value": 231,
+   "value": 234,
    "target": 250,
    "info": "Destroy 250 Builder's Huts in Multiplayer battles",
-   "completionInfo": "Total Builder's Huts destroyed: 231",
+   "completionInfo": "Total Builder's Huts destroyed: 234",
    "village": "home"
   },
   {
    "name": "Conqueror",
    "stars": 1,
-   "value": 99,
+   "value": 100,
    "target": 250,
    "info": "Win 250 Multiplayer battles",
-   "completionInfo": "Total multiplayer battles won: 99",
+   "completionInfo": "Total multiplayer battles won: 100",
    "village": "home"
   },
   {
@@ -181,19 +181,19 @@
   {
    "name": "Mortar Mauler",
    "stars": 1,
-   "value": 197,
+   "value": 201,
    "target": 500,
    "info": "Destroy 500 Mortars in Multiplayer battles",
-   "completionInfo": "Total Mortars destroyed: 197",
+   "completionInfo": "Total Mortars destroyed: 201",
    "village": "home"
   },
   {
    "name": "Heroic Heist",
    "stars": 1,
-   "value": 77007,
+   "value": 79257,
    "target": 250000,
    "info": "Steal 250000 Dark Elixir",
-   "completionInfo": "Total Dark Elixir looted: 77007",
+   "completionInfo": "Total Dark Elixir looted: 79257",
    "village": "home"
   },
   {
@@ -235,10 +235,10 @@
   {
    "name": "Clan War Wealth",
    "stars": 1,
-   "value": 13359178,
+   "value": 14523538,
    "target": 15000000,
    "info": "Collect 15000000 Gold from the Clan Castle",
-   "completionInfo": "Total Gold collected in Clan War bonuses: 13359178",
+   "completionInfo": "Total Gold collected in Clan War bonuses: 14523538",
    "village": "home"
   },
   {
