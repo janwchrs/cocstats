@@ -1,5 +1,5 @@
 {
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "preparationStartTime": "20261205T215146.000Z",
  "startTime": "20261206T215144.000Z",
@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/q_gLNlfrDNiShG59vXwBEc4_Zl9jABEZnGx66IXv_Y4.png"
   },
   "clanLevel": 24,
-  "attacks": 0,
-  "stars": 0,
-  "destructionPercentage": 0.0,
+  "attacks": 2,
+  "stars": 4,
+  "destructionPercentage": 8.133333333333333,
   "members": [
    {
     "tag": "#GCVJYQYL",
@@ -36,6 +36,16 @@
     "name": "ALAN",
     "townhallLevel": 19,
     "mapPosition": 3,
+    "attacks": [
+     {
+      "attackerTag": "#PLRV022P",
+      "defenderTag": "#Q0R92PVC",
+      "stars": 2,
+      "destructionPercentage": 64,
+      "order": 2,
+      "duration": 88
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -71,7 +81,15 @@
     "name": "INDIO.38",
     "townhallLevel": 19,
     "mapPosition": 13,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#L9PVP880Y",
+     "defenderTag": "#2V0G2RPJ",
+     "stars": 2,
+     "destructionPercentage": 88,
+     "order": 3,
+     "duration": 146
+    }
    },
    {
     "tag": "#QUJL2L9Q",
@@ -120,6 +138,16 @@
     "name": "leito",
     "townhallLevel": 19,
     "mapPosition": 7,
+    "attacks": [
+     {
+      "attackerTag": "#2L8UC9RJV",
+      "defenderTag": "#R2CGJJLJ",
+      "stars": 2,
+      "destructionPercentage": 58,
+      "order": 1,
+      "duration": 87
+     }
+    ],
     "opponentAttacks": 0
    }
   ]
@@ -133,9 +161,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png"
   },
   "clanLevel": 19,
-  "attacks": 0,
-  "stars": 0,
-  "destructionPercentage": 0.0,
+  "attacks": 1,
+  "stars": 2,
+  "destructionPercentage": 5.866666666666666,
   "members": [
    {
     "tag": "#JL09Q2RJ",
@@ -156,7 +184,15 @@
     "name": "Iris",
     "townhallLevel": 18,
     "mapPosition": 9,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#2L8UC9RJV",
+     "defenderTag": "#R2CGJJLJ",
+     "stars": 2,
+     "destructionPercentage": 58,
+     "order": 1,
+     "duration": 87
+    }
    },
    {
     "tag": "#Y200JJJ88",
@@ -170,7 +206,15 @@
     "name": "kessmack",
     "townhallLevel": 19,
     "mapPosition": 3,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#PLRV022P",
+     "defenderTag": "#Q0R92PVC",
+     "stars": 2,
+     "destructionPercentage": 64,
+     "order": 2,
+     "duration": 88
+    }
    },
    {
     "tag": "#R9YRLGGV",
@@ -184,6 +228,16 @@
     "name": "Nemo",
     "townhallLevel": 18,
     "mapPosition": 17,
+    "attacks": [
+     {
+      "attackerTag": "#L9PVP880Y",
+      "defenderTag": "#2V0G2RPJ",
+      "stars": 2,
+      "destructionPercentage": 88,
+      "order": 3,
+      "duration": 146
+     }
+    ],
     "opponentAttacks": 0
    },
    {

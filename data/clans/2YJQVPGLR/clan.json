@@ -59,11 +59,11 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
     }
    },
-   "trophies": 865,
+   "trophies": 882,
    "builderBaseTrophies": 3782,
    "clanRank": 1,
    "previousClanRank": 1,
-   "donations": 890,
+   "donations": 926,
    "donationsReceived": 1403,
    "playerHouse": {
     "elements": [
@@ -325,7 +325,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png"
     }
    },
-   "trophies": 236,
+   "trophies": 249,
    "builderBaseTrophies": 3068,
    "clanRank": 6,
    "previousClanRank": 6,
@@ -702,7 +702,7 @@
    "clanRank": 13,
    "previousClanRank": 13,
    "donations": 62,
-   "donationsReceived": 208,
+   "donationsReceived": 297,
    "playerHouse": {
     "elements": [
      {
@@ -966,7 +966,7 @@
    "builderBaseTrophies": 2854,
    "clanRank": 18,
    "previousClanRank": 18,
-   "donations": 0,
+   "donations": 53,
    "donationsReceived": 0,
    "playerHouse": {
     "elements": [
@@ -1688,7 +1688,7 @@
    "name": "Pizza-Bär",
    "role": "member",
    "townHallLevel": 14,
-   "expLevel": 145,
+   "expLevel": 146,
    "league": {
     "id": 29000000,
     "name": "Unranked",

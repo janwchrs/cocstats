@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/ZQBqpyAAT0_nuBybWVqELLZJe8Doqf1U-I4c1wvrb7o.png"
   },
   "clanLevel": 5,
-  "attacks": 8,
-  "stars": 22,
-  "destructionPercentage": 51.46666666666667,
+  "attacks": 10,
+  "stars": 28,
+  "destructionPercentage": 64.8,
   "members": [
    {
     "tag": "#PQPL9JJR",
@@ -39,14 +39,30 @@
     "name": "lastank",
     "townhallLevel": 12,
     "mapPosition": 14,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#RP22CVYP9",
+     "defenderTag": "#GR9VL99CL",
+     "stars": 1,
+     "destructionPercentage": 75,
+     "order": 17,
+     "duration": 101
+    }
    },
    {
     "tag": "#QVLQPVUPQ",
     "name": "MO26",
     "townhallLevel": 12,
     "mapPosition": 12,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#GJGJ8QVG8",
+     "defenderTag": "#QVLQPVUPQ",
+     "stars": 2,
+     "destructionPercentage": 72,
+     "order": 16,
+     "duration": 176
+    }
    },
    {
     "tag": "#R99Q9L0L8",
@@ -87,14 +103,30 @@
     "name": "hygo",
     "townhallLevel": 12,
     "mapPosition": 6,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#R9C08P9U9",
+     "defenderTag": "#QGU0PRYV0",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 18,
+     "duration": 75
+    }
    },
    {
     "tag": "#L9QJRC8PV",
     "name": "angetou",
     "townhallLevel": 12,
     "mapPosition": 10,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#GVY0G8PJ9",
+     "defenderTag": "#L9QJRC8PV",
+     "stars": 2,
+     "destructionPercentage": 57,
+     "order": 13,
+     "duration": 113
+    }
    },
    {
     "tag": "#9V2RLGGQP",
@@ -135,6 +167,16 @@
     "name": "thiny68",
     "townhallLevel": 12,
     "mapPosition": 9,
+    "attacks": [
+     {
+      "attackerTag": "#GQRP822QU",
+      "defenderTag": "#R2YQGV0QC",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 11,
+      "duration": 110
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -182,6 +224,16 @@
     "name": "moi",
     "townhallLevel": 13,
     "mapPosition": 3,
+    "attacks": [
+     {
+      "attackerTag": "#LQ0JCJYQP",
+      "defenderTag": "#R98CYU892",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 12,
+      "duration": 67
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -199,7 +251,15 @@
       "duration": 82
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 2,
+    "bestOpponentAttack": {
+     "attackerTag": "#R0289QQCG",
+     "defenderTag": "#R02G9CV20",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 15,
+     "duration": 112
+    }
    },
    {
     "tag": "#P9Y8G2GRY",
@@ -229,9 +289,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/t-Bfvzh2AI3-IHpQ0NQAZ9g-GbwuLMaXMRK4uonms9I.png"
   },
   "clanLevel": 4,
-  "attacks": 2,
-  "stars": 6,
-  "destructionPercentage": 13.333333333333334,
+  "attacks": 8,
+  "stars": 17,
+  "destructionPercentage": 40.266666666666666,
   "members": [
    {
     "tag": "#G092GJ88U",
@@ -260,6 +320,16 @@
     "name": "alexia",
     "townhallLevel": 7,
     "mapPosition": 15,
+    "attacks": [
+     {
+      "attackerTag": "#R8CRYVCQV",
+      "defenderTag": "#R02G9CV20",
+      "stars": 0,
+      "destructionPercentage": 6,
+      "order": 14,
+      "duration": 44
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -277,7 +347,15 @@
       "duration": 97
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#GQRP822QU",
+     "defenderTag": "#R2YQGV0QC",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 11,
+     "duration": 110
+    }
    },
    {
     "tag": "#R8QJY9G0V",
@@ -298,6 +376,16 @@
     "name": "بازیکنان",
     "townhallLevel": 11,
     "mapPosition": 7,
+    "attacks": [
+     {
+      "attackerTag": "#R0289QQCG",
+      "defenderTag": "#R02G9CV20",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 15,
+      "duration": 112
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#PQPL9JJR",
@@ -313,6 +401,16 @@
     "name": "CAPLAN",
     "townhallLevel": 15,
     "mapPosition": 1,
+    "attacks": [
+     {
+      "attackerTag": "#R9C08P9U9",
+      "defenderTag": "#QGU0PRYV0",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 18,
+      "duration": 75
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#9V2RLGGQP",
@@ -328,6 +426,16 @@
     "name": "nasim",
     "townhallLevel": 11,
     "mapPosition": 5,
+    "attacks": [
+     {
+      "attackerTag": "#RP22CVYP9",
+      "defenderTag": "#GR9VL99CL",
+      "stars": 1,
+      "destructionPercentage": 75,
+      "order": 17,
+      "duration": 101
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#YLJCYRPYP",
@@ -358,7 +466,15 @@
     "name": "morteza",
     "townhallLevel": 10,
     "mapPosition": 8,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#LQ0JCJYQP",
+     "defenderTag": "#R98CYU892",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 12,
+     "duration": 67
+    }
    },
    {
     "tag": "#RPUJUGR8J",
@@ -372,6 +488,16 @@
     "name": "HOSSIN",
     "townhallLevel": 11,
     "mapPosition": 9,
+    "attacks": [
+     {
+      "attackerTag": "#GJGJ8QVG8",
+      "defenderTag": "#QVLQPVUPQ",
+      "stars": 2,
+      "destructionPercentage": 72,
+      "order": 16,
+      "duration": 176
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#R02G9CV20",
@@ -387,6 +513,16 @@
     "name": "OnyxOcean",
     "townhallLevel": 11,
     "mapPosition": 6,
+    "attacks": [
+     {
+      "attackerTag": "#GVY0G8PJ9",
+      "defenderTag": "#L9QJRC8PV",
+      "stars": 2,
+      "destructionPercentage": 57,
+      "order": 13,
+      "duration": 113
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#PV8JL0LCP",

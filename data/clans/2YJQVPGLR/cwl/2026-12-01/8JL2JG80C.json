@@ -1,5 +1,5 @@
 {
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "preparationStartTime": "20261205T215148.000Z",
  "startTime": "20261206T215146.000Z",
@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/2BfMFU1aqtln6DfNpzm8OxVNesm7ILIwh42pAow4zNo.png"
   },
   "clanLevel": 29,
-  "attacks": 0,
-  "stars": 0,
-  "destructionPercentage": 0.0,
+  "attacks": 1,
+  "stars": 3,
+  "destructionPercentage": 6.666666666666667,
   "members": [
    {
     "tag": "#9U0JQ22V",
@@ -106,6 +106,16 @@
     "name": "Crosby1000",
     "townhallLevel": 19,
     "mapPosition": 1,
+    "attacks": [
+     {
+      "attackerTag": "#9U00YJ20Q",
+      "defenderTag": "#92YV9LYCV",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 1,
+      "duration": 148
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -184,7 +194,15 @@
     "name": "The PEACE",
     "townhallLevel": 19,
     "mapPosition": 1,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#9U00YJ20Q",
+     "defenderTag": "#92YV9LYCV",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 1,
+     "duration": 148
+    }
    },
    {
     "tag": "#988V2JV0U",

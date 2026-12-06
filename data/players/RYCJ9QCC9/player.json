@@ -2,14 +2,14 @@
  "tag": "#RYCJ9QCC9",
  "name": "DonJaw",
  "townHallLevel": 8,
- "expLevel": 44,
+ "expLevel": 45,
  "trophies": 224,
  "bestTrophies": 303,
  "warStars": 0,
  "attackWins": 0,
  "defenseWins": 0,
  "builderHallLevel": 6,
- "builderBaseTrophies": 1512,
+ "builderBaseTrophies": 1491,
  "bestBuilderBaseTrophies": 1699,
  "role": "member",
  "warPreference": "in",
@@ -35,8 +35,8 @@
   }
  },
  "builderBaseLeague": {
-  "id": 44000015,
-  "name": "Copper League V"
+  "id": 44000014,
+  "name": "Stone League I"
  },
  "currentLeagueGroupTag": "#999PPJL",
  "currentLeagueSeasonId": 1796014800,
@@ -73,10 +73,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 2,
-   "value": 255,
+   "value": 256,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 255",
+   "completionInfo": "Total obstacles removed: 256",
    "village": "home"
   },
   {
@@ -91,19 +91,19 @@
   {
    "name": "Gold Grab",
    "stars": 2,
-   "value": 34492734,
+   "value": 36268336,
    "target": 100000000,
    "info": "Steal 100000000 Gold",
-   "completionInfo": "Total Gold looted: 34492734",
+   "completionInfo": "Total Gold looted: 36268336",
    "village": "home"
   },
   {
    "name": "Elixir Escapade",
    "stars": 2,
-   "value": 33919997,
+   "value": 35756172,
    "target": 100000000,
    "info": "Steal 100000000 elixir",
-   "completionInfo": "Total Elixir looted: 33919997",
+   "completionInfo": "Total Elixir looted: 35756172",
    "village": "home"
   },
   {
@@ -127,37 +127,37 @@
   {
    "name": "Wall Buster",
    "stars": 2,
-   "value": 135,
+   "value": 155,
    "target": 2000,
    "info": "Destroy 2000 Walls in Multiplayer battles",
-   "completionInfo": "Total Walls destroyed: 135",
+   "completionInfo": "Total Walls destroyed: 155",
    "village": "home"
   },
   {
    "name": "Humiliator",
-   "stars": 1,
-   "value": 99,
-   "target": 100,
-   "info": "Destroy 100 Town Halls in Multiplayer battles",
-   "completionInfo": "Total Town Halls destroyed: 99",
+   "stars": 2,
+   "value": 101,
+   "target": 2000,
+   "info": "Destroy 2000 Town Halls in Multiplayer battles",
+   "completionInfo": "Total Town Halls destroyed: 101",
    "village": "home"
   },
   {
    "name": "Union Buster",
    "stars": 2,
-   "value": 253,
+   "value": 260,
    "target": 2500,
    "info": "Destroy 2500 Builder's Huts in Multiplayer battles",
-   "completionInfo": "Total Builder's Huts destroyed: 253",
+   "completionInfo": "Total Builder's Huts destroyed: 260",
    "village": "home"
   },
   {
    "name": "Conqueror",
    "stars": 1,
-   "value": 107,
+   "value": 109,
    "target": 250,
    "info": "Win 250 Multiplayer battles",
-   "completionInfo": "Total multiplayer battles won: 107",
+   "completionInfo": "Total multiplayer battles won: 109",
    "village": "home"
   },
   {
@@ -181,19 +181,19 @@
   {
    "name": "Mortar Mauler",
    "stars": 1,
-   "value": 226,
+   "value": 234,
    "target": 500,
    "info": "Destroy 500 Mortars in Multiplayer battles",
-   "completionInfo": "Total Mortars destroyed: 226",
+   "completionInfo": "Total Mortars destroyed: 234",
    "village": "home"
   },
   {
    "name": "Heroic Heist",
    "stars": 1,
-   "value": 95039,
+   "value": 99186,
    "target": 250000,
    "info": "Steal 250000 Dark Elixir",
-   "completionInfo": "Total Dark Elixir looted: 95039",
+   "completionInfo": "Total Dark Elixir looted: 99186",
    "village": "home"
   },
   {
@@ -289,10 +289,10 @@
   {
    "name": "Un-Build It",
    "stars": 1,
-   "value": 84,
+   "value": 85,
    "target": 100,
    "info": "Destroy 100 Builder Halls in Builder Battles",
-   "completionInfo": "Total Builder Halls destroyed: 84",
+   "completionInfo": "Total Builder Halls destroyed: 85",
    "village": "builderBase"
   },
   {
@@ -809,7 +809,7 @@
  "heroes": [
   {
    "name": "Barbarian King",
-   "level": 15,
+   "level": 16,
    "maxLevel": 115,
    "equipment": [
     {
@@ -820,7 +820,7 @@
     },
     {
      "name": "Giant Gauntlet",
-     "level": 5,
+     "level": 6,
      "maxLevel": 27,
      "village": "home"
     }
@@ -857,7 +857,7 @@
  "heroEquipment": [
   {
    "name": "Giant Gauntlet",
-   "level": 5,
+   "level": 6,
    "maxLevel": 27,
    "village": "home"
   },

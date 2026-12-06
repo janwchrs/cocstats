@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/1Q84dGwmA8X0I7t1PGoL1keU5x1znFp2Wfcjnb6VKQQ.png"
   },
   "clanLevel": 7,
-  "attacks": 1,
-  "stars": 2,
-  "destructionPercentage": 5.333333333333333,
+  "attacks": 2,
+  "stars": 5,
+  "destructionPercentage": 12.0,
   "members": [
    {
     "tag": "#Q8C9VGQVQ",
@@ -75,7 +75,15 @@
     "name": "3z",
     "townhallLevel": 16,
     "mapPosition": 2,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#L0YYCPLQ8",
+     "defenderTag": "#LR9LJRC8U",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 9,
+     "duration": 139
+    }
    },
    {
     "tag": "#QUJG0U029",
@@ -89,7 +97,15 @@
     "name": "بابلو سكوبار",
     "townhallLevel": 10,
     "mapPosition": 14,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#RP299VJ8L",
+     "defenderTag": "#QUU2GPY88",
+     "stars": 0,
+     "destructionPercentage": 14,
+     "order": 8,
+     "duration": 83
+    }
    },
    {
     "tag": "#9CCLC0QU8",
@@ -111,6 +127,16 @@
     "name": "طلال",
     "townhallLevel": 13,
     "mapPosition": 8,
+    "attacks": [
+     {
+      "attackerTag": "#908PQGCC8",
+      "defenderTag": "#LCJV2QC88",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 10,
+      "duration": 94
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -140,14 +166,14 @@
     "name": "kink alhrbe",
     "townhallLevel": 10,
     "mapPosition": 13,
-    "opponentAttacks": 2,
+    "opponentAttacks": 3,
     "bestOpponentAttack": {
-     "attackerTag": "#RPLJ2VQ9J",
+     "attackerTag": "#QL0ULQVQQ",
      "defenderTag": "#8899YGJ8C",
-     "stars": 1,
-     "destructionPercentage": 58,
-     "order": 3,
-     "duration": 119
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 7,
+     "duration": 66
     }
    },
    {
@@ -175,16 +201,24 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/0XQiFJM9Cr45I0e_JVHY8LUa8VaMoFLDi2ZwpaR8TbM.png"
   },
   "clanLevel": 3,
-  "attacks": 5,
-  "stars": 4,
-  "destructionPercentage": 14.533333333333333,
+  "attacks": 8,
+  "stars": 9,
+  "destructionPercentage": 24.933333333333334,
   "members": [
    {
     "tag": "#LCJV2QC88",
     "name": "Chaksi",
     "townhallLevel": 12,
     "mapPosition": 4,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#908PQGCC8",
+     "defenderTag": "#LCJV2QC88",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 10,
+     "duration": 94
+    }
    },
    {
     "tag": "#QV0QP9JYU",
@@ -246,6 +280,16 @@
     "name": "HOMEFRONT",
     "townhallLevel": 15,
     "mapPosition": 1,
+    "attacks": [
+     {
+      "attackerTag": "#L0YYCPLQ8",
+      "defenderTag": "#LR9LJRC8U",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 9,
+      "duration": 139
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#Q8C9VGQVQ",
@@ -268,6 +312,16 @@
     "name": "annE",
     "townhallLevel": 6,
     "mapPosition": 14,
+    "attacks": [
+     {
+      "attackerTag": "#RP299VJ8L",
+      "defenderTag": "#QUU2GPY88",
+      "stars": 0,
+      "destructionPercentage": 14,
+      "order": 8,
+      "duration": 83
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -340,6 +394,16 @@
     "name": "princessa",
     "townhallLevel": 11,
     "mapPosition": 9,
+    "attacks": [
+     {
+      "attackerTag": "#QL0ULQVQQ",
+      "defenderTag": "#8899YGJ8C",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 7,
+      "duration": 66
+     }
+    ],
     "opponentAttacks": 0
    }
   ]

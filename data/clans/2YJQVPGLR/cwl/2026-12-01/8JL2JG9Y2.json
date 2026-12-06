@@ -1,5 +1,5 @@
 {
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "preparationStartTime": "20261205T215149.000Z",
  "startTime": "20261206T215146.000Z",
@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/i1oLGAC3_qs6Alt0hBLZPjb2wMiad3QrXgCa5RBVku4.png"
   },
   "clanLevel": 30,
-  "attacks": 0,
-  "stars": 0,
-  "destructionPercentage": 0.0,
+  "attacks": 2,
+  "stars": 5,
+  "destructionPercentage": 12.733333333333333,
   "members": [
    {
     "tag": "#J808JRYG",
@@ -36,14 +36,30 @@
     "name": "ImOsaft",
     "townhallLevel": 19,
     "mapPosition": 1,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#8CGPPYJL",
+     "defenderTag": "#GY808829",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 1,
+     "duration": 157
+    }
    },
    {
     "tag": "#CU9C0YG2",
     "name": "birgit",
     "townhallLevel": 18,
     "mapPosition": 17,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#QJY9VQC28",
+     "defenderTag": "#CU9C0YG2",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 2,
+     "duration": 111
+    }
    },
    {
     "tag": "#UJU29JL",
@@ -92,6 +108,16 @@
     "name": "✴Amonidas✴",
     "townhallLevel": 19,
     "mapPosition": 6,
+    "attacks": [
+     {
+      "attackerTag": "#JL890CYJ",
+      "defenderTag": "#8CGPPYJL",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 3,
+      "duration": 154
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -120,6 +146,16 @@
     "name": "Amonidas",
     "townhallLevel": 15,
     "mapPosition": 28,
+    "attacks": [
+     {
+      "attackerTag": "#L9Q9J8RRC",
+      "defenderTag": "#QV88QLPR9",
+      "stars": 2,
+      "destructionPercentage": 91,
+      "order": 4,
+      "duration": 154
+     }
+    ],
     "opponentAttacks": 0
    }
   ]
@@ -128,14 +164,14 @@
   "tag": "#20QLYCLQ8",
   "name": "الملوك",
   "badgeUrls": {
-   "small": "https://api-assets.clashofclans.com/badges/70/mh7kRvHZvhouNssGb9sxtVxnprbleYwyxFGDzihgj5g.png",
-   "large": "https://api-assets.clashofclans.com/badges/512/mh7kRvHZvhouNssGb9sxtVxnprbleYwyxFGDzihgj5g.png",
-   "medium": "https://api-assets.clashofclans.com/badges/200/mh7kRvHZvhouNssGb9sxtVxnprbleYwyxFGDzihgj5g.png"
+   "small": "https://api-assets.clashofclans.com/badges/70/iL5bvlfj7mekxYqnsDV2rmSK85-UChyDQA-HN8ayIhU.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/iL5bvlfj7mekxYqnsDV2rmSK85-UChyDQA-HN8ayIhU.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/iL5bvlfj7mekxYqnsDV2rmSK85-UChyDQA-HN8ayIhU.png"
   },
-  "clanLevel": 21,
-  "attacks": 0,
-  "stars": 0,
-  "destructionPercentage": 0.0,
+  "clanLevel": 22,
+  "attacks": 2,
+  "stars": 6,
+  "destructionPercentage": 13.333333333333334,
   "members": [
    {
     "tag": "#QPGRQJ80P",
@@ -156,7 +192,15 @@
     "name": "عبدالله السرحان",
     "townhallLevel": 18,
     "mapPosition": 25,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#L9Q9J8RRC",
+     "defenderTag": "#QV88QLPR9",
+     "stars": 2,
+     "destructionPercentage": 91,
+     "order": 4,
+     "duration": 154
+    }
    },
    {
     "tag": "#LVQLVLVRL",
@@ -205,6 +249,16 @@
     "name": "HAIDER",
     "townhallLevel": 19,
     "mapPosition": 24,
+    "attacks": [
+     {
+      "attackerTag": "#QJY9VQC28",
+      "defenderTag": "#CU9C0YG2",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 2,
+      "duration": 111
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -219,7 +273,25 @@
     "name": "يبقى الامل",
     "townhallLevel": 19,
     "mapPosition": 1,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#8CGPPYJL",
+      "defenderTag": "#GY808829",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 1,
+      "duration": 157
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#JL890CYJ",
+     "defenderTag": "#8CGPPYJL",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 3,
+     "duration": 154
+    }
    },
    {
     "tag": "#GLP2CJVJR",

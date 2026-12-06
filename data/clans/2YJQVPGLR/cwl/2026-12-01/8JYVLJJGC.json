@@ -1,5 +1,5 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "preparationStartTime": "20261204T214454.000Z",
  "startTime": "20261205T214453.000Z",
@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/q_gLNlfrDNiShG59vXwBEc4_Zl9jABEZnGx66IXv_Y4.png"
   },
   "clanLevel": 24,
-  "attacks": 11,
-  "stars": 24,
-  "destructionPercentage": 63.4,
+  "attacks": 14,
+  "stars": 33,
+  "destructionPercentage": 83.4,
   "members": [
    {
     "tag": "#GCVJYQYL",
@@ -122,7 +122,15 @@
       "duration": 154
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#98RPPRCG9",
+     "defenderTag": "#QCPLU0Y8",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 28,
+     "duration": 132
+    }
    },
    {
     "tag": "#G8R0088C",
@@ -154,6 +162,16 @@
     "name": "*☆AVICII☆* jr",
     "townhallLevel": 19,
     "mapPosition": 15,
+    "attacks": [
+     {
+      "attackerTag": "#9JJ890RVQ",
+      "defenderTag": "#QCRR00809",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 27,
+      "duration": 88
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#QCRR00809",
@@ -169,6 +187,16 @@
     "name": "INDIO.38",
     "townhallLevel": 19,
     "mapPosition": 13,
+    "attacks": [
+     {
+      "attackerTag": "#2V0G2RPJ",
+      "defenderTag": "#LVQLVLVRL",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 29,
+      "duration": 136
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#LVQLVLVRL",
@@ -259,6 +287,16 @@
     "name": "Franklin",
     "townhallLevel": 19,
     "mapPosition": 9,
+    "attacks": [
+     {
+      "attackerTag": "#URC02UG0",
+      "defenderTag": "#8V0UQ90RU",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 25,
+      "duration": 107
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#8V0UQ90RU",
@@ -334,7 +372,15 @@
       "duration": 92
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#8UPJUPJ2R",
+     "defenderTag": "#2L8UC9RJV",
+     "stars": 1,
+     "destructionPercentage": 80,
+     "order": 26,
+     "duration": 107
+    }
    }
   ]
  },
@@ -347,9 +393,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/mh7kRvHZvhouNssGb9sxtVxnprbleYwyxFGDzihgj5g.png"
   },
   "clanLevel": 21,
-  "attacks": 13,
-  "stars": 32,
-  "destructionPercentage": 75.53333333333333,
+  "attacks": 15,
+  "stars": 36,
+  "destructionPercentage": 87.53333333333333,
   "members": [
    {
     "tag": "#QPGRQJ80P",
@@ -441,13 +487,31 @@
       "duration": 87
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#2V0G2RPJ",
+     "defenderTag": "#LVQLVLVRL",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 29,
+     "duration": 136
+    }
    },
    {
     "tag": "#8UPJUPJ2R",
     "name": "ابو رعدو",
     "townhallLevel": 18,
     "mapPosition": 8,
+    "attacks": [
+     {
+      "attackerTag": "#8UPJUPJ2R",
+      "defenderTag": "#2L8UC9RJV",
+      "stars": 1,
+      "destructionPercentage": 80,
+      "order": 26,
+      "duration": 107
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#2L8UC9RJV",
@@ -498,7 +562,15 @@
       "duration": 87
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#URC02UG0",
+     "defenderTag": "#8V0UQ90RU",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 25,
+     "duration": 107
+    }
    },
    {
     "tag": "#P2LJ9JV2Y",
@@ -532,7 +604,15 @@
       "duration": 125
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#9JJ890RVQ",
+     "defenderTag": "#QCRR00809",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 27,
+     "duration": 88
+    }
    },
    {
     "tag": "#QJY9VQC28",
@@ -664,6 +744,16 @@
     "name": "Abu Khaled",
     "townhallLevel": 19,
     "mapPosition": 2,
+    "attacks": [
+     {
+      "attackerTag": "#98RPPRCG9",
+      "defenderTag": "#QCPLU0Y8",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 28,
+      "duration": 132
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#QCPLU0Y8",

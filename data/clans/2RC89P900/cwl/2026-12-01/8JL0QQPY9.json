@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/POTGM5VeTUKTx4j2fWEC2Ab26fA2FU2F7B87lezpsO0.png"
   },
   "clanLevel": 11,
-  "attacks": 1,
-  "stars": 3,
-  "destructionPercentage": 6.666666666666667,
+  "attacks": 2,
+  "stars": 5,
+  "destructionPercentage": 11.2,
   "members": [
    {
     "tag": "#PGYGYVP0J",
@@ -196,6 +196,16 @@
     "name": "ZADU",
     "townhallLevel": 10,
     "mapPosition": 9,
+    "attacks": [
+     {
+      "attackerTag": "#R2PLGPU09",
+      "defenderTag": "#R90UYPQJV",
+      "stars": 2,
+      "destructionPercentage": 68,
+      "order": 15,
+      "duration": 95
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#GUR92G0RR",
@@ -383,7 +393,15 @@
       "duration": 82
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#R2PLGPU09",
+     "defenderTag": "#R90UYPQJV",
+     "stars": 2,
+     "destructionPercentage": 68,
+     "order": 15,
+     "duration": 95
+    }
    },
    {
     "tag": "#PVGRJQP2P",

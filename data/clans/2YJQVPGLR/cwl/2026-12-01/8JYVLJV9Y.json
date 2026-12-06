@@ -1,5 +1,5 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "preparationStartTime": "20261204T214531.000Z",
  "startTime": "20261205T214454.000Z",
@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/i1oLGAC3_qs6Alt0hBLZPjb2wMiad3QrXgCa5RBVku4.png"
   },
   "clanLevel": 30,
-  "attacks": 11,
-  "stars": 24,
-  "destructionPercentage": 64.8,
+  "attacks": 14,
+  "stars": 32,
+  "destructionPercentage": 83.66666666666667,
   "members": [
    {
     "tag": "#J808JRYG",
@@ -47,6 +47,16 @@
     "name": "Xto",
     "townhallLevel": 19,
     "mapPosition": 10,
+    "attacks": [
+     {
+      "attackerTag": "#9QGYCRU9",
+      "defenderTag": "#9VGCY2LC",
+      "stars": 2,
+      "destructionPercentage": 83,
+      "order": 29,
+      "duration": 180
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#9VGCY2LC",
@@ -252,6 +262,16 @@
     "name": "✴Amonidas✴",
     "townhallLevel": 19,
     "mapPosition": 5,
+    "attacks": [
+     {
+      "attackerTag": "#JL890CYJ",
+      "defenderTag": "#9YR09YV0",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 27,
+      "duration": 109
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#20YL8Q0GL",
@@ -317,6 +337,16 @@
     "name": "SUPRATIM",
     "townhallLevel": 19,
     "mapPosition": 13,
+    "attacks": [
+     {
+      "attackerTag": "#9J0JUC8QP",
+      "defenderTag": "#RYY2UPC",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 28,
+      "duration": 128
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#YP888LVG",
@@ -482,7 +512,15 @@
       "duration": 176
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#9J0JUC8QP",
+     "defenderTag": "#RYY2UPC",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 28,
+     "duration": 128
+    }
    },
    {
     "tag": "#20YL8Q0GL",
@@ -566,7 +604,15 @@
       "duration": 166
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#9QGYCRU9",
+     "defenderTag": "#9VGCY2LC",
+     "stars": 2,
+     "destructionPercentage": 83,
+     "order": 29,
+     "duration": 180
+    }
    },
    {
     "tag": "#YPLVCGY2G",
@@ -683,7 +729,15 @@
       "duration": 84
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#JL890CYJ",
+     "defenderTag": "#9YR09YV0",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 27,
+     "duration": 109
+    }
    },
    {
     "tag": "#LYC9P0RYU",
