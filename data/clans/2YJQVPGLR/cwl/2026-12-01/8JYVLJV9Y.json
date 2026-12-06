@@ -1,5 +1,5 @@
 {
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "preparationStartTime": "20261204T214531.000Z",
  "startTime": "20261205T214454.000Z",
@@ -13,16 +13,24 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/i1oLGAC3_qs6Alt0hBLZPjb2wMiad3QrXgCa5RBVku4.png"
   },
   "clanLevel": 30,
-  "attacks": 0,
-  "stars": 0,
-  "destructionPercentage": 0.0,
+  "attacks": 1,
+  "stars": 3,
+  "destructionPercentage": 6.666666666666667,
   "members": [
    {
     "tag": "#J808JRYG",
     "name": "troymenudan",
     "townhallLevel": 19,
     "mapPosition": 2,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#Q8C0U2R8Y",
+     "defenderTag": "#J808JRYG",
+     "stars": 1,
+     "destructionPercentage": 84,
+     "order": 3,
+     "duration": 165
+    }
    },
    {
     "tag": "#9QGYCRU9",
@@ -36,14 +44,30 @@
     "name": "ImOsaft",
     "townhallLevel": 19,
     "mapPosition": 1,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#9U00YJ20Q",
+     "defenderTag": "#GY808829",
+     "stars": 2,
+     "destructionPercentage": 95,
+     "order": 1,
+     "duration": 180
+    }
    },
    {
     "tag": "#CU9C0YG2",
     "name": "birgit",
     "townhallLevel": 18,
     "mapPosition": 17,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#9GVV0PYJ",
+     "defenderTag": "#CU9C0YG2",
+     "stars": 2,
+     "destructionPercentage": 68,
+     "order": 2,
+     "duration": 95
+    }
    },
    {
     "tag": "#UJU29JL",
@@ -113,13 +137,31 @@
     "name": "SUPRATIM",
     "townhallLevel": 19,
     "mapPosition": 13,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#YP888LVG",
+     "defenderTag": "#9J0JUC8QP",
+     "stars": 2,
+     "destructionPercentage": 84,
+     "order": 5,
+     "duration": 171
+    }
    },
    {
     "tag": "#L9Q9J8RRC",
     "name": "Amonidas",
     "townhallLevel": 15,
     "mapPosition": 28,
+    "attacks": [
+     {
+      "attackerTag": "#L9Q9J8RRC",
+      "defenderTag": "#LQQY0JQ28",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 4,
+      "duration": 131
+     }
+    ],
     "opponentAttacks": 0
    }
   ]
@@ -133,9 +175,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/2BfMFU1aqtln6DfNpzm8OxVNesm7ILIwh42pAow4zNo.png"
   },
   "clanLevel": 29,
-  "attacks": 0,
-  "stars": 0,
-  "destructionPercentage": 0.0,
+  "attacks": 4,
+  "stars": 7,
+  "destructionPercentage": 22.066666666666666,
   "members": [
    {
     "tag": "#9U0JQ22V",
@@ -149,6 +191,16 @@
     "name": "jb",
     "townhallLevel": 17,
     "mapPosition": 16,
+    "attacks": [
+     {
+      "attackerTag": "#9GVV0PYJ",
+      "defenderTag": "#CU9C0YG2",
+      "stars": 2,
+      "destructionPercentage": 68,
+      "order": 2,
+      "duration": 95
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -191,6 +243,16 @@
     "name": "Gilthanas",
     "townhallLevel": 18,
     "mapPosition": 14,
+    "attacks": [
+     {
+      "attackerTag": "#YP888LVG",
+      "defenderTag": "#9J0JUC8QP",
+      "stars": 2,
+      "destructionPercentage": 84,
+      "order": 5,
+      "duration": 171
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -212,13 +274,31 @@
     "name": "mook",
     "townhallLevel": 16,
     "mapPosition": 17,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#L9Q9J8RRC",
+     "defenderTag": "#LQQY0JQ28",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 4,
+     "duration": 131
+    }
    },
    {
     "tag": "#Q8C0U2R8Y",
     "name": "JackAttack",
     "townhallLevel": 18,
     "mapPosition": 9,
+    "attacks": [
+     {
+      "attackerTag": "#Q8C0U2R8Y",
+      "defenderTag": "#J808JRYG",
+      "stars": 1,
+      "destructionPercentage": 84,
+      "order": 3,
+      "duration": 165
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -226,6 +306,16 @@
     "name": "Crosby1000",
     "townhallLevel": 19,
     "mapPosition": 1,
+    "attacks": [
+     {
+      "attackerTag": "#9U00YJ20Q",
+      "defenderTag": "#GY808829",
+      "stars": 2,
+      "destructionPercentage": 95,
+      "order": 1,
+      "duration": 180
+     }
+    ],
     "opponentAttacks": 0
    },
    {

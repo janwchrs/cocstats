@@ -69,7 +69,15 @@
     "name": "Abood",
     "townhallLevel": 13,
     "mapPosition": 5,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#GR2VJLQV9",
+     "defenderTag": "#LP8PLQG9",
+     "stars": 1,
+     "destructionPercentage": 87,
+     "order": 16,
+     "duration": 152
+    }
    },
    {
     "tag": "#2L9YU2PGQ",
@@ -241,9 +249,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/oTg23bB276Xe9I3w-bYzQHzemoq0PXfNjroh40LX5w0.png"
   },
   "clanLevel": 7,
-  "attacks": 13,
-  "stars": 23,
-  "destructionPercentage": 62.4,
+  "attacks": 14,
+  "stars": 24,
+  "destructionPercentage": 68.2,
   "members": [
    {
     "tag": "#GC0UVG98U",
@@ -360,6 +368,16 @@
     "name": "marilo",
     "townhallLevel": 15,
     "mapPosition": 4,
+    "attacks": [
+     {
+      "attackerTag": "#GR2VJLQV9",
+      "defenderTag": "#LP8PLQG9",
+      "stars": 1,
+      "destructionPercentage": 87,
+      "order": 16,
+      "duration": 152
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#Q8C9VGQVQ",

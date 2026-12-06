@@ -1,5 +1,5 @@
 {
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "preparationStartTime": "20261204T214454.000Z",
  "startTime": "20261205T214453.000Z",
@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/q_gLNlfrDNiShG59vXwBEc4_Zl9jABEZnGx66IXv_Y4.png"
   },
   "clanLevel": 24,
-  "attacks": 0,
-  "stars": 0,
-  "destructionPercentage": 0.0,
+  "attacks": 3,
+  "stars": 6,
+  "destructionPercentage": 18.733333333333334,
   "members": [
    {
     "tag": "#GCVJYQYL",
@@ -43,7 +43,25 @@
     "name": "vikingo",
     "townhallLevel": 19,
     "mapPosition": 10,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#PPRUJP8C",
+      "defenderTag": "#YLL0YVCVU",
+      "stars": 1,
+      "destructionPercentage": 85,
+      "order": 4,
+      "duration": 141
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#YLL0YVCVU",
+     "defenderTag": "#PPRUJP8C",
+     "stars": 2,
+     "destructionPercentage": 52,
+     "order": 3,
+     "duration": 96
+    }
    },
    {
     "tag": "#QCPLU0Y8",
@@ -57,6 +75,16 @@
     "name": "*Golden King*",
     "townhallLevel": 19,
     "mapPosition": 8,
+    "attacks": [
+     {
+      "attackerTag": "#G8R0088C",
+      "defenderTag": "#QPGRQJ80P",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 5,
+      "duration": 154
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -71,13 +99,31 @@
     "name": "INDIO.38",
     "townhallLevel": 19,
     "mapPosition": 13,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#LVQLVLVRL",
+     "defenderTag": "#2V0G2RPJ",
+     "stars": 1,
+     "destructionPercentage": 67,
+     "order": 2,
+     "duration": 87
+    }
    },
    {
     "tag": "#QUJL2L9Q",
     "name": "The Crazy Byte",
     "townhallLevel": 19,
     "mapPosition": 6,
+    "attacks": [
+     {
+      "attackerTag": "#QUJL2L9Q",
+      "defenderTag": "#8PLYYCGV",
+      "stars": 2,
+      "destructionPercentage": 96,
+      "order": 1,
+      "duration": 144
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -133,23 +179,39 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/mh7kRvHZvhouNssGb9sxtVxnprbleYwyxFGDzihgj5g.png"
   },
   "clanLevel": 21,
-  "attacks": 0,
-  "stars": 0,
-  "destructionPercentage": 0.0,
+  "attacks": 2,
+  "stars": 3,
+  "destructionPercentage": 7.933333333333334,
   "members": [
    {
     "tag": "#QPGRQJ80P",
     "name": "jap 72",
     "townhallLevel": 18,
     "mapPosition": 11,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#G8R0088C",
+     "defenderTag": "#QPGRQJ80P",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 5,
+     "duration": 154
+    }
    },
    {
     "tag": "#8PLYYCGV",
     "name": "MR.X",
     "townhallLevel": 19,
     "mapPosition": 7,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#QUJL2L9Q",
+     "defenderTag": "#8PLYYCGV",
+     "stars": 2,
+     "destructionPercentage": 96,
+     "order": 1,
+     "duration": 144
+    }
    },
    {
     "tag": "#QV88QLPR9",
@@ -163,13 +225,16 @@
     "name": "ENG_M7MD",
     "townhallLevel": 18,
     "mapPosition": 18,
-    "opponentAttacks": 0
-   },
-   {
-    "tag": "#9VUVVLP0R",
-    "name": "•~.AMIR.~•",
-    "townhallLevel": 19,
-    "mapPosition": 40,
+    "attacks": [
+     {
+      "attackerTag": "#LVQLVLVRL",
+      "defenderTag": "#2V0G2RPJ",
+      "stars": 1,
+      "destructionPercentage": 67,
+      "order": 2,
+      "duration": 87
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -208,6 +273,13 @@
     "opponentAttacks": 0
    },
    {
+    "tag": "#QJY9VQC28",
+    "name": "HAIDER",
+    "townhallLevel": 19,
+    "mapPosition": 24,
+    "opponentAttacks": 0
+   },
+   {
     "tag": "#YUP0RPQQG",
     "name": "اللاعب",
     "townhallLevel": 19,
@@ -229,11 +301,29 @@
     "opponentAttacks": 0
    },
    {
-    "tag": "#GC8RYQJG2",
-    "name": "ابومحمد",
+    "tag": "#YLL0YVCVU",
+    "name": "✌✌ حرب ✌✌",
     "townhallLevel": 18,
-    "mapPosition": 41,
-    "opponentAttacks": 0
+    "mapPosition": 15,
+    "attacks": [
+     {
+      "attackerTag": "#YLL0YVCVU",
+      "defenderTag": "#PPRUJP8C",
+      "stars": 2,
+      "destructionPercentage": 52,
+      "order": 3,
+      "duration": 96
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#PPRUJP8C",
+     "defenderTag": "#YLL0YVCVU",
+     "stars": 1,
+     "destructionPercentage": 85,
+     "order": 4,
+     "duration": 141
+    }
    },
    {
     "tag": "#98RPPRCG9",

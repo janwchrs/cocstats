@@ -1,5 +1,5 @@
 {
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "preparationStartTime": "20261204T214623.000Z",
  "startTime": "20261205T214455.000Z",
@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/79M8QxFPhua4QWOHqimB0-qjeI5A8Wgwac1KEvtsy3w.png"
   },
   "clanLevel": 25,
-  "attacks": 0,
-  "stars": 0,
-  "destructionPercentage": 0.0,
+  "attacks": 1,
+  "stars": 3,
+  "destructionPercentage": 6.666666666666667,
   "members": [
    {
     "tag": "#LC28UJUQ8",
@@ -29,7 +29,15 @@
     "name": "Reza zed",
     "townhallLevel": 19,
     "mapPosition": 1,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#8JR0JLG0Q",
+     "defenderTag": "#QUQRLJQRJ",
+     "stars": 2,
+     "destructionPercentage": 52,
+     "order": 3,
+     "duration": 88
+    }
    },
    {
     "tag": "#Q9JLJPYRY",
@@ -43,14 +51,30 @@
     "name": "ارادت خاص",
     "townhallLevel": 19,
     "mapPosition": 4,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#LGRG222P2",
+     "defenderTag": "#Q99VCPLYV",
+     "stars": 2,
+     "destructionPercentage": 64,
+     "order": 2,
+     "duration": 180
+    }
    },
    {
     "tag": "#G2YLQ9YUJ",
     "name": "®eza Zed¥",
     "townhallLevel": 19,
     "mapPosition": 3,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#9CJGJQUYV",
+     "defenderTag": "#G2YLQ9YUJ",
+     "stars": 2,
+     "destructionPercentage": 66,
+     "order": 1,
+     "duration": 164
+    }
    },
    {
     "tag": "#QJPJ8VLL8",
@@ -64,14 +88,30 @@
     "name": "mohammad",
     "townhallLevel": 19,
     "mapPosition": 5,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#29VUJ8L8P",
+     "defenderTag": "#92Q2R9JCV",
+     "stars": 2,
+     "destructionPercentage": 54,
+     "order": 5,
+     "duration": 85
+    }
    },
    {
     "tag": "#2G8ULURYR",
     "name": "¥Mohammad¥",
     "townhallLevel": 19,
     "mapPosition": 2,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#Y9290J2VP",
+     "defenderTag": "#2G8ULURYR",
+     "stars": 2,
+     "destructionPercentage": 62,
+     "order": 4,
+     "duration": 95
+    }
    },
    {
     "tag": "#2VLC90RRY",
@@ -99,13 +139,31 @@
     "name": "¥petros¥",
     "townhallLevel": 19,
     "mapPosition": 6,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#YYL289CUL",
+     "defenderTag": "#2RL0C2JPP",
+     "stars": 2,
+     "destructionPercentage": 59,
+     "order": 6,
+     "duration": 90
+    }
    },
    {
     "tag": "#G0PY2VQ8U",
     "name": "amir 7",
     "townhallLevel": 18,
     "mapPosition": 13,
+    "attacks": [
+     {
+      "attackerTag": "#G0PY2VQ8U",
+      "defenderTag": "#YYL289CUL",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 7,
+      "duration": 160
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -133,9 +191,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/k9OjtsYY1RnBUBnUDPOcJrynkqPz8OeM6F0c-lKbXlw.png"
   },
   "clanLevel": 13,
-  "attacks": 0,
-  "stars": 0,
-  "destructionPercentage": 0.0,
+  "attacks": 6,
+  "stars": 12,
+  "destructionPercentage": 23.8,
   "members": [
    {
     "tag": "#PQCP90JQG",
@@ -149,6 +207,16 @@
     "name": "Joker❤️",
     "townhallLevel": 16,
     "mapPosition": 14,
+    "attacks": [
+     {
+      "attackerTag": "#LGRG222P2",
+      "defenderTag": "#Q99VCPLYV",
+      "stars": 2,
+      "destructionPercentage": 64,
+      "order": 2,
+      "duration": 180
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -163,6 +231,16 @@
     "name": "jongkix",
     "townhallLevel": 17,
     "mapPosition": 9,
+    "attacks": [
+     {
+      "attackerTag": "#29VUJ8L8P",
+      "defenderTag": "#92Q2R9JCV",
+      "stars": 2,
+      "destructionPercentage": 54,
+      "order": 5,
+      "duration": 85
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -177,6 +255,16 @@
     "name": "snakeeater",
     "townhallLevel": 17,
     "mapPosition": 10,
+    "attacks": [
+     {
+      "attackerTag": "#Y9290J2VP",
+      "defenderTag": "#2G8ULURYR",
+      "stars": 2,
+      "destructionPercentage": 62,
+      "order": 4,
+      "duration": 95
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -205,6 +293,16 @@
     "name": "A.47",
     "townhallLevel": 15,
     "mapPosition": 15,
+    "attacks": [
+     {
+      "attackerTag": "#9CJGJQUYV",
+      "defenderTag": "#G2YLQ9YUJ",
+      "stars": 2,
+      "destructionPercentage": 66,
+      "order": 1,
+      "duration": 164
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -219,7 +317,25 @@
     "name": "kidlat",
     "townhallLevel": 17,
     "mapPosition": 13,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#YYL289CUL",
+      "defenderTag": "#2RL0C2JPP",
+      "stars": 2,
+      "destructionPercentage": 59,
+      "order": 6,
+      "duration": 90
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#G0PY2VQ8U",
+     "defenderTag": "#YYL289CUL",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 7,
+     "duration": 160
+    }
    },
    {
     "tag": "#92LY0RYC9",
@@ -240,6 +356,16 @@
     "name": "Gerio",
     "townhallLevel": 17,
     "mapPosition": 11,
+    "attacks": [
+     {
+      "attackerTag": "#8JR0JLG0Q",
+      "defenderTag": "#QUQRLJQRJ",
+      "stars": 2,
+      "destructionPercentage": 52,
+      "order": 3,
+      "duration": 88
+     }
+    ],
     "opponentAttacks": 0
    }
   ]

@@ -2,10 +2,10 @@
  "state": "ongoing",
  "startTime": "20261204T070000.000Z",
  "endTime": "20261207T070000.000Z",
- "capitalTotalLoot": 247204,
+ "capitalTotalLoot": 275869,
  "raidsCompleted": 3,
- "totalAttacks": 58,
- "enemyDistrictsDestroyed": 23,
+ "totalAttacks": 64,
+ "enemyDistrictsDestroyed": 26,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
@@ -80,6 +80,14 @@
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 24958
+  },
+  {
+   "tag": "#PLGQUCGLJ",
+   "name": "jajaja",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 28665
   },
   {
    "tag": "#G9VRCRULP",
@@ -718,28 +726,46 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/oUO2zfORfpZMFhd_YkRVwGWMAvf3bNFv1wWBsf7zJsE.png"
     }
    },
-   "attackCount": 12,
+   "attackCount": 18,
    "districtCount": 9,
-   "districtsDestroyed": 5,
+   "districtsDestroyed": 8,
    "districts": [
     {
      "id": 70000000,
      "name": "Capital Peak",
      "districtHallLevel": 10,
-     "destructionPercent": 0,
+     "destructionPercent": 35,
      "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "attackCount": 1,
+     "totalLooted": 3180,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#PLGQUCGLJ",
+        "name": "jajaja"
+       },
+       "destructionPercent": 35,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000001,
      "name": "Barbarian Camp",
      "districtHallLevel": 5,
-     "destructionPercent": 55,
-     "stars": 2,
-     "attackCount": 1,
-     "totalLooted": 5450,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 11169,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#PLGQUCGLJ",
+        "name": "jajaja"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
       {
        "attacker": {
         "tag": "#P0LG9JRGL",
@@ -843,10 +869,28 @@
      "id": 70000005,
      "name": "Dragon Cliffs",
      "districtHallLevel": 4,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 9780,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#PLGQUCGLJ",
+        "name": "jajaja"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#PLGQUCGLJ",
+        "name": "jajaja"
+       },
+       "destructionPercent": 36,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000006,
@@ -906,10 +950,28 @@
      "id": 70000008,
      "name": "Goblin Mines",
      "districtHallLevel": 4,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 9986,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#PLGQUCGLJ",
+        "name": "jajaja"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#PLGQUCGLJ",
+        "name": "jajaja"
+       },
+       "destructionPercent": 49,
+       "stars": 0
+      }
+     ]
     }
    ]
   }
@@ -1258,7 +1320,7 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/_Cn3d373xYHB1O05eOTb5ZXOC-3my9trq79s45KaA20.png"
     }
    },
-   "attackCount": 13,
+   "attackCount": 14,
    "districtCount": 9,
    "districtsDestroyed": 3,
    "districts": [
@@ -1275,10 +1337,20 @@
      "id": 70000001,
      "name": "Barbarian Camp",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
+     "destructionPercent": 34,
      "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "attackCount": 1,
+     "totalLooted": 2245,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#2RYYRU8Y",
+        "name": "Akku"
+       },
+       "destructionPercent": 34,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000002,

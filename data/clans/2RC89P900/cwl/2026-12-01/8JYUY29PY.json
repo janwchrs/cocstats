@@ -13,7 +13,7 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/WBgTPTo2kfecrBul-ASip-VQgrTazPMjiej4a6RgtH0.png"
   },
   "clanLevel": 12,
-  "attacks": 8,
+  "attacks": 9,
   "stars": 24,
   "destructionPercentage": 53.333333333333336,
   "members": [
@@ -32,7 +32,15 @@
       "duration": 72
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#R9C08P9U9",
+     "defenderTag": "#GQY800PGP",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 15,
+     "duration": 155
+    }
    },
    {
     "tag": "#GVQJ0GJCQ",
@@ -108,6 +116,16 @@
     "name": "lecaocuong",
     "townhallLevel": 19,
     "mapPosition": 1,
+    "attacks": [
+     {
+      "attackerTag": "#YP8P0GUP0",
+      "defenderTag": "#R9C08P9U9",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 16,
+      "duration": 65
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -261,9 +279,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/t-Bfvzh2AI3-IHpQ0NQAZ9g-GbwuLMaXMRK4uonms9I.png"
   },
   "clanLevel": 4,
-  "attacks": 6,
-  "stars": 13,
-  "destructionPercentage": 31.666666666666668,
+  "attacks": 7,
+  "stars": 16,
+  "destructionPercentage": 38.333333333333336,
   "members": [
    {
     "tag": "#G092GJ88U",
@@ -381,7 +399,17 @@
     "name": "CAPLAN",
     "townhallLevel": 15,
     "mapPosition": 1,
-    "opponentAttacks": 1,
+    "attacks": [
+     {
+      "attackerTag": "#R9C08P9U9",
+      "defenderTag": "#GQY800PGP",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 15,
+      "duration": 155
+     }
+    ],
+    "opponentAttacks": 2,
     "bestOpponentAttack": {
      "attackerTag": "#9V2U9QJ2L",
      "defenderTag": "#R9C08P9U9",

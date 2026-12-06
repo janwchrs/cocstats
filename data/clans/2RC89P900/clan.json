@@ -17,7 +17,7 @@
  },
  "clanLevel": 3,
  "clanPoints": 13400,
- "clanBuilderBasePoints": 18087,
+ "clanBuilderBasePoints": 18125,
  "clanCapitalPoints": 453,
  "capitalLeague": {
   "id": 85000002,
@@ -34,7 +34,7 @@
   "id": 48000006,
   "name": "Silver League I"
  },
- "members": 50,
+ "members": 49,
  "memberList": [
   {
    "tag": "#PYLVC9J8",
@@ -115,7 +115,7 @@
    "builderBaseTrophies": 2890,
    "clanRank": 2,
    "previousClanRank": 2,
-   "donations": 365,
+   "donations": 431,
    "donationsReceived": 0,
    "playerHouse": {
     "elements": [
@@ -606,7 +606,7 @@
    "clanRank": 12,
    "previousClanRank": 12,
    "donations": 20,
-   "donationsReceived": 198,
+   "donationsReceived": 264,
    "playerHouse": {
     "elements": [
      {
@@ -655,7 +655,7 @@
     }
    },
    "trophies": 184,
-   "builderBaseTrophies": 1628,
+   "builderBaseTrophies": 1676,
    "clanRank": 13,
    "previousClanRank": 13,
    "donations": 53,
@@ -1452,7 +1452,7 @@
    "name": "Gamers2002",
    "role": "member",
    "townHallLevel": 5,
-   "expLevel": 14,
+   "expLevel": 15,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1484,7 +1484,7 @@
    "tag": "#R9URU0V2J",
    "name": "guizo",
    "role": "member",
-   "townHallLevel": 4,
+   "townHallLevel": 5,
    "expLevel": 11,
    "league": {
     "id": 29000000,
@@ -1551,7 +1551,7 @@
    "name": "Gene",
    "role": "member",
    "townHallLevel": 4,
-   "expLevel": 12,
+   "expLevel": 13,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1637,7 +1637,7 @@
    "name": "Mikelklops",
    "role": "member",
    "townHallLevel": 4,
-   "expLevel": 14,
+   "expLevel": 15,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1660,39 +1660,6 @@
    "previousClanRank": 36,
    "donations": 15,
    "donationsReceived": 82,
-   "builderBaseLeague": {
-    "id": 44000000,
-    "name": "Wood League V"
-   }
-  },
-  {
-   "tag": "#RP8G2VJCY",
-   "name": "Sowa",
-   "role": "member",
-   "townHallLevel": 4,
-   "expLevel": 12,
-   "league": {
-    "id": 29000000,
-    "name": "Unranked",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-    }
-   },
-   "leagueTier": {
-    "id": 105000000,
-    "name": "Unranked",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leaguetiers/125/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png",
-     "large": "https://api-assets.clashofclans.com/leaguetiers/326/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png"
-    }
-   },
-   "trophies": 0,
-   "builderBaseTrophies": 0,
-   "clanRank": 37,
-   "previousClanRank": 37,
-   "donations": 1,
-   "donationsReceived": 25,
    "builderBaseLeague": {
     "id": 44000000,
     "name": "Wood League V"
@@ -1722,7 +1689,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 0,
-   "clanRank": 38,
+   "clanRank": 37,
    "previousClanRank": 38,
    "donations": 1,
    "donationsReceived": 30,
@@ -1755,7 +1722,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 0,
-   "clanRank": 39,
+   "clanRank": 38,
    "previousClanRank": 39,
    "donations": 0,
    "donationsReceived": 70,
@@ -1788,7 +1755,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 0,
-   "clanRank": 40,
+   "clanRank": 39,
    "previousClanRank": 40,
    "donations": 3,
    "donationsReceived": 0,
@@ -1802,7 +1769,7 @@
    "name": "AlKi",
    "role": "member",
    "townHallLevel": 6,
-   "expLevel": 26,
+   "expLevel": 27,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1820,14 +1787,14 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 336,
-   "clanRank": 41,
+   "builderBaseTrophies": 553,
+   "clanRank": 40,
    "previousClanRank": 41,
    "donations": 10,
    "donationsReceived": 20,
    "builderBaseLeague": {
-    "id": 44000003,
-    "name": "Wood League II"
+    "id": 44000005,
+    "name": "Clay League V"
    }
   },
   {
@@ -1854,7 +1821,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 0,
-   "clanRank": 42,
+   "clanRank": 41,
    "previousClanRank": 42,
    "donations": 0,
    "donationsReceived": 0,
@@ -1887,7 +1854,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 1840,
-   "clanRank": 43,
+   "clanRank": 42,
    "previousClanRank": 43,
    "donations": 0,
    "donationsReceived": 0,
@@ -1940,7 +1907,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 0,
-   "clanRank": 44,
+   "clanRank": 43,
    "previousClanRank": 44,
    "donations": 2,
    "donationsReceived": 45,
@@ -1973,7 +1940,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 0,
-   "clanRank": 45,
+   "clanRank": 44,
    "previousClanRank": 45,
    "donations": 10,
    "donationsReceived": 10,
@@ -1987,7 +1954,7 @@
    "name": "smittz",
    "role": "member",
    "townHallLevel": 11,
-   "expLevel": 77,
+   "expLevel": 78,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -2006,7 +1973,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 2266,
-   "clanRank": 46,
+   "clanRank": 45,
    "previousClanRank": 46,
    "donations": 49,
    "donationsReceived": 0,
@@ -2059,7 +2026,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 1758,
-   "clanRank": 47,
+   "clanRank": 46,
    "previousClanRank": 47,
    "donations": 0,
    "donationsReceived": 0,
@@ -2112,7 +2079,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 2320,
-   "clanRank": 48,
+   "clanRank": 47,
    "previousClanRank": 48,
    "donations": 0,
    "donationsReceived": 0,
@@ -2165,7 +2132,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 0,
-   "clanRank": 49,
+   "clanRank": 48,
    "previousClanRank": 49,
    "donations": 0,
    "donationsReceived": 20,
@@ -2198,7 +2165,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 0,
-   "clanRank": 50,
+   "clanRank": 49,
    "previousClanRank": 50,
    "donations": 0,
    "donationsReceived": 0,

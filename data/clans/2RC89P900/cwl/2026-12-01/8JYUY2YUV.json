@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/sJC0FVWPqFKYDZ6ihtGfTYqlR08xhXti6Cdp0NyS5UQ.png"
   },
   "clanLevel": 4,
-  "attacks": 9,
-  "stars": 25,
-  "destructionPercentage": 57.53333333333333,
+  "attacks": 10,
+  "stars": 27,
+  "destructionPercentage": 60.0,
   "members": [
    {
     "tag": "#PQPL9JJR",
@@ -167,7 +167,25 @@
     "name": "thiny68",
     "townhallLevel": 12,
     "mapPosition": 9,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#GQRP822QU",
+      "defenderTag": "#LVLLY0QPC",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 17,
+      "duration": 103
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#QL0ULQVQQ",
+     "defenderTag": "#GQRP822QU",
+     "stars": 1,
+     "destructionPercentage": 50,
+     "order": 18,
+     "duration": 108
+    }
    },
    {
     "tag": "#GUUCCVJ08",
@@ -279,9 +297,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/0XQiFJM9Cr45I0e_JVHY8LUa8VaMoFLDi2ZwpaR8TbM.png"
   },
   "clanLevel": 3,
-  "attacks": 7,
-  "stars": 11,
-  "destructionPercentage": 30.0,
+  "attacks": 8,
+  "stars": 12,
+  "destructionPercentage": 33.333333333333336,
   "members": [
    {
     "tag": "#LCJV2QC88",
@@ -411,14 +429,14 @@
     "name": "Marc",
     "townhallLevel": 11,
     "mapPosition": 6,
-    "opponentAttacks": 1,
+    "opponentAttacks": 2,
     "bestOpponentAttack": {
-     "attackerTag": "#R02G9CV20",
+     "attackerTag": "#GQRP822QU",
      "defenderTag": "#LVLLY0QPC",
-     "stars": 1,
-     "destructionPercentage": 63,
-     "order": 4,
-     "duration": 88
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 17,
+     "duration": 103
     }
    },
    {
@@ -520,6 +538,16 @@
     "name": "princessa",
     "townhallLevel": 11,
     "mapPosition": 9,
+    "attacks": [
+     {
+      "attackerTag": "#QL0ULQVQQ",
+      "defenderTag": "#GQRP822QU",
+      "stars": 1,
+      "destructionPercentage": 50,
+      "order": 18,
+      "duration": 108
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#YLJCYRPYP",

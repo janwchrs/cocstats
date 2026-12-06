@@ -1,5 +1,5 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "preparationStartTime": "20261203T213928.000Z",
  "startTime": "20261204T213925.000Z",
@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/i1oLGAC3_qs6Alt0hBLZPjb2wMiad3QrXgCa5RBVku4.png"
   },
   "clanLevel": 30,
-  "attacks": 12,
-  "stars": 34,
-  "destructionPercentage": 78.46666666666667,
+  "attacks": 14,
+  "stars": 39,
+  "destructionPercentage": 90.53333333333333,
   "members": [
    {
     "tag": "#J808JRYG",
@@ -72,6 +72,16 @@
     "name": "ImOsaft",
     "townhallLevel": 19,
     "mapPosition": 1,
+    "attacks": [
+     {
+      "attackerTag": "#GY808829",
+      "defenderTag": "#92LY0RYC9",
+      "stars": 2,
+      "destructionPercentage": 81,
+      "order": 28,
+      "duration": 136
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#8JR0JLG0Q",
@@ -327,6 +337,16 @@
     "name": "SUPRATIM",
     "townhallLevel": 19,
     "mapPosition": 13,
+    "attacks": [
+     {
+      "attackerTag": "#9J0JUC8QP",
+      "defenderTag": "#PQCP90JQG",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 29,
+      "duration": 134
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#PRPRJPP2R",
@@ -392,7 +412,15 @@
       "duration": 92
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#9J0JUC8QP",
+     "defenderTag": "#PQCP90JQG",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 29,
+     "duration": 134
+    }
    },
    {
     "tag": "#LGRG222P2",
@@ -676,7 +704,15 @@
       "duration": 74
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#GY808829",
+     "defenderTag": "#92LY0RYC9",
+     "stars": 2,
+     "destructionPercentage": 81,
+     "order": 28,
+     "duration": 136
+    }
    },
    {
     "tag": "#90LLGPG29",

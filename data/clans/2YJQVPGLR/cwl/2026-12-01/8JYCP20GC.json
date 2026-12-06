@@ -1,5 +1,5 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "preparationStartTime": "20261203T213931.000Z",
  "startTime": "20261204T213929.000Z",
@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/2BfMFU1aqtln6DfNpzm8OxVNesm7ILIwh42pAow4zNo.png"
   },
   "clanLevel": 29,
-  "attacks": 14,
-  "stars": 29,
-  "destructionPercentage": 76.73333333333333,
+  "attacks": 15,
+  "stars": 31,
+  "destructionPercentage": 80.13333333333334,
   "members": [
    {
     "tag": "#9U0JQ22V",
@@ -189,6 +189,16 @@
     "name": "Gilthanas",
     "townhallLevel": 18,
     "mapPosition": 14,
+    "attacks": [
+     {
+      "attackerTag": "#YP888LVG",
+      "defenderTag": "#L9PVP880Y",
+      "stars": 2,
+      "destructionPercentage": 51,
+      "order": 28,
+      "duration": 83
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#L9PVP880Y",
@@ -214,7 +224,15 @@
       "duration": 180
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#G0CG8LQUP",
+     "defenderTag": "#9VGCY2LC",
+     "stars": 2,
+     "destructionPercentage": 61,
+     "order": 29,
+     "duration": 70
+    }
    },
    {
     "tag": "#YPLVCGY2G",
@@ -256,7 +274,15 @@
       "duration": 137
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#Y200JJJ88",
+     "defenderTag": "#LQQY0JQ28",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 27,
+     "duration": 139
+    }
    },
    {
     "tag": "#Q8C0U2R8Y",
@@ -369,9 +395,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png"
   },
   "clanLevel": 19,
-  "attacks": 12,
-  "stars": 27,
-  "destructionPercentage": 71.86666666666666,
+  "attacks": 14,
+  "stars": 32,
+  "destructionPercentage": 82.6,
   "members": [
    {
     "tag": "#JL09Q2RJ",
@@ -453,6 +479,16 @@
     "name": "Samu435",
     "townhallLevel": 16,
     "mapPosition": 23,
+    "attacks": [
+     {
+      "attackerTag": "#Y200JJJ88",
+      "defenderTag": "#LQQY0JQ28",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 27,
+      "duration": 139
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#LQQY0JQ28",
@@ -528,7 +564,15 @@
       "duration": 97
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#YP888LVG",
+     "defenderTag": "#L9PVP880Y",
+     "stars": 2,
+     "destructionPercentage": 51,
+     "order": 28,
+     "duration": 83
+    }
    },
    {
     "tag": "#YUR0LVGV",
@@ -635,6 +679,16 @@
     "name": "Ranya",
     "townhallLevel": 18,
     "mapPosition": 15,
+    "attacks": [
+     {
+      "attackerTag": "#G0CG8LQUP",
+      "defenderTag": "#9VGCY2LC",
+      "stars": 2,
+      "destructionPercentage": 61,
+      "order": 29,
+      "duration": 70
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#9VGCY2LC",
