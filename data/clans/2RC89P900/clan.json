@@ -16,8 +16,8 @@
   "medium": "https://api-assets.clashofclans.com/badges/200/0XQiFJM9Cr45I0e_JVHY8LUa8VaMoFLDi2ZwpaR8TbM.png"
  },
  "clanLevel": 3,
- "clanPoints": 13400,
- "clanBuilderBasePoints": 18149,
+ "clanPoints": 13500,
+ "clanBuilderBasePoints": 18176,
  "clanCapitalPoints": 453,
  "capitalLeague": {
   "id": 85000002,
@@ -59,7 +59,7 @@
     }
    },
    "trophies": 263,
-   "builderBaseTrophies": 3176,
+   "builderBaseTrophies": 3153,
    "clanRank": 1,
    "previousClanRank": 1,
    "donations": 486,
@@ -115,7 +115,7 @@
    "builderBaseTrophies": 2890,
    "clanRank": 2,
    "previousClanRank": 2,
-   "donations": 431,
+   "donations": 552,
    "donationsReceived": 0,
    "playerHouse": {
     "elements": [
@@ -197,7 +197,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/7AbbZbiV6whmfa6CZtqt6Ml4NgFH1B-UqCxc59ziqfk.png"
     }
    },
-   "trophies": 367,
+   "trophies": 394,
    "builderBaseTrophies": 3089,
    "clanRank": 4,
    "previousClanRank": 4,
@@ -233,7 +233,7 @@
    "name": "Rootstar",
    "role": "coLeader",
    "townHallLevel": 11,
-   "expLevel": 79,
+   "expLevel": 80,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -250,12 +250,12 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/ieEdz9Mqbo7g9iJfXwTnIh7Iwz-37aPEmWma1ENEwXE.png"
     }
    },
-   "trophies": 294,
+   "trophies": 307,
    "builderBaseTrophies": 1855,
    "clanRank": 5,
    "previousClanRank": 5,
-   "donations": 63,
-   "donationsReceived": 67,
+   "donations": 77,
+   "donationsReceived": 136,
    "playerHouse": {
     "elements": [
      {
@@ -286,7 +286,7 @@
    "name": "Werner",
    "role": "member",
    "townHallLevel": 11,
-   "expLevel": 98,
+   "expLevel": 99,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -304,7 +304,7 @@
     }
    },
    "trophies": 402,
-   "builderBaseTrophies": 2382,
+   "builderBaseTrophies": 2388,
    "clanRank": 6,
    "previousClanRank": 6,
    "donations": 51,
@@ -478,7 +478,7 @@
    "name": "Kyra",
    "role": "member",
    "townHallLevel": 11,
-   "expLevel": 78,
+   "expLevel": 79,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -496,7 +496,7 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 1814,
+   "builderBaseTrophies": 1817,
    "clanRank": 10,
    "previousClanRank": 10,
    "donations": 0,
@@ -549,7 +549,7 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 1761,
+   "builderBaseTrophies": 1791,
    "clanRank": 11,
    "previousClanRank": 11,
    "donations": 41,
@@ -606,7 +606,7 @@
    "clanRank": 12,
    "previousClanRank": 12,
    "donations": 20,
-   "donationsReceived": 264,
+   "donationsReceived": 330,
    "playerHouse": {
     "elements": [
      {
@@ -633,64 +633,11 @@
    }
   },
   {
-   "tag": "#RYCJ9QCC9",
-   "name": "DonJaw",
-   "role": "member",
-   "townHallLevel": 8,
-   "expLevel": 43,
-   "league": {
-    "id": 29000000,
-    "name": "Unranked",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-    }
-   },
-   "leagueTier": {
-    "id": 105000003,
-    "name": "Skeleton League 3",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leaguetiers/125/YMnWU25Xs2SvtAkVS2WDDbcUQY-PTfCK9OSvCKJnwJU.png",
-     "large": "https://api-assets.clashofclans.com/leaguetiers/326/YMnWU25Xs2SvtAkVS2WDDbcUQY-PTfCK9OSvCKJnwJU.png"
-    }
-   },
-   "trophies": 184,
-   "builderBaseTrophies": 1656,
-   "clanRank": 13,
-   "previousClanRank": 13,
-   "donations": 53,
-   "donationsReceived": 103,
-   "playerHouse": {
-    "elements": [
-     {
-      "type": "ground",
-      "id": 82000000
-     },
-     {
-      "type": "walls",
-      "id": 82000056
-     },
-     {
-      "type": "roof",
-      "id": 82000029
-     },
-     {
-      "type": "decoration",
-      "id": 82000063
-     }
-    ]
-   },
-   "builderBaseLeague": {
-    "id": 44000016,
-    "name": "Copper League IV"
-   }
-  },
-  {
    "tag": "#RPLJ2VQ9J",
    "name": "Ambooos91",
    "role": "admin",
    "townHallLevel": 8,
-   "expLevel": 46,
+   "expLevel": 47,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -707,9 +654,9 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/YMnWU25Xs2SvtAkVS2WDDbcUQY-PTfCK9OSvCKJnwJU.png"
     }
    },
-   "trophies": 29,
+   "trophies": 269,
    "builderBaseTrophies": 748,
-   "clanRank": 14,
+   "clanRank": 13,
    "previousClanRank": 14,
    "donations": 36,
    "donationsReceived": 0,
@@ -736,6 +683,59 @@
    "builderBaseLeague": {
     "id": 44000007,
     "name": "Clay League III"
+   }
+  },
+  {
+   "tag": "#RYCJ9QCC9",
+   "name": "DonJaw",
+   "role": "member",
+   "townHallLevel": 8,
+   "expLevel": 44,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000003,
+    "name": "Skeleton League 3",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/YMnWU25Xs2SvtAkVS2WDDbcUQY-PTfCK9OSvCKJnwJU.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/YMnWU25Xs2SvtAkVS2WDDbcUQY-PTfCK9OSvCKJnwJU.png"
+    }
+   },
+   "trophies": 224,
+   "builderBaseTrophies": 1512,
+   "clanRank": 14,
+   "previousClanRank": 13,
+   "donations": 53,
+   "donationsReceived": 103,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000000
+     },
+     {
+      "type": "walls",
+      "id": 82000056
+     },
+     {
+      "type": "roof",
+      "id": 82000029
+     },
+     {
+      "type": "decoration",
+      "id": 82000063
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000015,
+    "name": "Copper League V"
    }
   },
   {
@@ -879,6 +879,39 @@
    }
   },
   {
+   "tag": "#RLYUUR8VQ",
+   "name": "AlKi",
+   "role": "member",
+   "townHallLevel": 7,
+   "expLevel": 31,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000001,
+    "name": "Skeleton League 1",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/CiSJYHyhMuloCpIIJ3n5-xCnRWrEd9vcq_zu6Ahkl3o.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/CiSJYHyhMuloCpIIJ3n5-xCnRWrEd9vcq_zu6Ahkl3o.png"
+    }
+   },
+   "trophies": 0,
+   "builderBaseTrophies": 553,
+   "clanRank": 18,
+   "previousClanRank": 40,
+   "donations": 10,
+   "donationsReceived": 20,
+   "builderBaseLeague": {
+    "id": 44000005,
+    "name": "Clay League V"
+   }
+  },
+  {
    "tag": "#LCJV2QC88",
    "name": "Chaksi",
    "role": "member",
@@ -902,7 +935,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 1981,
-   "clanRank": 18,
+   "clanRank": 19,
    "previousClanRank": 18,
    "donations": 0,
    "donationsReceived": 110,
@@ -936,7 +969,7 @@
    "name": "felix",
    "role": "member",
    "townHallLevel": 6,
-   "expLevel": 27,
+   "expLevel": 28,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -954,8 +987,8 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 272,
-   "clanRank": 19,
+   "builderBaseTrophies": 398,
+   "clanRank": 20,
    "previousClanRank": 19,
    "donations": 0,
    "donationsReceived": 0,
@@ -980,8 +1013,8 @@
     ]
    },
    "builderBaseLeague": {
-    "id": 44000002,
-    "name": "Wood League III"
+    "id": 44000003,
+    "name": "Wood League II"
    }
   },
   {
@@ -989,7 +1022,7 @@
    "name": "kühlschrank0333",
    "role": "member",
    "townHallLevel": 4,
-   "expLevel": 11,
+   "expLevel": 12,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1008,7 +1041,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 0,
-   "clanRank": 20,
+   "clanRank": 21,
    "previousClanRank": 20,
    "donations": 0,
    "donationsReceived": 15,
@@ -1041,7 +1074,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 0,
-   "clanRank": 21,
+   "clanRank": 22,
    "previousClanRank": 21,
    "donations": 0,
    "donationsReceived": 0,
@@ -1074,7 +1107,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 1667,
-   "clanRank": 22,
+   "clanRank": 23,
    "previousClanRank": 22,
    "donations": 0,
    "donationsReceived": 0,
@@ -1127,7 +1160,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 0,
-   "clanRank": 23,
+   "clanRank": 24,
    "previousClanRank": 23,
    "donations": 0,
    "donationsReceived": 0,
@@ -1160,7 +1193,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 2057,
-   "clanRank": 24,
+   "clanRank": 25,
    "previousClanRank": 24,
    "donations": 0,
    "donationsReceived": 0,
@@ -1213,7 +1246,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 0,
-   "clanRank": 25,
+   "clanRank": 26,
    "previousClanRank": 25,
    "donations": 0,
    "donationsReceived": 0,
@@ -1246,7 +1279,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 1284,
-   "clanRank": 26,
+   "clanRank": 27,
    "previousClanRank": 26,
    "donations": 0,
    "donationsReceived": 36,
@@ -1299,7 +1332,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 1069,
-   "clanRank": 27,
+   "clanRank": 28,
    "previousClanRank": 27,
    "donations": 10,
    "donationsReceived": 0,
@@ -1352,7 +1385,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 0,
-   "clanRank": 28,
+   "clanRank": 29,
    "previousClanRank": 28,
    "donations": 5,
    "donationsReceived": 15,
@@ -1385,7 +1418,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 1914,
-   "clanRank": 29,
+   "clanRank": 30,
    "previousClanRank": 29,
    "donations": 0,
    "donationsReceived": 0,
@@ -1418,8 +1451,8 @@
    "tag": "#R9CCCCJ0R",
    "name": "felix",
    "role": "member",
-   "townHallLevel": 5,
-   "expLevel": 18,
+   "townHallLevel": 6,
+   "expLevel": 20,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1437,14 +1470,34 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 0,
-   "clanRank": 30,
+   "builderBaseTrophies": 474,
+   "clanRank": 31,
    "previousClanRank": 30,
    "donations": 3,
    "donationsReceived": 30,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000000
+     },
+     {
+      "type": "walls",
+      "id": 82000048
+     },
+     {
+      "type": "roof",
+      "id": 82000009
+     },
+     {
+      "type": "decoration",
+      "id": 82000058
+     }
+    ]
+   },
    "builderBaseLeague": {
-    "id": 44000000,
-    "name": "Wood League V"
+    "id": 44000004,
+    "name": "Wood League I"
    }
   },
   {
@@ -1471,7 +1524,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 0,
-   "clanRank": 31,
+   "clanRank": 32,
    "previousClanRank": 31,
    "donations": 0,
    "donationsReceived": 40,
@@ -1504,7 +1557,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 0,
-   "clanRank": 32,
+   "clanRank": 33,
    "previousClanRank": 32,
    "donations": 6,
    "donationsReceived": 55,
@@ -1537,7 +1590,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 0,
-   "clanRank": 33,
+   "clanRank": 34,
    "previousClanRank": 33,
    "donations": 0,
    "donationsReceived": 0,
@@ -1551,7 +1604,7 @@
    "name": "Gene",
    "role": "member",
    "townHallLevel": 4,
-   "expLevel": 14,
+   "expLevel": 15,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1570,7 +1623,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 0,
-   "clanRank": 34,
+   "clanRank": 35,
    "previousClanRank": 34,
    "donations": 15,
    "donationsReceived": 0,
@@ -1603,7 +1656,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 2347,
-   "clanRank": 35,
+   "clanRank": 36,
    "previousClanRank": 35,
    "donations": 0,
    "donationsReceived": 0,
@@ -1636,41 +1689,8 @@
    "tag": "#RP2URVC2V",
    "name": "Mikelklops",
    "role": "member",
-   "townHallLevel": 4,
-   "expLevel": 15,
-   "league": {
-    "id": 29000000,
-    "name": "Unranked",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-    }
-   },
-   "leagueTier": {
-    "id": 105000000,
-    "name": "Unranked",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leaguetiers/125/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png",
-     "large": "https://api-assets.clashofclans.com/leaguetiers/326/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png"
-    }
-   },
-   "trophies": 0,
-   "builderBaseTrophies": 0,
-   "clanRank": 36,
-   "previousClanRank": 36,
-   "donations": 15,
-   "donationsReceived": 82,
-   "builderBaseLeague": {
-    "id": 44000000,
-    "name": "Wood League V"
-   }
-  },
-  {
-   "tag": "#RP299VJ8L",
-   "name": "annE",
-   "role": "member",
    "townHallLevel": 5,
-   "expLevel": 17,
+   "expLevel": 16,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1690,9 +1710,62 @@
    "trophies": 0,
    "builderBaseTrophies": 0,
    "clanRank": 37,
-   "previousClanRank": 38,
+   "previousClanRank": 36,
+   "donations": 15,
+   "donationsReceived": 82,
+   "builderBaseLeague": {
+    "id": 44000000,
+    "name": "Wood League V"
+   }
+  },
+  {
+   "tag": "#RP299VJ8L",
+   "name": "annE",
+   "role": "member",
+   "townHallLevel": 6,
+   "expLevel": 18,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png"
+    }
+   },
+   "trophies": 0,
+   "builderBaseTrophies": 40,
+   "clanRank": 38,
+   "previousClanRank": 37,
    "donations": 1,
    "donationsReceived": 30,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000000
+     },
+     {
+      "type": "walls",
+      "id": 82000048
+     },
+     {
+      "type": "roof",
+      "id": 82000009
+     },
+     {
+      "type": "decoration",
+      "id": 82000058
+     }
+    ]
+   },
    "builderBaseLeague": {
     "id": 44000000,
     "name": "Wood League V"
@@ -1703,7 +1776,7 @@
    "name": "4tgt-16",
    "role": "member",
    "townHallLevel": 4,
-   "expLevel": 13,
+   "expLevel": 14,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1722,8 +1795,8 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 0,
-   "clanRank": 38,
-   "previousClanRank": 39,
+   "clanRank": 39,
+   "previousClanRank": 38,
    "donations": 0,
    "donationsReceived": 70,
    "builderBaseLeague": {
@@ -1755,46 +1828,13 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 0,
-   "clanRank": 39,
-   "previousClanRank": 40,
+   "clanRank": 40,
+   "previousClanRank": 39,
    "donations": 3,
    "donationsReceived": 0,
    "builderBaseLeague": {
     "id": 44000000,
     "name": "Wood League V"
-   }
-  },
-  {
-   "tag": "#RLYUUR8VQ",
-   "name": "AlKi",
-   "role": "member",
-   "townHallLevel": 6,
-   "expLevel": 27,
-   "league": {
-    "id": 29000000,
-    "name": "Unranked",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-    }
-   },
-   "leagueTier": {
-    "id": 105000000,
-    "name": "Unranked",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leaguetiers/125/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png",
-     "large": "https://api-assets.clashofclans.com/leaguetiers/326/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png"
-    }
-   },
-   "trophies": 0,
-   "builderBaseTrophies": 553,
-   "clanRank": 40,
-   "previousClanRank": 41,
-   "donations": 10,
-   "donationsReceived": 20,
-   "builderBaseLeague": {
-    "id": 44000005,
-    "name": "Clay League V"
    }
   },
   {
@@ -1822,7 +1862,7 @@
    "trophies": 0,
    "builderBaseTrophies": 0,
    "clanRank": 41,
-   "previousClanRank": 42,
+   "previousClanRank": 41,
    "donations": 0,
    "donationsReceived": 0,
    "builderBaseLeague": {
@@ -1855,7 +1895,7 @@
    "trophies": 0,
    "builderBaseTrophies": 1840,
    "clanRank": 42,
-   "previousClanRank": 43,
+   "previousClanRank": 42,
    "donations": 0,
    "donationsReceived": 0,
    "playerHouse": {
@@ -1908,7 +1948,7 @@
    "trophies": 0,
    "builderBaseTrophies": 0,
    "clanRank": 43,
-   "previousClanRank": 44,
+   "previousClanRank": 43,
    "donations": 2,
    "donationsReceived": 45,
    "builderBaseLeague": {
@@ -1921,7 +1961,7 @@
    "name": "Bömuslus",
    "role": "member",
    "townHallLevel": 4,
-   "expLevel": 12,
+   "expLevel": 13,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1941,7 +1981,7 @@
    "trophies": 0,
    "builderBaseTrophies": 0,
    "clanRank": 44,
-   "previousClanRank": 45,
+   "previousClanRank": 44,
    "donations": 10,
    "donationsReceived": 10,
    "builderBaseLeague": {
@@ -1972,9 +2012,9 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 2325,
+   "builderBaseTrophies": 2306,
    "clanRank": 45,
-   "previousClanRank": 46,
+   "previousClanRank": 45,
    "donations": 49,
    "donationsReceived": 0,
    "playerHouse": {
@@ -2027,7 +2067,7 @@
    "trophies": 0,
    "builderBaseTrophies": 1758,
    "clanRank": 46,
-   "previousClanRank": 47,
+   "previousClanRank": 46,
    "donations": 0,
    "donationsReceived": 0,
    "playerHouse": {
@@ -2080,7 +2120,7 @@
    "trophies": 0,
    "builderBaseTrophies": 2320,
    "clanRank": 47,
-   "previousClanRank": 48,
+   "previousClanRank": 47,
    "donations": 0,
    "donationsReceived": 0,
    "playerHouse": {
@@ -2133,7 +2173,7 @@
    "trophies": 0,
    "builderBaseTrophies": 0,
    "clanRank": 48,
-   "previousClanRank": 49,
+   "previousClanRank": 48,
    "donations": 0,
    "donationsReceived": 20,
    "builderBaseLeague": {
@@ -2166,7 +2206,7 @@
    "trophies": 0,
    "builderBaseTrophies": 0,
    "clanRank": 49,
-   "previousClanRank": 50,
+   "previousClanRank": 49,
    "donations": 0,
    "donationsReceived": 0,
    "builderBaseLeague": {

@@ -25,6 +25,20 @@
     "opponentAttacks": 0
    },
    {
+    "tag": "#QUV89RQ0P",
+    "name": "jumbo leader",
+    "townhallLevel": 17,
+    "mapPosition": 28,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#G29GL02CU",
+    "name": "AIZEN",
+    "townhallLevel": 18,
+    "mapPosition": 17,
+    "opponentAttacks": 0
+   },
+   {
     "tag": "#QUQRLJQRJ",
     "name": "Reza zed",
     "townhallLevel": 19,
@@ -67,6 +81,13 @@
     "opponentAttacks": 0
    },
    {
+    "tag": "#2GQGGYLVY",
+    "name": "PANTHER",
+    "townhallLevel": 18,
+    "mapPosition": 15,
+    "opponentAttacks": 0
+   },
+   {
     "tag": "#2G8ULURYR",
     "name": "¥Mohammad¥",
     "townhallLevel": 19,
@@ -88,13 +109,6 @@
     "opponentAttacks": 0
    },
    {
-    "tag": "#8YJYVPRV",
-    "name": "hamoon",
-    "townhallLevel": 19,
-    "mapPosition": 12,
-    "opponentAttacks": 0
-   },
-   {
     "tag": "#2RL0C2JPP",
     "name": "¥petros¥",
     "townhallLevel": 19,
@@ -102,24 +116,10 @@
     "opponentAttacks": 0
    },
    {
-    "tag": "#G0PY2VQ8U",
-    "name": "amir 7",
-    "townhallLevel": 18,
-    "mapPosition": 13,
-    "opponentAttacks": 0
-   },
-   {
     "tag": "#G2YC28YCU",
     "name": "afg",
     "townhallLevel": 19,
     "mapPosition": 11,
-    "opponentAttacks": 0
-   },
-   {
-    "tag": "#2889J8JRL",
-    "name": "Zodiac",
-    "townhallLevel": 17,
-    "mapPosition": 23,
     "opponentAttacks": 0
    }
   ]

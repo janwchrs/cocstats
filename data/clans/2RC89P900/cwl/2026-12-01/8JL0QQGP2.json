@@ -1,5 +1,5 @@
 {
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "preparationStartTime": "20261205T111240.000Z",
  "startTime": "20261206T111238.000Z",
@@ -13,15 +13,25 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/1Q84dGwmA8X0I7t1PGoL1keU5x1znFp2Wfcjnb6VKQQ.png"
   },
   "clanLevel": 7,
-  "attacks": 0,
-  "stars": 0,
-  "destructionPercentage": 0.0,
+  "attacks": 1,
+  "stars": 2,
+  "destructionPercentage": 5.333333333333333,
   "members": [
    {
     "tag": "#Q8C9VGQVQ",
     "name": "fhedan",
     "townhallLevel": 16,
     "mapPosition": 3,
+    "attacks": [
+     {
+      "attackerTag": "#Q8C9VGQVQ",
+      "defenderTag": "#L0YYCPLQ8",
+      "stars": 2,
+      "destructionPercentage": 80,
+      "order": 5,
+      "duration": 135
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -43,7 +53,15 @@
     "name": "Abood",
     "townhallLevel": 13,
     "mapPosition": 5,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#RPVY9RCRV",
+     "defenderTag": "#LP8PLQG9",
+     "stars": 1,
+     "destructionPercentage": 41,
+     "order": 1,
+     "duration": 93
+    }
    },
    {
     "tag": "#2L9YU2PGQ",
@@ -78,7 +96,15 @@
     "name": "القبطان",
     "townhallLevel": 12,
     "mapPosition": 10,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#QGGQRVVP9",
+     "defenderTag": "#9CCLC0QU8",
+     "stars": 2,
+     "destructionPercentage": 73,
+     "order": 4,
+     "duration": 172
+    }
    },
    {
     "tag": "#908PQGCC8",
@@ -99,14 +125,30 @@
     "name": "S o p r n o s",
     "townhallLevel": 11,
     "mapPosition": 12,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#LQJ88V8YY",
+     "defenderTag": "#G88C0LCLU",
+     "stars": 0,
+     "destructionPercentage": 46,
+     "order": 6,
+     "duration": 63
+    }
    },
    {
     "tag": "#8899YGJ8C",
     "name": "kink alhrbe",
     "townhallLevel": 10,
     "mapPosition": 13,
-    "opponentAttacks": 0
+    "opponentAttacks": 2,
+    "bestOpponentAttack": {
+     "attackerTag": "#RPLJ2VQ9J",
+     "defenderTag": "#8899YGJ8C",
+     "stars": 1,
+     "destructionPercentage": 58,
+     "order": 3,
+     "duration": 119
+    }
    },
    {
     "tag": "#9Q0UPJCQJ",
@@ -133,9 +175,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/0XQiFJM9Cr45I0e_JVHY8LUa8VaMoFLDi2ZwpaR8TbM.png"
   },
   "clanLevel": 3,
-  "attacks": 0,
-  "stars": 0,
-  "destructionPercentage": 0.0,
+  "attacks": 5,
+  "stars": 4,
+  "destructionPercentage": 14.533333333333333,
   "members": [
    {
     "tag": "#LCJV2QC88",
@@ -149,6 +191,16 @@
     "name": "felix",
     "townhallLevel": 6,
     "mapPosition": 13,
+    "attacks": [
+     {
+      "attackerTag": "#QV0QP9JYU",
+      "defenderTag": "#8899YGJ8C",
+      "stars": 0,
+      "destructionPercentage": 16,
+      "order": 2,
+      "duration": 45
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -163,6 +215,16 @@
     "name": "Kyra",
     "townhallLevel": 11,
     "mapPosition": 10,
+    "attacks": [
+     {
+      "attackerTag": "#LQJ88V8YY",
+      "defenderTag": "#G88C0LCLU",
+      "stars": 0,
+      "destructionPercentage": 46,
+      "order": 6,
+      "duration": 63
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -184,7 +246,15 @@
     "name": "HOMEFRONT",
     "townhallLevel": 15,
     "mapPosition": 1,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#Q8C9VGQVQ",
+     "defenderTag": "#L0YYCPLQ8",
+     "stars": 2,
+     "destructionPercentage": 80,
+     "order": 5,
+     "duration": 135
+    }
    },
    {
     "tag": "#LVLLY0QPC",
@@ -196,7 +266,7 @@
    {
     "tag": "#RP299VJ8L",
     "name": "annE",
-    "townhallLevel": 5,
+    "townhallLevel": 6,
     "mapPosition": 14,
     "opponentAttacks": 0
    },
@@ -212,6 +282,16 @@
     "name": "Dark_Snowy",
     "townhallLevel": 11,
     "mapPosition": 6,
+    "attacks": [
+     {
+      "attackerTag": "#QGGQRVVP9",
+      "defenderTag": "#9CCLC0QU8",
+      "stars": 2,
+      "destructionPercentage": 73,
+      "order": 4,
+      "duration": 172
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -219,6 +299,16 @@
     "name": "Ambooos91",
     "townhallLevel": 8,
     "mapPosition": 12,
+    "attacks": [
+     {
+      "attackerTag": "#RPLJ2VQ9J",
+      "defenderTag": "#8899YGJ8C",
+      "stars": 1,
+      "destructionPercentage": 58,
+      "order": 3,
+      "duration": 119
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -233,6 +323,16 @@
     "name": "Rootstar",
     "townhallLevel": 11,
     "mapPosition": 5,
+    "attacks": [
+     {
+      "attackerTag": "#RPVY9RCRV",
+      "defenderTag": "#LP8PLQG9",
+      "stars": 1,
+      "destructionPercentage": 41,
+      "order": 1,
+      "duration": 93
+     }
+    ],
     "opponentAttacks": 0
    },
    {

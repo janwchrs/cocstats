@@ -13,15 +13,25 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/q_gLNlfrDNiShG59vXwBEc4_Zl9jABEZnGx66IXv_Y4.png"
   },
   "clanLevel": 24,
-  "attacks": 7,
-  "stars": 14,
-  "destructionPercentage": 40.4,
+  "attacks": 11,
+  "stars": 24,
+  "destructionPercentage": 63.4,
   "members": [
    {
     "tag": "#GCVJYQYL",
     "name": "Odin",
     "townhallLevel": 19,
     "mapPosition": 12,
+    "attacks": [
+     {
+      "attackerTag": "#GCVJYQYL",
+      "defenderTag": "#GLP2CJVJR",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 24,
+      "duration": 159
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#9VCR8ULU2",
@@ -62,7 +72,15 @@
       "duration": 116
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#YUP0RPQQG",
+     "defenderTag": "#PLRV022P",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 18,
+     "duration": 70
+    }
    },
    {
     "tag": "#PPRUJP8C",
@@ -136,7 +154,15 @@
     "name": "*☆AVICII☆* jr",
     "townhallLevel": 19,
     "mapPosition": 15,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#QCRR00809",
+     "defenderTag": "#9JJ890RVQ",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 21,
+     "duration": 125
+    }
    },
    {
     "tag": "#2V0G2RPJ",
@@ -183,13 +209,41 @@
     "name": "Santiago_MG",
     "townhallLevel": 18,
     "mapPosition": 19,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#L2G98RQ8",
+      "defenderTag": "#QV88QLPR9",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 22,
+      "duration": 150
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#QV88QLPR9",
+     "defenderTag": "#L2G98RQ8",
+     "stars": 2,
+     "destructionPercentage": 85,
+     "order": 19,
+     "duration": 75
+    }
    },
    {
     "tag": "#PJQR9V00L",
     "name": "ALEJANDRO",
     "townhallLevel": 19,
     "mapPosition": 17,
+    "attacks": [
+     {
+      "attackerTag": "#PJQR9V00L",
+      "defenderTag": "#QJY9VQC28",
+      "stars": 2,
+      "destructionPercentage": 65,
+      "order": 23,
+      "duration": 103
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#QJY9VQC28",
@@ -205,7 +259,15 @@
     "name": "Franklin",
     "townhallLevel": 19,
     "mapPosition": 9,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#8V0UQ90RU",
+     "defenderTag": "#URC02UG0",
+     "stars": 2,
+     "destructionPercentage": 82,
+     "order": 20,
+     "duration": 87
+    }
    },
    {
     "tag": "#2YLR8GVJ2",
@@ -237,6 +299,16 @@
     "name": "Ale",
     "townhallLevel": 19,
     "mapPosition": 1,
+    "attacks": [
+     {
+      "attackerTag": "#8RJ0U9JVC",
+      "defenderTag": "#8CGPPYJL",
+      "stars": 2,
+      "destructionPercentage": 80,
+      "order": 17,
+      "duration": 101
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#8CGPPYJL",
@@ -275,9 +347,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/mh7kRvHZvhouNssGb9sxtVxnprbleYwyxFGDzihgj5g.png"
   },
   "clanLevel": 21,
-  "attacks": 9,
-  "stars": 22,
-  "destructionPercentage": 51.06666666666667,
+  "attacks": 13,
+  "stars": 32,
+  "destructionPercentage": 75.53333333333333,
   "members": [
    {
     "tag": "#QPGRQJ80P",
@@ -334,7 +406,25 @@
     "name": "عبدالله السرحان",
     "townhallLevel": 18,
     "mapPosition": 25,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#QV88QLPR9",
+      "defenderTag": "#L2G98RQ8",
+      "stars": 2,
+      "destructionPercentage": 85,
+      "order": 19,
+      "duration": 75
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#L2G98RQ8",
+     "defenderTag": "#QV88QLPR9",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 22,
+     "duration": 150
+    }
    },
    {
     "tag": "#LVQLVLVRL",
@@ -398,6 +488,16 @@
     "name": "彡۝لابأس۝彡",
     "townhallLevel": 18,
     "mapPosition": 12,
+    "attacks": [
+     {
+      "attackerTag": "#8V0UQ90RU",
+      "defenderTag": "#URC02UG0",
+      "stars": 2,
+      "destructionPercentage": 82,
+      "order": 20,
+      "duration": 87
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -422,6 +522,16 @@
     "name": "Abo sobh",
     "townhallLevel": 18,
     "mapPosition": 22,
+    "attacks": [
+     {
+      "attackerTag": "#QCRR00809",
+      "defenderTag": "#9JJ890RVQ",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 21,
+      "duration": 125
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -439,13 +549,31 @@
       "duration": 142
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#PJQR9V00L",
+     "defenderTag": "#QJY9VQC28",
+     "stars": 2,
+     "destructionPercentage": 65,
+     "order": 23,
+     "duration": 103
+    }
    },
    {
     "tag": "#YUP0RPQQG",
     "name": "اللاعب",
     "townhallLevel": 19,
     "mapPosition": 3,
+    "attacks": [
+     {
+      "attackerTag": "#YUP0RPQQG",
+      "defenderTag": "#PLRV022P",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 18,
+      "duration": 70
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#PLRV022P",
@@ -471,7 +599,15 @@
       "duration": 170
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#8RJ0U9JVC",
+     "defenderTag": "#8CGPPYJL",
+     "stars": 2,
+     "destructionPercentage": 80,
+     "order": 17,
+     "duration": 101
+    }
    },
    {
     "tag": "#GLP2CJVJR",
@@ -488,7 +624,15 @@
       "duration": 139
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#GCVJYQYL",
+     "defenderTag": "#GLP2CJVJR",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 24,
+     "duration": 159
+    }
    },
    {
     "tag": "#YLL0YVCVU",

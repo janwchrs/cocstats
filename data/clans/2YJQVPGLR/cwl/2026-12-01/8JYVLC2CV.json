@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/79M8QxFPhua4QWOHqimB0-qjeI5A8Wgwac1KEvtsy3w.png"
   },
   "clanLevel": 25,
-  "attacks": 4,
-  "stars": 11,
-  "destructionPercentage": 25.866666666666667,
+  "attacks": 6,
+  "stars": 17,
+  "destructionPercentage": 39.2,
   "members": [
    {
     "tag": "#LC28UJUQ8",
@@ -97,6 +97,16 @@
     "name": "Amir khan",
     "townhallLevel": 19,
     "mapPosition": 10,
+    "attacks": [
+     {
+      "attackerTag": "#QJPJ8VLL8",
+      "defenderTag": "#Y9290J2VP",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 21,
+      "duration": 74
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#P9VQYCR8U",
@@ -142,6 +152,16 @@
     "name": "Zodiac",
     "townhallLevel": 18,
     "mapPosition": 18,
+    "attacks": [
+     {
+      "attackerTag": "#2VLC90RRY",
+      "defenderTag": "#988V2JV0U",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 20,
+      "duration": 113
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#92LY0RYC9",
@@ -405,7 +425,15 @@
       "duration": 95
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#QJPJ8VLL8",
+     "defenderTag": "#Y9290J2VP",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 21,
+     "duration": 74
+    }
    },
    {
     "tag": "#92YV9LYCV",
@@ -447,7 +475,15 @@
       "duration": 120
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#2VLC90RRY",
+     "defenderTag": "#988V2JV0U",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 20,
+     "duration": 113
+    }
    },
    {
     "tag": "#P9VQYCR8U",

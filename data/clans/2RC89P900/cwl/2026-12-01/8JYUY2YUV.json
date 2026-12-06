@@ -1,5 +1,5 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "preparationStartTime": "20261204T111052.000Z",
  "startTime": "20261205T111050.000Z",
@@ -13,15 +13,25 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/sJC0FVWPqFKYDZ6ihtGfTYqlR08xhXti6Cdp0NyS5UQ.png"
   },
   "clanLevel": 4,
-  "attacks": 11,
-  "stars": 30,
-  "destructionPercentage": 66.66666666666667,
+  "attacks": 12,
+  "stars": 33,
+  "destructionPercentage": 73.33333333333333,
   "members": [
    {
     "tag": "#PQPL9JJR",
     "name": "spartacus",
     "townhallLevel": 12,
     "mapPosition": 7,
+    "attacks": [
+     {
+      "attackerTag": "#PQPL9JJR",
+      "defenderTag": "#LQJ88V8YY",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 22,
+      "duration": 74
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -399,7 +409,15 @@
       "duration": 62
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#PQPL9JJR",
+     "defenderTag": "#LQJ88V8YY",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 22,
+     "duration": 74
+    }
    },
    {
     "tag": "#PYLVC9J8",

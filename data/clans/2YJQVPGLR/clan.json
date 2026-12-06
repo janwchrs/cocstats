@@ -59,11 +59,11 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
     }
    },
-   "trophies": 823,
+   "trophies": 865,
    "builderBaseTrophies": 3782,
    "clanRank": 1,
    "previousClanRank": 1,
-   "donations": 831,
+   "donations": 890,
    "donationsReceived": 1403,
    "playerHouse": {
     "elements": [
@@ -219,7 +219,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png"
     }
    },
-   "trophies": 672,
+   "trophies": 690,
    "builderBaseTrophies": 3231,
    "clanRank": 4,
    "previousClanRank": 4,
@@ -382,8 +382,8 @@
    "builderBaseTrophies": 2828,
    "clanRank": 7,
    "previousClanRank": 7,
-   "donations": 119,
-   "donationsReceived": 177,
+   "donations": 123,
+   "donationsReceived": 236,
    "playerHouse": {
     "elements": [
      {
@@ -490,7 +490,7 @@
    "clanRank": 9,
    "previousClanRank": 9,
    "donations": 288,
-   "donationsReceived": 1106,
+   "donationsReceived": 1110,
    "playerHouse": {
     "elements": [
      {
@@ -570,59 +570,6 @@
    }
   },
   {
-   "tag": "#Y200JJJ88",
-   "name": "Samu435",
-   "role": "member",
-   "townHallLevel": 16,
-   "expLevel": 203,
-   "league": {
-    "id": 29000000,
-    "name": "Unranked",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-    }
-   },
-   "leagueTier": {
-    "id": 105000028,
-    "name": "Dragon League 28",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leaguetiers/125/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png",
-     "large": "https://api-assets.clashofclans.com/leaguetiers/326/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png"
-    }
-   },
-   "trophies": 407,
-   "builderBaseTrophies": 3377,
-   "clanRank": 11,
-   "previousClanRank": 11,
-   "donations": 573,
-   "donationsReceived": 256,
-   "playerHouse": {
-    "elements": [
-     {
-      "type": "ground",
-      "id": 82000002
-     },
-     {
-      "type": "walls",
-      "id": 82000052
-     },
-     {
-      "type": "roof",
-      "id": 82000016
-     },
-     {
-      "type": "decoration",
-      "id": 82000064
-     }
-    ]
-   },
-   "builderBaseLeague": {
-    "id": 44000026,
-    "name": "Steel League III"
-   }
-  },
-  {
    "tag": "#YRRJ08PLR",
    "name": "Shadow",
    "role": "coLeader",
@@ -644,9 +591,9 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png"
     }
    },
-   "trophies": 154,
+   "trophies": 629,
    "builderBaseTrophies": 2906,
-   "clanRank": 12,
+   "clanRank": 11,
    "previousClanRank": 12,
    "donations": 0,
    "donationsReceived": 0,
@@ -673,6 +620,59 @@
    "builderBaseLeague": {
     "id": 44000024,
     "name": "Iron League II"
+   }
+  },
+  {
+   "tag": "#Y200JJJ88",
+   "name": "Samu435",
+   "role": "member",
+   "townHallLevel": 16,
+   "expLevel": 203,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000028,
+    "name": "Dragon League 28",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png"
+    }
+   },
+   "trophies": 407,
+   "builderBaseTrophies": 3377,
+   "clanRank": 12,
+   "previousClanRank": 11,
+   "donations": 573,
+   "donationsReceived": 256,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000002
+     },
+     {
+      "type": "walls",
+      "id": 82000052
+     },
+     {
+      "type": "roof",
+      "id": 82000016
+     },
+     {
+      "type": "decoration",
+      "id": 82000064
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000026,
+    "name": "Steel League III"
    }
   },
   {
@@ -1228,7 +1228,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/uizNRh8glQZuAbLdCa-EQSf3oJnge3nqoXHjtQ6O8pw.png"
     }
    },
-   "trophies": 141,
+   "trophies": 168,
    "builderBaseTrophies": 3252,
    "clanRank": 23,
    "previousClanRank": 23,
@@ -1933,7 +1933,7 @@
    "name": "Emilie",
    "role": "member",
    "townHallLevel": 16,
-   "expLevel": 172,
+   "expLevel": 173,
    "league": {
     "id": 29000000,
     "name": "Unranked",

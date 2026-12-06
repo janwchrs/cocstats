@@ -1,0 +1,249 @@
+{
+ "state": "preparation",
+ "teamSize": 15,
+ "preparationStartTime": "20261206T111243.000Z",
+ "startTime": "20261207T111241.000Z",
+ "endTime": "20261208T111241.000Z",
+ "clan": {
+  "tag": "#2J9GVCYUU",
+  "name": "Sinners",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/ZQBqpyAAT0_nuBybWVqELLZJe8Doqf1U-I4c1wvrb7o.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/ZQBqpyAAT0_nuBybWVqELLZJe8Doqf1U-I4c1wvrb7o.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/ZQBqpyAAT0_nuBybWVqELLZJe8Doqf1U-I4c1wvrb7o.png"
+  },
+  "clanLevel": 5,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0.0,
+  "members": [
+   {
+    "tag": "#PQPL9JJR",
+    "name": "spartacus",
+    "townhallLevel": 12,
+    "mapPosition": 7,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GR9VL99CL",
+    "name": "lastank",
+    "townhallLevel": 12,
+    "mapPosition": 14,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QVLQPVUPQ",
+    "name": "MO26",
+    "townhallLevel": 12,
+    "mapPosition": 12,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R99Q9L0L8",
+    "name": "Tiff",
+    "townhallLevel": 12,
+    "mapPosition": 11,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#YLJCYRPYP",
+    "name": "Lou-anne <3",
+    "townhallLevel": 12,
+    "mapPosition": 8,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QGU0PRYV0",
+    "name": "hygo",
+    "townhallLevel": 12,
+    "mapPosition": 6,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#L9QJRC8PV",
+    "name": "angetou",
+    "townhallLevel": 12,
+    "mapPosition": 10,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#9V2RLGGQP",
+    "name": "Raphael",
+    "townhallLevel": 16,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QGUYP88UJ",
+    "name": "Ayme",
+    "townhallLevel": 13,
+    "mapPosition": 4,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GQRP822QU",
+    "name": "thiny68",
+    "townhallLevel": 12,
+    "mapPosition": 9,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GUUCCVJ08",
+    "name": "gandabark",
+    "townhallLevel": 12,
+    "mapPosition": 13,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#PV8JL0LCP",
+    "name": "R3DO",
+    "townhallLevel": 13,
+    "mapPosition": 5,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#LQ0JCJYQP",
+    "name": "moi",
+    "townhallLevel": 13,
+    "mapPosition": 3,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R02G9CV20",
+    "name": "sasss",
+    "townhallLevel": 12,
+    "mapPosition": 15,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P9Y8G2GRY",
+    "name": "cho",
+    "townhallLevel": 14,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   }
+  ]
+ },
+ "opponent": {
+  "tag": "#VUUYC8QP",
+  "name": "كنق العرب",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/1Q84dGwmA8X0I7t1PGoL1keU5x1znFp2Wfcjnb6VKQQ.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/1Q84dGwmA8X0I7t1PGoL1keU5x1znFp2Wfcjnb6VKQQ.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/1Q84dGwmA8X0I7t1PGoL1keU5x1znFp2Wfcjnb6VKQQ.png"
+  },
+  "clanLevel": 7,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0.0,
+  "members": [
+   {
+    "tag": "#Q8C9VGQVQ",
+    "name": "fhedan",
+    "townhallLevel": 16,
+    "mapPosition": 3,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#LVQJPRYR0",
+    "name": "SIR SAUD",
+    "townhallLevel": 13,
+    "mapPosition": 9,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#PJJV2JU",
+    "name": "تايقر",
+    "townhallLevel": 19,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#LP8PLQG9",
+    "name": "Abood",
+    "townhallLevel": 13,
+    "mapPosition": 5,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2L9YU2PGQ",
+    "name": "ذيبان",
+    "townhallLevel": 15,
+    "mapPosition": 4,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#LR9LJRC8U",
+    "name": "3z",
+    "townhallLevel": 16,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QUJG0U029",
+    "name": "Muslim",
+    "townhallLevel": 13,
+    "mapPosition": 7,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QUU2GPY88",
+    "name": "بابلو سكوبار",
+    "townhallLevel": 10,
+    "mapPosition": 14,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#9CCLC0QU8",
+    "name": "القبطان",
+    "townhallLevel": 12,
+    "mapPosition": 10,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#908PQGCC8",
+    "name": "طلال",
+    "townhallLevel": 13,
+    "mapPosition": 8,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#PJYG8Q9RG",
+    "name": "Dexter",
+    "townhallLevel": 10,
+    "mapPosition": 15,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#G88C0LCLU",
+    "name": "S o p r n o s",
+    "townhallLevel": 11,
+    "mapPosition": 12,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#8899YGJ8C",
+    "name": "kink alhrbe",
+    "townhallLevel": 10,
+    "mapPosition": 13,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#9Q0UPJCQJ",
+    "name": "Mstrynw",
+    "townhallLevel": 13,
+    "mapPosition": 6,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#Q889P0UVG",
+    "name": "Faisal",
+    "townhallLevel": 12,
+    "mapPosition": 11,
+    "opponentAttacks": 0
+   }
+  ]
+ },
+ "warStartTime": "20261207T111241.000Z",
+ "warTag": "#8JL8CLCCC"
+}

@@ -2,15 +2,15 @@
  "tag": "#RYCJ9QCC9",
  "name": "DonJaw",
  "townHallLevel": 8,
- "expLevel": 43,
- "trophies": 184,
+ "expLevel": 44,
+ "trophies": 224,
  "bestTrophies": 303,
  "warStars": 0,
  "attackWins": 0,
  "defenseWins": 0,
  "builderHallLevel": 6,
- "builderBaseTrophies": 1656,
- "bestBuilderBaseTrophies": 1682,
+ "builderBaseTrophies": 1512,
+ "bestBuilderBaseTrophies": 1699,
  "role": "member",
  "warPreference": "in",
  "donations": 53,
@@ -35,8 +35,8 @@
   }
  },
  "builderBaseLeague": {
-  "id": 44000016,
-  "name": "Copper League IV"
+  "id": 44000015,
+  "name": "Copper League V"
  },
  "currentLeagueGroupTag": "#999PPJL",
  "currentLeagueSeasonId": 1796014800,
@@ -73,10 +73,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 2,
-   "value": 216,
+   "value": 255,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 216",
+   "completionInfo": "Total obstacles removed: 255",
    "village": "home"
   },
   {
@@ -91,19 +91,19 @@
   {
    "name": "Gold Grab",
    "stars": 2,
-   "value": 32541145,
+   "value": 34492734,
    "target": 100000000,
    "info": "Steal 100000000 Gold",
-   "completionInfo": "Total Gold looted: 32541145",
+   "completionInfo": "Total Gold looted: 34492734",
    "village": "home"
   },
   {
    "name": "Elixir Escapade",
    "stars": 2,
-   "value": 32355044,
+   "value": 33919997,
    "target": 100000000,
    "info": "Steal 100000000 elixir",
-   "completionInfo": "Total Elixir looted: 32355044",
+   "completionInfo": "Total Elixir looted: 33919997",
    "village": "home"
   },
   {
@@ -136,28 +136,28 @@
   {
    "name": "Humiliator",
    "stars": 1,
-   "value": 96,
+   "value": 99,
    "target": 100,
    "info": "Destroy 100 Town Halls in Multiplayer battles",
-   "completionInfo": "Total Town Halls destroyed: 96",
+   "completionInfo": "Total Town Halls destroyed: 99",
    "village": "home"
   },
   {
    "name": "Union Buster",
-   "stars": 1,
-   "value": 245,
-   "target": 250,
-   "info": "Destroy 250 Builder's Huts in Multiplayer battles",
-   "completionInfo": "Total Builder's Huts destroyed: 245",
+   "stars": 2,
+   "value": 253,
+   "target": 2500,
+   "info": "Destroy 2500 Builder's Huts in Multiplayer battles",
+   "completionInfo": "Total Builder's Huts destroyed: 253",
    "village": "home"
   },
   {
    "name": "Conqueror",
    "stars": 1,
-   "value": 104,
+   "value": 107,
    "target": 250,
    "info": "Win 250 Multiplayer battles",
-   "completionInfo": "Total multiplayer battles won: 104",
+   "completionInfo": "Total multiplayer battles won: 107",
    "village": "home"
   },
   {
@@ -181,19 +181,19 @@
   {
    "name": "Mortar Mauler",
    "stars": 1,
-   "value": 215,
+   "value": 226,
    "target": 500,
    "info": "Destroy 500 Mortars in Multiplayer battles",
-   "completionInfo": "Total Mortars destroyed: 215",
+   "completionInfo": "Total Mortars destroyed: 226",
    "village": "home"
   },
   {
    "name": "Heroic Heist",
    "stars": 1,
-   "value": 88746,
+   "value": 95039,
    "target": 250000,
    "info": "Steal 250000 Dark Elixir",
-   "completionInfo": "Total Dark Elixir looted: 88746",
+   "completionInfo": "Total Dark Elixir looted: 95039",
    "village": "home"
   },
   {
@@ -208,10 +208,10 @@
   {
    "name": "X-Bow Exterminator",
    "stars": 1,
-   "value": 5,
+   "value": 7,
    "target": 250,
    "info": "Destroy 250 X-Bows in Multiplayer battles",
-   "completionInfo": "Total X-Bows destroyed: 5",
+   "completionInfo": "Total X-Bows destroyed: 7",
    "village": "home"
   },
   {
@@ -279,29 +279,29 @@
   },
   {
    "name": "Next Generation Model",
-   "stars": 1,
+   "stars": 2,
    "value": 1,
    "target": 1,
-   "info": "Unlock Sneaky Archer in the Builder Barracks",
+   "info": "Unlock Cannon Cart in the Builder Barracks",
    "completionInfo": null,
    "village": "builderBase"
   },
   {
    "name": "Un-Build It",
    "stars": 1,
-   "value": 77,
+   "value": 84,
    "target": 100,
    "info": "Destroy 100 Builder Halls in Builder Battles",
-   "completionInfo": "Total Builder Halls destroyed: 77",
+   "completionInfo": "Total Builder Halls destroyed: 84",
    "village": "builderBase"
   },
   {
    "name": "Champion Builder",
    "stars": 2,
-   "value": 1682,
+   "value": 1699,
    "target": 3000,
    "info": "Achieve a total of 3000 trophies in Builder Battles",
-   "completionInfo": "Builder Trophy record: 1682",
+   "completionInfo": "Builder Trophy record: 1699",
    "village": "builderBase"
   },
   {
@@ -361,10 +361,10 @@
   {
    "name": "Well Seasoned",
    "stars": 1,
-   "value": 11970,
+   "value": 12040,
    "target": 15000,
    "info": "Earn 15000 points in Season Challenges",
-   "completionInfo": "Total Season Challenges points: 11970",
+   "completionInfo": "Total Season Challenges points: 12040",
    "village": "home"
   },
   {
@@ -650,6 +650,12 @@
    "village": "home"
   },
   {
+   "name": "Valkyrie",
+   "level": 1,
+   "maxLevel": 13,
+   "village": "home"
+  },
+  {
    "name": "Super Barbarian",
    "level": 1,
    "maxLevel": 10,
@@ -699,6 +705,12 @@
   },
   {
    "name": "Bomber",
+   "level": 1,
+   "maxLevel": 20,
+   "village": "builderBase"
+  },
+  {
+   "name": "Cannon Cart",
    "level": 1,
    "maxLevel": 20,
    "village": "builderBase"
@@ -817,7 +829,7 @@
   },
   {
    "name": "Archer Queen",
-   "level": 8,
+   "level": 9,
    "maxLevel": 115,
    "equipment": [
     {
@@ -889,7 +901,7 @@
   },
   {
    "name": "Healing Spell",
-   "level": 4,
+   "level": 5,
    "maxLevel": 13,
    "village": "home"
   },
