@@ -136,7 +136,15 @@
     "name": "القبطان",
     "townhallLevel": 12,
     "mapPosition": 10,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#RP2UG880Q",
+     "defenderTag": "#9CCLC0QU8",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 17,
+     "duration": 102
+    }
    },
    {
     "tag": "#908PQGCC8",
@@ -249,9 +257,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/oTg23bB276Xe9I3w-bYzQHzemoq0PXfNjroh40LX5w0.png"
   },
   "clanLevel": 7,
-  "attacks": 14,
-  "stars": 24,
-  "destructionPercentage": 68.2,
+  "attacks": 15,
+  "stars": 27,
+  "destructionPercentage": 74.86666666666666,
   "members": [
    {
     "tag": "#GC0UVG98U",
@@ -478,6 +486,16 @@
     "name": "#Draizen1731",
     "townhallLevel": 12,
     "mapPosition": 7,
+    "attacks": [
+     {
+      "attackerTag": "#RP2UG880Q",
+      "defenderTag": "#9CCLC0QU8",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 17,
+      "duration": 102
+     }
+    ],
     "opponentAttacks": 0
    },
    {

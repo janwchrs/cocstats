@@ -2,10 +2,10 @@
  "state": "ongoing",
  "startTime": "20261204T070000.000Z",
  "endTime": "20261207T070000.000Z",
- "capitalTotalLoot": 275869,
- "raidsCompleted": 3,
- "totalAttacks": 64,
- "enemyDistrictsDestroyed": 26,
+ "capitalTotalLoot": 285932,
+ "raidsCompleted": 4,
+ "totalAttacks": 67,
+ "enemyDistrictsDestroyed": 27,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
@@ -44,10 +44,10 @@
   {
    "tag": "#R9YRLGGV",
    "name": "William Wallace",
-   "attacks": 2,
+   "attacks": 5,
    "attackLimit": 5,
    "bonusAttackLimit": 1,
-   "capitalResourcesLooted": 7203
+   "capitalResourcesLooted": 17266
   },
   {
    "tag": "#L9PVP880Y",
@@ -726,19 +726,43 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/oUO2zfORfpZMFhd_YkRVwGWMAvf3bNFv1wWBsf7zJsE.png"
     }
    },
-   "attackCount": 18,
+   "attackCount": 21,
    "districtCount": 9,
-   "districtsDestroyed": 8,
+   "districtsDestroyed": 9,
    "districts": [
     {
      "id": 70000000,
      "name": "Capital Peak",
      "districtHallLevel": 10,
-     "destructionPercent": 35,
-     "stars": 0,
-     "attackCount": 1,
-     "totalLooted": 3180,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 13243,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#R9YRLGGV",
+        "name": "William Wallace"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#R9YRLGGV",
+        "name": "William Wallace"
+       },
+       "destructionPercent": 77,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#R9YRLGGV",
+        "name": "William Wallace"
+       },
+       "destructionPercent": 68,
+       "stars": 1
+      },
       {
        "attacker": {
         "tag": "#PLGQUCGLJ",
@@ -972,6 +996,104 @@
        "stars": 0
       }
      ]
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#28QPU8CGV",
+    "name": "BROTHERS (RESP)",
+    "level": 19,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/WnhVwfMZuY6siCdrBYzN4xbWHdxdKHkjMIZVwNchW_8.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/WnhVwfMZuY6siCdrBYzN4xbWHdxdKHkjMIZVwNchW_8.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/WnhVwfMZuY6siCdrBYzN4xbWHdxdKHkjMIZVwNchW_8.png"
+    }
+   },
+   "attackCount": 0,
+   "districtCount": 9,
+   "districtsDestroyed": 0,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 10,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 4,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000003,
+     "name": "Balloon Lagoon",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000004,
+     "name": "Builder's Workshop",
+     "districtHallLevel": 4,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000005,
+     "name": "Dragon Cliffs",
+     "districtHallLevel": 4,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000006,
+     "name": "Golem Quarry",
+     "districtHallLevel": 4,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000007,
+     "name": "Skeleton Park",
+     "districtHallLevel": 4,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000008,
+     "name": "Goblin Mines",
+     "districtHallLevel": 4,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
     }
    ]
   }
@@ -1320,9 +1442,9 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/_Cn3d373xYHB1O05eOTb5ZXOC-3my9trq79s45KaA20.png"
     }
    },
-   "attackCount": 14,
+   "attackCount": 22,
    "districtCount": 9,
-   "districtsDestroyed": 3,
+   "districtsDestroyed": 7,
    "districts": [
     {
      "id": 70000000,
@@ -1337,11 +1459,27 @@
      "id": 70000001,
      "name": "Barbarian Camp",
      "districtHallLevel": 5,
-     "destructionPercent": 34,
-     "stars": 0,
-     "attackCount": 1,
-     "totalLooted": 2245,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11316,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#GC98YRVQV",
+        "name": "gwen"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#GC98YRVQV",
+        "name": "gwen"
+       },
+       "destructionPercent": 58,
+       "stars": 2
+      },
       {
        "attacker": {
         "tag": "#2RYYRU8Y",
@@ -1391,11 +1529,19 @@
      "id": 70000003,
      "name": "Balloon Lagoon",
      "districtHallLevel": 5,
-     "destructionPercent": 46,
-     "stars": 1,
-     "attackCount": 1,
-     "totalLooted": 3710,
+     "destructionPercent": 87,
+     "stars": 2,
+     "attackCount": 2,
+     "totalLooted": 8500,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#GCUP8VQP9",
+        "name": "AK PANWAR"
+       },
+       "destructionPercent": 87,
+       "stars": 2
+      },
       {
        "attacker": {
         "tag": "#GCUP8VQP9",
@@ -1410,11 +1556,19 @@
      "id": 70000004,
      "name": "Builder's Workshop",
      "districtHallLevel": 5,
-     "destructionPercent": 94,
-     "stars": 2,
-     "attackCount": 2,
-     "totalLooted": 10400,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11594,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#PQQ20VQP2",
+        "name": "vikas"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
       {
        "attacker": {
         "tag": "#GLLGV2Y9U",
@@ -1437,20 +1591,54 @@
      "id": 70000005,
      "name": "Dragon Cliffs",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11623,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#GC98YRVQV",
+        "name": "gwen"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#GC98YRVQV",
+        "name": "gwen"
+       },
+       "destructionPercent": 91,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#GC98YRVQV",
+        "name": "gwen"
+       },
+       "destructionPercent": 37,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000006,
      "name": "Golem Quarry",
      "districtHallLevel": 5,
-     "destructionPercent": 95,
-     "stars": 2,
-     "attackCount": 2,
-     "totalLooted": 10145,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11358,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#PQQ20VQP2",
+        "name": "vikas"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
       {
        "attacker": {
         "tag": "#GLLGV2Y9U",

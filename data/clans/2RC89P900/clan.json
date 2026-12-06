@@ -17,7 +17,7 @@
  },
  "clanLevel": 3,
  "clanPoints": 13400,
- "clanBuilderBasePoints": 18125,
+ "clanBuilderBasePoints": 18149,
  "clanCapitalPoints": 453,
  "capitalLeague": {
   "id": 85000002,
@@ -303,7 +303,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/lzneKpnJ_ADL1Xb1rceH7-svqRN1UaLnI7ldd8BbyxI.png"
     }
    },
-   "trophies": 372,
+   "trophies": 402,
    "builderBaseTrophies": 2382,
    "clanRank": 6,
    "previousClanRank": 6,
@@ -393,7 +393,7 @@
    "builderBaseTrophies": 2611,
    "clanRank": 8,
    "previousClanRank": 8,
-   "donations": 161,
+   "donations": 182,
    "donationsReceived": 62,
    "playerHouse": {
     "elements": [
@@ -655,11 +655,11 @@
     }
    },
    "trophies": 184,
-   "builderBaseTrophies": 1676,
+   "builderBaseTrophies": 1656,
    "clanRank": 13,
    "previousClanRank": 13,
    "donations": 53,
-   "donationsReceived": 77,
+   "donationsReceived": 103,
    "playerHouse": {
     "elements": [
      {
@@ -850,7 +850,7 @@
    "name": "Milka",
    "role": "member",
    "townHallLevel": 8,
-   "expLevel": 34,
+   "expLevel": 35,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1333,7 +1333,7 @@
    "name": "Cadfael",
    "role": "member",
    "townHallLevel": 4,
-   "expLevel": 13,
+   "expLevel": 14,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1354,8 +1354,8 @@
    "builderBaseTrophies": 0,
    "clanRank": 28,
    "previousClanRank": 28,
-   "donations": 0,
-   "donationsReceived": 0,
+   "donations": 5,
+   "donationsReceived": 15,
    "builderBaseLeague": {
     "id": 44000000,
     "name": "Wood League V"
@@ -1419,7 +1419,7 @@
    "name": "felix",
    "role": "member",
    "townHallLevel": 5,
-   "expLevel": 17,
+   "expLevel": 18,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1485,7 +1485,7 @@
    "name": "guizo",
    "role": "member",
    "townHallLevel": 5,
-   "expLevel": 11,
+   "expLevel": 12,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1518,7 +1518,7 @@
    "name": "onetap",
    "role": "member",
    "townHallLevel": 5,
-   "expLevel": 15,
+   "expLevel": 16,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1551,7 +1551,7 @@
    "name": "Gene",
    "role": "member",
    "townHallLevel": 4,
-   "expLevel": 13,
+   "expLevel": 14,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1572,7 +1572,7 @@
    "builderBaseTrophies": 0,
    "clanRank": 34,
    "previousClanRank": 34,
-   "donations": 0,
+   "donations": 15,
    "donationsReceived": 0,
    "builderBaseLeague": {
     "id": 44000000,
@@ -1888,7 +1888,7 @@
    "name": "dies&das",
    "role": "member",
    "townHallLevel": 4,
-   "expLevel": 13,
+   "expLevel": 14,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1972,7 +1972,7 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 2266,
+   "builderBaseTrophies": 2325,
    "clanRank": 45,
    "previousClanRank": 46,
    "donations": 49,

@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/WBgTPTo2kfecrBul-ASip-VQgrTazPMjiej4a6RgtH0.png"
   },
   "clanLevel": 12,
-  "attacks": 9,
-  "stars": 24,
-  "destructionPercentage": 53.333333333333336,
+  "attacks": 11,
+  "stars": 28,
+  "destructionPercentage": 65.4,
   "members": [
    {
     "tag": "#GQY800PGP",
@@ -47,6 +47,16 @@
     "name": "nghiêm",
     "townhallLevel": 11,
     "mapPosition": 14,
+    "attacks": [
+     {
+      "attackerTag": "#GVQJ0GJCQ",
+      "defenderTag": "#RP09R09V8",
+      "stars": 1,
+      "destructionPercentage": 81,
+      "order": 18,
+      "duration": 180
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#GVY0G8PJ9",
@@ -77,6 +87,16 @@
     "name": "AnhLynh",
     "townhallLevel": 9,
     "mapPosition": 16,
+    "attacks": [
+     {
+      "attackerTag": "#R9PVYL80L",
+      "defenderTag": "#R8CRYVCQV",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 17,
+      "duration": 60
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#QG2UV8JQ8",
@@ -175,7 +195,15 @@
     "name": "anhtáo",
     "townhallLevel": 13,
     "mapPosition": 9,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#R98CYU892",
+     "defenderTag": "#QQ28GVCRG",
+     "stars": 0,
+     "destructionPercentage": 40,
+     "order": 19,
+     "duration": 68
+    }
    },
    {
     "tag": "#9VPQCQ29V",
@@ -279,9 +307,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/t-Bfvzh2AI3-IHpQ0NQAZ9g-GbwuLMaXMRK4uonms9I.png"
   },
   "clanLevel": 4,
-  "attacks": 7,
+  "attacks": 8,
   "stars": 16,
-  "destructionPercentage": 38.333333333333336,
+  "destructionPercentage": 41.0,
   "members": [
    {
     "tag": "#G092GJ88U",
@@ -328,7 +356,15 @@
     "name": "alexia",
     "townhallLevel": 7,
     "mapPosition": 15,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#R9PVYL80L",
+     "defenderTag": "#R8CRYVCQV",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 17,
+     "duration": 60
+    }
    },
    {
     "tag": "#R2YQGV0QC",
@@ -367,7 +403,15 @@
     "name": "mahdi",
     "townhallLevel": 10,
     "mapPosition": 11,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#GVQJ0GJCQ",
+     "defenderTag": "#RP09R09V8",
+     "stars": 1,
+     "destructionPercentage": 81,
+     "order": 18,
+     "duration": 180
+    }
    },
    {
     "tag": "#R0289QQCG",
@@ -438,6 +482,16 @@
     "name": "morteza",
     "townhallLevel": 10,
     "mapPosition": 8,
+    "attacks": [
+     {
+      "attackerTag": "#R98CYU892",
+      "defenderTag": "#QQ28GVCRG",
+      "stars": 0,
+      "destructionPercentage": 40,
+      "order": 19,
+      "duration": 68
+     }
+    ],
     "opponentAttacks": 0
    },
    {

@@ -9,12 +9,12 @@
  "attackWins": 0,
  "defenseWins": 0,
  "builderHallLevel": 6,
- "builderBaseTrophies": 1676,
- "bestBuilderBaseTrophies": 1676,
+ "builderBaseTrophies": 1656,
+ "bestBuilderBaseTrophies": 1682,
  "role": "member",
  "warPreference": "in",
  "donations": 53,
- "donationsReceived": 77,
+ "donationsReceived": 103,
  "clanCapitalContributions": 26171,
  "clan": {
   "tag": "#2RC89P900",
@@ -73,10 +73,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 2,
-   "value": 215,
+   "value": 216,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 215",
+   "completionInfo": "Total obstacles removed: 216",
    "village": "home"
   },
   {
@@ -289,19 +289,19 @@
   {
    "name": "Un-Build It",
    "stars": 1,
-   "value": 75,
+   "value": 77,
    "target": 100,
    "info": "Destroy 100 Builder Halls in Builder Battles",
-   "completionInfo": "Total Builder Halls destroyed: 75",
+   "completionInfo": "Total Builder Halls destroyed: 77",
    "village": "builderBase"
   },
   {
    "name": "Champion Builder",
    "stars": 2,
-   "value": 1676,
+   "value": 1682,
    "target": 3000,
    "info": "Achieve a total of 3000 trophies in Builder Battles",
-   "completionInfo": "Builder Trophy record: 1676",
+   "completionInfo": "Builder Trophy record: 1682",
    "village": "builderBase"
   },
   {
@@ -361,10 +361,10 @@
   {
    "name": "Well Seasoned",
    "stars": 1,
-   "value": 11950,
+   "value": 11970,
    "target": 15000,
    "info": "Earn 15000 points in Season Challenges",
-   "completionInfo": "Total Season Challenges points: 11950",
+   "completionInfo": "Total Season Challenges points: 11970",
    "village": "home"
   },
   {

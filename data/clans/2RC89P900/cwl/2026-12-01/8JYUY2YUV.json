@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/sJC0FVWPqFKYDZ6ihtGfTYqlR08xhXti6Cdp0NyS5UQ.png"
   },
   "clanLevel": 4,
-  "attacks": 10,
-  "stars": 27,
-  "destructionPercentage": 60.0,
+  "attacks": 11,
+  "stars": 30,
+  "destructionPercentage": 66.66666666666667,
   "members": [
    {
     "tag": "#PQPL9JJR",
@@ -202,14 +202,40 @@
       "duration": 46
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#C0J8QL0R",
+     "defenderTag": "#GUUCCVJ08",
+     "stars": 1,
+     "destructionPercentage": 67,
+     "order": 20,
+     "duration": 173
+    }
    },
    {
     "tag": "#PV8JL0LCP",
     "name": "R3DO",
     "townhallLevel": 13,
     "mapPosition": 5,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#PV8JL0LCP",
+      "defenderTag": "#RPLJ2VQ9J",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 21,
+      "duration": 45
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#RPVY9RCRV",
+     "defenderTag": "#PV8JL0LCP",
+     "stars": 2,
+     "destructionPercentage": 71,
+     "order": 19,
+     "duration": 120
+    }
    },
    {
     "tag": "#LQ0JCJYQP",
@@ -297,9 +323,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/0XQiFJM9Cr45I0e_JVHY8LUa8VaMoFLDi2ZwpaR8TbM.png"
   },
   "clanLevel": 3,
-  "attacks": 8,
-  "stars": 12,
-  "destructionPercentage": 33.333333333333336,
+  "attacks": 10,
+  "stars": 15,
+  "destructionPercentage": 42.53333333333333,
   "members": [
    {
     "tag": "#LCJV2QC88",
@@ -338,6 +364,16 @@
     "name": "nuja",
     "townhallLevel": 11,
     "mapPosition": 7,
+    "attacks": [
+     {
+      "attackerTag": "#C0J8QL0R",
+      "defenderTag": "#GUUCCVJ08",
+      "stars": 1,
+      "destructionPercentage": 67,
+      "order": 20,
+      "duration": 173
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#QGUYP88UJ",
@@ -509,7 +545,15 @@
     "name": "Ambooos91",
     "townhallLevel": 8,
     "mapPosition": 12,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#PV8JL0LCP",
+     "defenderTag": "#RPLJ2VQ9J",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 21,
+     "duration": 45
+    }
    },
    {
     "tag": "#RLYPQLCYG",
@@ -523,6 +567,16 @@
     "name": "Rootstar",
     "townhallLevel": 11,
     "mapPosition": 5,
+    "attacks": [
+     {
+      "attackerTag": "#RPVY9RCRV",
+      "defenderTag": "#PV8JL0LCP",
+      "stars": 2,
+      "destructionPercentage": 71,
+      "order": 19,
+      "duration": 120
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#P9Y8G2GRY",
