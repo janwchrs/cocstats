@@ -3,7 +3,7 @@
  "name": "DonJaw",
  "townHallLevel": 8,
  "expLevel": 45,
- "trophies": 224,
+ "trophies": 0,
  "bestTrophies": 303,
  "warStars": 0,
  "attackWins": 0,
@@ -27,21 +27,21 @@
   }
  },
  "leagueTier": {
-  "id": 105000003,
-  "name": "Skeleton League 3",
+  "id": 105000004,
+  "name": "Barbarian League 4",
   "iconUrls": {
-   "small": "https://api-assets.clashofclans.com/leaguetiers/125/YMnWU25Xs2SvtAkVS2WDDbcUQY-PTfCK9OSvCKJnwJU.png",
-   "large": "https://api-assets.clashofclans.com/leaguetiers/326/YMnWU25Xs2SvtAkVS2WDDbcUQY-PTfCK9OSvCKJnwJU.png"
+   "small": "https://api-assets.clashofclans.com/leaguetiers/125/CoTrW7nhyiNIDCI4WHUK-0BuhOxibwd_tfASdtmMWFE.png",
+   "large": "https://api-assets.clashofclans.com/leaguetiers/326/CoTrW7nhyiNIDCI4WHUK-0BuhOxibwd_tfASdtmMWFE.png"
   }
  },
  "builderBaseLeague": {
   "id": 44000014,
   "name": "Stone League I"
  },
- "currentLeagueGroupTag": "#999PPJL",
- "currentLeagueSeasonId": 1796014800,
- "previousLeagueGroupTag": "#98JUC8L",
- "previousLeagueSeasonId": 1795410000,
+ "currentLeagueGroupTag": "#9PY9PYL",
+ "currentLeagueSeasonId": 1796619600,
+ "previousLeagueGroupTag": "#999PPJL",
+ "previousLeagueSeasonId": 1796014800,
  "achievements": [
   {
    "name": "Bigger Coffers",
@@ -73,10 +73,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 2,
-   "value": 256,
+   "value": 258,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 256",
+   "completionInfo": "Total obstacles removed: 258",
    "village": "home"
   },
   {
@@ -523,7 +523,7 @@
   {
    "name": "League Master",
    "stars": 0,
-   "value": 3,
+   "value": 4,
    "target": 32,
    "info": "Reach League Electro 32",
    "completionInfo": null,

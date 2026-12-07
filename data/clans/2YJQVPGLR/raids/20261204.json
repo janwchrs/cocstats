@@ -1,13 +1,13 @@
 {
- "state": "ongoing",
+ "state": "ended",
  "startTime": "20261204T070000.000Z",
  "endTime": "20261207T070000.000Z",
  "capitalTotalLoot": 399185,
  "raidsCompleted": 6,
  "totalAttacks": 94,
  "enemyDistrictsDestroyed": 38,
- "offensiveReward": 0,
- "defensiveReward": 0,
+ "offensiveReward": 211,
+ "defensiveReward": 206,
  "members": [
   {
    "tag": "#89VRV2PP",
@@ -2142,27 +2142,71 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/mFyq7i6SdQOCJs6XNoUIkFCV9dXO08NUi0cEjKyOKYM.png"
     }
    },
-   "attackCount": 14,
+   "attackCount": 26,
    "districtCount": 9,
-   "districtsDestroyed": 3,
+   "districtsDestroyed": 8,
    "districts": [
     {
      "id": 70000000,
      "name": "Capital Peak",
      "districtHallLevel": 10,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 66,
+     "stars": 2,
+     "attackCount": 3,
+     "totalLooted": 7440,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#8GVVVPGVJ",
+        "name": "the bachelor"
+       },
+       "destructionPercent": 66,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#8GVVVPGVJ",
+        "name": "the bachelor"
+       },
+       "destructionPercent": 61,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#8GVVVPGVJ",
+        "name": "the bachelor"
+       },
+       "destructionPercent": 52,
+       "stars": 1
+      }
+     ]
     },
     {
      "id": 70000001,
      "name": "Barbarian Camp",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 11322,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#P00GVU9JY",
+        "name": "ROHIT PATIL"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#P00GVU9JY",
+        "name": "ROHIT PATIL"
+       },
+       "destructionPercent": 45,
+       "stars": 1
+      }
+     ]
     },
     {
      "id": 70000002,
@@ -2203,11 +2247,19 @@
      "id": 70000003,
      "name": "Balloon Lagoon",
      "districtHallLevel": 5,
-     "destructionPercent": 78,
-     "stars": 2,
-     "attackCount": 2,
-     "totalLooted": 7495,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11155,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#P00GVU9JY",
+        "name": "ROHIT PATIL"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
       {
        "attacker": {
         "tag": "#LLPGRRY9J",
@@ -2265,10 +2317,36 @@
      "id": 70000005,
      "name": "Dragon Cliffs",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11557,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#8GVVVPGVJ",
+        "name": "the bachelor"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#2UJQUPY9R",
+        "name": "Jason of Rivia"
+       },
+       "destructionPercent": 81,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#P00GVU9JY",
+        "name": "ROHIT PATIL"
+       },
+       "destructionPercent": 57,
+       "stars": 1
+      }
+     ]
     },
     {
      "id": 70000006,
@@ -2309,11 +2387,27 @@
      "id": 70000007,
      "name": "Skeleton Park",
      "districtHallLevel": 4,
-     "destructionPercent": 52,
-     "stars": 1,
-     "attackCount": 1,
-     "totalLooted": 4490,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 12061,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#2UJQUPY9R",
+        "name": "Jason of Rivia"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#P00GVU9JY",
+        "name": "ROHIT PATIL"
+       },
+       "destructionPercent": 94,
+       "stars": 2
+      },
       {
        "attacker": {
         "tag": "#P00GVU9JY",
@@ -2328,11 +2422,19 @@
      "id": 70000008,
      "name": "Goblin Mines",
      "districtHallLevel": 4,
-     "destructionPercent": 90,
-     "stars": 2,
-     "attackCount": 2,
-     "totalLooted": 9710,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11779,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#8GVVVPGVJ",
+        "name": "the bachelor"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
       {
        "attacker": {
         "tag": "#8GVVVPGVJ",

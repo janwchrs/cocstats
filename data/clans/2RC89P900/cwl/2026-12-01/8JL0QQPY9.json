@@ -112,7 +112,15 @@
     "name": "RAJ",
     "townhallLevel": 18,
     "mapPosition": 2,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#PVGRJQP2P",
+     "defenderTag": "#PLGPJ02PQ",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 16,
+     "duration": 128
+    }
    },
    {
     "tag": "#QQQP0GGRQ",
@@ -257,9 +265,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/oTg23bB276Xe9I3w-bYzQHzemoq0PXfNjroh40LX5w0.png"
   },
   "clanLevel": 7,
-  "attacks": 13,
-  "stars": 35,
-  "destructionPercentage": 80.6,
+  "attacks": 14,
+  "stars": 38,
+  "destructionPercentage": 87.26666666666667,
   "members": [
    {
     "tag": "#GC0UVG98U",
@@ -408,6 +416,16 @@
     "name": "alfred18",
     "townhallLevel": 19,
     "mapPosition": 2,
+    "attacks": [
+     {
+      "attackerTag": "#PVGRJQP2P",
+      "defenderTag": "#PLGPJ02PQ",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 16,
+      "duration": 128
+     }
+    ],
     "opponentAttacks": 0
    },
    {

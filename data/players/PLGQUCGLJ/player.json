@@ -4,7 +4,7 @@
  "townHallLevel": 17,
  "townHallWeaponLevel": 1,
  "expLevel": 212,
- "trophies": 441,
+ "trophies": 0,
  "bestTrophies": 5073,
  "warStars": 283,
  "attackWins": 0,
@@ -28,11 +28,11 @@
   }
  },
  "leagueTier": {
-  "id": 105000023,
-  "name": "P.E.K.K.A League 23",
+  "id": 105000024,
+  "name": "P.E.K.K.A League 24",
   "iconUrls": {
-   "small": "https://api-assets.clashofclans.com/leaguetiers/125/0eDMQmsiZ0gs8xzViGfVETnYjwzgELTKwYhH3izevT4.png",
-   "large": "https://api-assets.clashofclans.com/leaguetiers/326/0eDMQmsiZ0gs8xzViGfVETnYjwzgELTKwYhH3izevT4.png"
+   "small": "https://api-assets.clashofclans.com/leaguetiers/125/vxV7LI0votsz0_n-8lW-Lag96D5HwKsEgEk_7247zC4.png",
+   "large": "https://api-assets.clashofclans.com/leaguetiers/326/vxV7LI0votsz0_n-8lW-Lag96D5HwKsEgEk_7247zC4.png"
   }
  },
  "builderBaseLeague": {
@@ -47,13 +47,13 @@
    "trophies": 5011
   },
   "currentSeason": {
-   "trophies": 441
+   "trophies": 0
   }
  },
- "currentLeagueGroupTag": "#99GJP2R",
- "currentLeagueSeasonId": 1796014800,
- "previousLeagueGroupTag": "#98R2LUJ",
- "previousLeagueSeasonId": 1795410000,
+ "currentLeagueGroupTag": "#9PPPGJQ",
+ "currentLeagueSeasonId": 1796619600,
+ "previousLeagueGroupTag": "#99GJP2R",
+ "previousLeagueSeasonId": 1796014800,
  "achievements": [
   {
    "name": "Bigger Coffers",
@@ -85,10 +85,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 3,
-   "value": 5609,
+   "value": 5610,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 5609",
+   "completionInfo": "Total obstacles removed: 5610",
    "village": "home"
   },
   {

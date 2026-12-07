@@ -1,12 +1,12 @@
 {
- "state": "ongoing",
+ "state": "ended",
  "startTime": "20261204T070000.000Z",
  "endTime": "20261207T070000.000Z",
  "capitalTotalLoot": 100646,
  "raidsCompleted": 9,
  "totalAttacks": 94,
  "enemyDistrictsDestroyed": 28,
- "offensiveReward": 0,
+ "offensiveReward": 71,
  "defensiveReward": 0,
  "members": [
   {

@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/q_gLNlfrDNiShG59vXwBEc4_Zl9jABEZnGx66IXv_Y4.png"
   },
   "clanLevel": 24,
-  "attacks": 2,
-  "stars": 4,
-  "destructionPercentage": 8.133333333333333,
+  "attacks": 7,
+  "stars": 15,
+  "destructionPercentage": 31.4,
   "members": [
    {
     "tag": "#GCVJYQYL",
@@ -29,6 +29,16 @@
     "name": "torosaenz",
     "townhallLevel": 19,
     "mapPosition": 5,
+    "attacks": [
+     {
+      "attackerTag": "#P20LG9L2",
+      "defenderTag": "#JL09Q2RJ",
+      "stars": 2,
+      "destructionPercentage": 70,
+      "order": 8,
+      "duration": 84
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -46,7 +56,15 @@
       "duration": 88
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#Q0R92PVC",
+     "defenderTag": "#PLRV022P",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 5,
+     "duration": 147
+    }
    },
    {
     "tag": "#PPRUJP8C",
@@ -81,6 +99,16 @@
     "name": "INDIO.38",
     "townhallLevel": 19,
     "mapPosition": 13,
+    "attacks": [
+     {
+      "attackerTag": "#2V0G2RPJ",
+      "defenderTag": "#L9PVP880Y",
+      "stars": 2,
+      "destructionPercentage": 58,
+      "order": 11,
+      "duration": 130
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#L9PVP880Y",
@@ -103,6 +131,16 @@
     "name": "Santiago_MG",
     "townhallLevel": 18,
     "mapPosition": 19,
+    "attacks": [
+     {
+      "attackerTag": "#L2G98RQ8",
+      "defenderTag": "#Y200JJJ88",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 4,
+      "duration": 110
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -124,6 +162,16 @@
     "name": "mike",
     "townhallLevel": 19,
     "mapPosition": 4,
+    "attacks": [
+     {
+      "attackerTag": "#2YLR8GVJ2",
+      "defenderTag": "#9J9JRGRG8",
+      "stars": 2,
+      "destructionPercentage": 59,
+      "order": 10,
+      "duration": 173
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -131,7 +179,25 @@
     "name": "Ale",
     "townhallLevel": 19,
     "mapPosition": 1,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#8RJ0U9JVC",
+      "defenderTag": "#G22P88JVG",
+      "stars": 2,
+      "destructionPercentage": 62,
+      "order": 9,
+      "duration": 81
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#G22P88JVG",
+     "defenderTag": "#8RJ0U9JVC",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 7,
+     "duration": 146
+    }
    },
    {
     "tag": "#2L8UC9RJV",
@@ -148,7 +214,15 @@
       "duration": 87
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#R2CGJJLJ",
+     "defenderTag": "#2L8UC9RJV",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 6,
+     "duration": 144
+    }
    }
   ]
  },
@@ -161,16 +235,24 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png"
   },
   "clanLevel": 19,
-  "attacks": 1,
-  "stars": 2,
-  "destructionPercentage": 5.866666666666666,
+  "attacks": 4,
+  "stars": 11,
+  "destructionPercentage": 25.866666666666667,
   "members": [
    {
     "tag": "#JL09Q2RJ",
     "name": "Жако",
     "townhallLevel": 19,
     "mapPosition": 6,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P20LG9L2",
+     "defenderTag": "#JL09Q2RJ",
+     "stars": 2,
+     "destructionPercentage": 70,
+     "order": 8,
+     "duration": 84
+    }
    },
    {
     "tag": "#89VRV2PP",
@@ -184,6 +266,16 @@
     "name": "Iris",
     "townhallLevel": 18,
     "mapPosition": 9,
+    "attacks": [
+     {
+      "attackerTag": "#R2CGJJLJ",
+      "defenderTag": "#2L8UC9RJV",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 6,
+      "duration": 144
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#2L8UC9RJV",
@@ -199,13 +291,31 @@
     "name": "Samu435",
     "townhallLevel": 16,
     "mapPosition": 23,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#L2G98RQ8",
+     "defenderTag": "#Y200JJJ88",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 4,
+     "duration": 110
+    }
    },
    {
     "tag": "#Q0R92PVC",
     "name": "kessmack",
     "townhallLevel": 19,
     "mapPosition": 3,
+    "attacks": [
+     {
+      "attackerTag": "#Q0R92PVC",
+      "defenderTag": "#PLRV022P",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 5,
+      "duration": 147
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#PLRV022P",
@@ -238,7 +348,15 @@
       "duration": 146
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#2V0G2RPJ",
+     "defenderTag": "#L9PVP880Y",
+     "stars": 2,
+     "destructionPercentage": 58,
+     "order": 11,
+     "duration": 130
+    }
    },
    {
     "tag": "#YUR0LVGV",
@@ -259,14 +377,40 @@
     "name": "Ghost Winner",
     "townhallLevel": 19,
     "mapPosition": 4,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#2YLR8GVJ2",
+     "defenderTag": "#9J9JRGRG8",
+     "stars": 2,
+     "destructionPercentage": 59,
+     "order": 10,
+     "duration": 173
+    }
    },
    {
     "tag": "#G22P88JVG",
     "name": "Jay",
     "townhallLevel": 19,
     "mapPosition": 1,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#G22P88JVG",
+      "defenderTag": "#8RJ0U9JVC",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 7,
+      "duration": 146
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#8RJ0U9JVC",
+     "defenderTag": "#G22P88JVG",
+     "stars": 2,
+     "destructionPercentage": 62,
+     "order": 9,
+     "duration": 81
+    }
    },
    {
     "tag": "#G0CG8LQUP",

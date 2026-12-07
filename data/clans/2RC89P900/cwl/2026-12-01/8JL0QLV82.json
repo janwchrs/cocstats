@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/d60nUTkExn4zzlytroPzXHol3qZQphC71-WMgZfe7_A.png"
   },
   "clanLevel": 16,
-  "attacks": 13,
-  "stars": 36,
-  "destructionPercentage": 86.26666666666667,
+  "attacks": 14,
+  "stars": 39,
+  "destructionPercentage": 92.93333333333334,
   "members": [
    {
     "tag": "#9PG0RG0UG",
@@ -108,7 +108,15 @@
       "duration": 116
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#GQY800PGP",
+     "defenderTag": "#QLUVJ80R",
+     "stars": 2,
+     "destructionPercentage": 68,
+     "order": 20,
+     "duration": 83
+    }
    },
    {
     "tag": "#LRLGPVQ8L",
@@ -167,7 +175,15 @@
       "duration": 101
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#GJLCQ9QY0",
+     "defenderTag": "#20RRGCPJY",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 22,
+     "duration": 78
+    }
    },
    {
     "tag": "#9PG0802Y2",
@@ -223,7 +239,25 @@
     "name": "Requ",
     "townhallLevel": 15,
     "mapPosition": 11,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#YRPQQULG",
+      "defenderTag": "#GYQ9JV9P2",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 23,
+      "duration": 99
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#9VPQCQ29V",
+     "defenderTag": "#YRPQQULG",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 21,
+     "duration": 88
+    }
    },
    {
     "tag": "#2CLV9YJRR",
@@ -282,14 +316,14 @@
       "duration": 54
      }
     ],
-    "opponentAttacks": 1,
+    "opponentAttacks": 2,
     "bestOpponentAttack": {
-     "attackerTag": "#RYJQJVYL2",
+     "attackerTag": "#GYQ9JV9P2",
      "defenderTag": "#8LV8UUJL2",
-     "stars": 0,
-     "destructionPercentage": 22,
-     "order": 11,
-     "duration": 57
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 19,
+     "duration": 76
     }
    }
   ]
@@ -303,15 +337,25 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/WBgTPTo2kfecrBul-ASip-VQgrTazPMjiej4a6RgtH0.png"
   },
   "clanLevel": 12,
-  "attacks": 5,
-  "stars": 10,
-  "destructionPercentage": 24.4,
+  "attacks": 9,
+  "stars": 21,
+  "destructionPercentage": 47.46666666666667,
   "members": [
    {
     "tag": "#GQY800PGP",
     "name": "đạt 36",
     "townhallLevel": 13,
     "mapPosition": 10,
+    "attacks": [
+     {
+      "attackerTag": "#GQY800PGP",
+      "defenderTag": "#QLUVJ80R",
+      "stars": 2,
+      "destructionPercentage": 68,
+      "order": 20,
+      "duration": 83
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#9PG0802Y2",
@@ -494,6 +538,16 @@
     "name": "◌⑅●♡⋆♡LOVE♡⋆♡●⑅",
     "townhallLevel": 15,
     "mapPosition": 4,
+    "attacks": [
+     {
+      "attackerTag": "#9VPQCQ29V",
+      "defenderTag": "#YRPQQULG",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 21,
+      "duration": 88
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#PG28QCJC",
@@ -534,6 +588,16 @@
     "name": "Đạt 09",
     "townhallLevel": 17,
     "mapPosition": 2,
+    "attacks": [
+     {
+      "attackerTag": "#GJLCQ9QY0",
+      "defenderTag": "#20RRGCPJY",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 22,
+      "duration": 78
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#20RRGCPJY",
@@ -564,7 +628,25 @@
     "name": "anhlynh3004",
     "townhallLevel": 13,
     "mapPosition": 11,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#GYQ9JV9P2",
+      "defenderTag": "#8LV8UUJL2",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 19,
+      "duration": 76
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#YRPQQULG",
+     "defenderTag": "#GYQ9JV9P2",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 23,
+     "duration": 99
+    }
    }
   ]
  },
