@@ -1,5 +1,5 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "preparationStartTime": "20261205T111240.000Z",
  "startTime": "20261206T111238.000Z",
@@ -49,7 +49,15 @@
       "duration": 30
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#LU9QVUCQG",
+     "defenderTag": "#LVQJPRYR0",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 14,
+     "duration": 83
+    }
    },
    {
     "tag": "#PJJV2JU",
@@ -164,7 +172,15 @@
     "name": "Dexter",
     "townhallLevel": 10,
     "mapPosition": 15,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#C0J8QL0R",
+     "defenderTag": "#PJYG8Q9RG",
+     "stars": 2,
+     "destructionPercentage": 99,
+     "order": 15,
+     "duration": 180
+    }
    },
    {
     "tag": "#G88C0LCLU",
@@ -229,9 +245,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/0XQiFJM9Cr45I0e_JVHY8LUa8VaMoFLDi2ZwpaR8TbM.png"
   },
   "clanLevel": 3,
-  "attacks": 9,
-  "stars": 12,
-  "destructionPercentage": 31.6,
+  "attacks": 11,
+  "stars": 17,
+  "destructionPercentage": 44.86666666666667,
   "members": [
    {
     "tag": "#LCJV2QC88",
@@ -270,6 +286,16 @@
     "name": "nuja",
     "townhallLevel": 11,
     "mapPosition": 8,
+    "attacks": [
+     {
+      "attackerTag": "#C0J8QL0R",
+      "defenderTag": "#PJYG8Q9RG",
+      "stars": 2,
+      "destructionPercentage": 99,
+      "order": 15,
+      "duration": 180
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -311,6 +337,16 @@
     "name": "Loni",
     "townhallLevel": 14,
     "mapPosition": 3,
+    "attacks": [
+     {
+      "attackerTag": "#LU9QVUCQG",
+      "defenderTag": "#LVQJPRYR0",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 14,
+      "duration": 83
+     }
+    ],
     "opponentAttacks": 0
    },
    {

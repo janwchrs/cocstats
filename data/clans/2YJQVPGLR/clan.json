@@ -17,7 +17,7 @@
  },
  "clanLevel": 19,
  "clanPoints": 91100,
- "clanBuilderBasePoints": 34490,
+ "clanBuilderBasePoints": 34506,
  "clanCapitalPoints": 2695,
  "capitalLeague": {
   "id": 85000013,
@@ -63,7 +63,7 @@
    "builderBaseTrophies": 4267,
    "clanRank": 1,
    "previousClanRank": 2,
-   "donations": 659,
+   "donations": 661,
    "donationsReceived": 520,
    "playerHouse": {
     "elements": [
@@ -117,7 +117,7 @@
    "builderBaseTrophies": 3782,
    "clanRank": 2,
    "previousClanRank": 1,
-   "donations": 926,
+   "donations": 1109,
    "donationsReceived": 1462,
    "playerHouse": {
     "elements": [
@@ -171,7 +171,7 @@
    "clanRank": 3,
    "previousClanRank": 3,
    "donations": 64,
-   "donationsReceived": 0,
+   "donationsReceived": 119,
    "playerHouse": {
     "elements": [
      {
@@ -358,6 +358,59 @@
    }
   },
   {
+   "tag": "#P0LG9JRGL",
+   "name": "TSCHASDIN",
+   "role": "admin",
+   "townHallLevel": 18,
+   "expLevel": 214,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000031,
+    "name": "Electro League 31",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png"
+    }
+   },
+   "trophies": 12,
+   "builderBaseTrophies": 3029,
+   "clanRank": 7,
+   "previousClanRank": 5,
+   "donations": 453,
+   "donationsReceived": 0,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000004
+     },
+     {
+      "type": "walls",
+      "id": 82000052
+     },
+     {
+      "type": "roof",
+      "id": 82000081
+     },
+     {
+      "type": "decoration",
+      "id": 82000063
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000025,
+    "name": "Iron League I"
+   }
+  },
+  {
    "tag": "#89VRV2PP",
    "name": "Nudeler",
    "role": "admin",
@@ -381,10 +434,10 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 3068,
-   "clanRank": 7,
+   "clanRank": 8,
    "previousClanRank": 6,
-   "donations": 201,
-   "donationsReceived": 325,
+   "donations": 256,
+   "donationsReceived": 380,
    "playerHouse": {
     "elements": [
      {
@@ -411,11 +464,11 @@
    }
   },
   {
-   "tag": "#P0LG9JRGL",
-   "name": "TSCHASDIN",
-   "role": "admin",
+   "tag": "#R9YRLGGV",
+   "name": "William Wallace",
+   "role": "member",
    "townHallLevel": 18,
-   "expLevel": 214,
+   "expLevel": 257,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -425,42 +478,42 @@
     }
    },
    "leagueTier": {
-    "id": 105000031,
-    "name": "Electro League 31",
+    "id": 105000029,
+    "name": "Dragon League 29",
     "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leaguetiers/125/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png",
-     "large": "https://api-assets.clashofclans.com/leaguetiers/326/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png"
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png"
     }
    },
-   "trophies": 0,
-   "builderBaseTrophies": 2989,
-   "clanRank": 8,
-   "previousClanRank": 5,
-   "donations": 453,
-   "donationsReceived": 0,
+   "trophies": 70,
+   "builderBaseTrophies": 3499,
+   "clanRank": 9,
+   "previousClanRank": 9,
+   "donations": 519,
+   "donationsReceived": 1199,
    "playerHouse": {
     "elements": [
      {
       "type": "ground",
-      "id": 82000004
+      "id": 82000000
      },
      {
       "type": "walls",
-      "id": 82000052
+      "id": 82000048
      },
      {
       "type": "roof",
-      "id": 82000081
+      "id": 82000045
      },
      {
       "type": "decoration",
-      "id": 82000063
+      "id": 82000058
      }
     ]
    },
    "builderBaseLeague": {
-    "id": 44000024,
-    "name": "Iron League II"
+    "id": 44000027,
+    "name": "Steel League II"
    }
   },
   {
@@ -487,7 +540,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 2856,
-   "clanRank": 9,
+   "clanRank": 10,
    "previousClanRank": 10,
    "donations": 3,
    "donationsReceived": 0,
@@ -517,59 +570,6 @@
    }
   },
   {
-   "tag": "#R9YRLGGV",
-   "name": "William Wallace",
-   "role": "member",
-   "townHallLevel": 18,
-   "expLevel": 257,
-   "league": {
-    "id": 29000000,
-    "name": "Unranked",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-    }
-   },
-   "leagueTier": {
-    "id": 105000029,
-    "name": "Dragon League 29",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leaguetiers/125/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png",
-     "large": "https://api-assets.clashofclans.com/leaguetiers/326/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png"
-    }
-   },
-   "trophies": 0,
-   "builderBaseTrophies": 3499,
-   "clanRank": 10,
-   "previousClanRank": 9,
-   "donations": 347,
-   "donationsReceived": 1110,
-   "playerHouse": {
-    "elements": [
-     {
-      "type": "ground",
-      "id": 82000000
-     },
-     {
-      "type": "walls",
-      "id": 82000048
-     },
-     {
-      "type": "roof",
-      "id": 82000045
-     },
-     {
-      "type": "decoration",
-      "id": 82000058
-     }
-    ]
-   },
-   "builderBaseLeague": {
-    "id": 44000027,
-    "name": "Steel League II"
-   }
-  },
-  {
    "tag": "#YRRJ08PLR",
    "name": "Shadow",
    "role": "coLeader",
@@ -595,7 +595,7 @@
    "builderBaseTrophies": 2906,
    "clanRank": 11,
    "previousClanRank": 11,
-   "donations": 0,
+   "donations": 34,
    "donationsReceived": 0,
    "playerHouse": {
     "elements": [
@@ -623,6 +623,59 @@
    }
   },
   {
+   "tag": "#G0CG8LQUP",
+   "name": "Ranya",
+   "role": "coLeader",
+   "townHallLevel": 18,
+   "expLevel": 217,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000028,
+    "name": "Dragon League 28",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png"
+    }
+   },
+   "trophies": 29,
+   "builderBaseTrophies": 3705,
+   "clanRank": 12,
+   "previousClanRank": 13,
+   "donations": 126,
+   "donationsReceived": 386,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000001
+     },
+     {
+      "type": "walls",
+      "id": 82000048
+     },
+     {
+      "type": "roof",
+      "id": 82000015
+     },
+     {
+      "type": "decoration",
+      "id": 82000063
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000028,
+    "name": "Steel League I"
+   }
+  },
+  {
    "tag": "#Y200JJJ88",
    "name": "Samu435",
    "role": "member",
@@ -644,9 +697,9 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png"
     }
    },
-   "trophies": 0,
-   "builderBaseTrophies": 3377,
-   "clanRank": 12,
+   "trophies": 15,
+   "builderBaseTrophies": 3420,
+   "clanRank": 13,
    "previousClanRank": 12,
    "donations": 573,
    "donationsReceived": 256,
@@ -671,61 +724,8 @@
     ]
    },
    "builderBaseLeague": {
-    "id": 44000026,
-    "name": "Steel League III"
-   }
-  },
-  {
-   "tag": "#G0CG8LQUP",
-   "name": "Ranya",
-   "role": "coLeader",
-   "townHallLevel": 18,
-   "expLevel": 217,
-   "league": {
-    "id": 29000000,
-    "name": "Unranked",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-    }
-   },
-   "leagueTier": {
-    "id": 105000028,
-    "name": "Dragon League 28",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leaguetiers/125/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png",
-     "large": "https://api-assets.clashofclans.com/leaguetiers/326/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png"
-    }
-   },
-   "trophies": 0,
-   "builderBaseTrophies": 3705,
-   "clanRank": 13,
-   "previousClanRank": 13,
-   "donations": 62,
-   "donationsReceived": 297,
-   "playerHouse": {
-    "elements": [
-     {
-      "type": "ground",
-      "id": 82000001
-     },
-     {
-      "type": "walls",
-      "id": 82000048
-     },
-     {
-      "type": "roof",
-      "id": 82000015
-     },
-     {
-      "type": "decoration",
-      "id": 82000063
-     }
-    ]
-   },
-   "builderBaseLeague": {
-    "id": 44000028,
-    "name": "Steel League I"
+    "id": 44000027,
+    "name": "Steel League II"
    }
   },
   {
@@ -909,7 +909,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/yIfqSgrhiYRcuMbAPCoeCj1FTmfylCLxnrAljEZc8K0.png"
     }
    },
-   "trophies": 0,
+   "trophies": 40,
    "builderBaseTrophies": 2961,
    "clanRank": 17,
    "previousClanRank": 17,
@@ -962,7 +962,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/yIfqSgrhiYRcuMbAPCoeCj1FTmfylCLxnrAljEZc8K0.png"
     }
    },
-   "trophies": 0,
+   "trophies": 13,
    "builderBaseTrophies": 2854,
    "clanRank": 18,
    "previousClanRank": 18,
@@ -1020,7 +1020,7 @@
    "clanRank": 19,
    "previousClanRank": 19,
    "donations": 59,
-   "donationsReceived": 64,
+   "donationsReceived": 192,
    "playerHouse": {
     "elements": [
      {
@@ -1068,7 +1068,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/vxV7LI0votsz0_n-8lW-Lag96D5HwKsEgEk_7247zC4.png"
     }
    },
-   "trophies": 0,
+   "trophies": 15,
    "builderBaseTrophies": 4711,
    "clanRank": 20,
    "previousClanRank": 20,
@@ -1849,7 +1849,7 @@
    "clanRank": 35,
    "previousClanRank": 35,
    "donations": 59,
-   "donationsReceived": 0,
+   "donationsReceived": 94,
    "playerHouse": {
     "elements": [
      {
@@ -2061,7 +2061,7 @@
    "builderBaseTrophies": 4195,
    "clanRank": 39,
    "previousClanRank": 39,
-   "donations": 148,
+   "donations": 212,
    "donationsReceived": 0,
    "playerHouse": {
     "elements": [

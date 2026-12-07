@@ -1,5 +1,5 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "preparationStartTime": "20261205T111238.000Z",
  "startTime": "20261206T111236.000Z",
@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/d60nUTkExn4zzlytroPzXHol3qZQphC71-WMgZfe7_A.png"
   },
   "clanLevel": 16,
-  "attacks": 14,
-  "stars": 39,
-  "destructionPercentage": 92.93333333333334,
+  "attacks": 15,
+  "stars": 41,
+  "destructionPercentage": 97.66666666666667,
   "members": [
    {
     "tag": "#9PG0RG0UG",
@@ -207,6 +207,16 @@
     "name": "YUSUF",
     "townhallLevel": 15,
     "mapPosition": 9,
+    "attacks": [
+     {
+      "attackerTag": "#YVCGYQVCU",
+      "defenderTag": "#QQ28GVCRG",
+      "stars": 2,
+      "destructionPercentage": 71,
+      "order": 24,
+      "duration": 110
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -531,7 +541,15 @@
     "name": "anhtáo",
     "townhallLevel": 13,
     "mapPosition": 9,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#YVCGYQVCU",
+     "defenderTag": "#QQ28GVCRG",
+     "stars": 2,
+     "destructionPercentage": 71,
+     "order": 24,
+     "duration": 110
+    }
    },
    {
     "tag": "#9VPQCQ29V",

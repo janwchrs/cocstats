@@ -1,0 +1,249 @@
+{
+ "state": "preparation",
+ "teamSize": 15,
+ "preparationStartTime": "20261207T112308.000Z",
+ "startTime": "20261208T112306.000Z",
+ "endTime": "20261209T112306.000Z",
+ "clan": {
+  "tag": "#2LY0UR9GU",
+  "name": "AE Ngọc Lặc 36",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/WBgTPTo2kfecrBul-ASip-VQgrTazPMjiej4a6RgtH0.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/WBgTPTo2kfecrBul-ASip-VQgrTazPMjiej4a6RgtH0.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/WBgTPTo2kfecrBul-ASip-VQgrTazPMjiej4a6RgtH0.png"
+  },
+  "clanLevel": 12,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0.0,
+  "members": [
+   {
+    "tag": "#GQY800PGP",
+    "name": "đạt 36",
+    "townhallLevel": 13,
+    "mapPosition": 10,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GVQJ0GJCQ",
+    "name": "nghiêm",
+    "townhallLevel": 11,
+    "mapPosition": 14,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#G2J9LLGC0",
+    "name": "Anhcông36",
+    "townhallLevel": 12,
+    "mapPosition": 13,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R9PVYL80L",
+    "name": "AnhLynh",
+    "townhallLevel": 9,
+    "mapPosition": 16,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#YV8G0Y0R9",
+    "name": "AD288",
+    "townhallLevel": 16,
+    "mapPosition": 5,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2QC8UU89J",
+    "name": "ANH_CÔNG36",
+    "townhallLevel": 14,
+    "mapPosition": 8,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#YP8P0GUP0",
+    "name": "lecaocuong",
+    "townhallLevel": 19,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#9V2U9QJ2L",
+    "name": "boniyd",
+    "townhallLevel": 15,
+    "mapPosition": 3,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#RYJQJVYL2",
+    "name": "cá vượt 007",
+    "townhallLevel": 9,
+    "mapPosition": 15,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QQ28GVCRG",
+    "name": "anhtáo",
+    "townhallLevel": 13,
+    "mapPosition": 9,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#9VPQCQ29V",
+    "name": "◌⑅●♡⋆♡LOVE♡⋆♡●⑅",
+    "townhallLevel": 15,
+    "mapPosition": 4,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QPUQY2VP8",
+    "name": "cá vượt",
+    "townhallLevel": 14,
+    "mapPosition": 6,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GJLCQ9QY0",
+    "name": "Đạt 09",
+    "townhallLevel": 17,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#Q2JPPLJCR",
+    "name": "tobias",
+    "townhallLevel": 14,
+    "mapPosition": 7,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GYQ9JV9P2",
+    "name": "anhlynh3004",
+    "townhallLevel": 13,
+    "mapPosition": 11,
+    "opponentAttacks": 0
+   }
+  ]
+ },
+ "opponent": {
+  "tag": "#2RC89P900",
+  "name": "Neo Sunrise",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/0XQiFJM9Cr45I0e_JVHY8LUa8VaMoFLDi2ZwpaR8TbM.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/0XQiFJM9Cr45I0e_JVHY8LUa8VaMoFLDi2ZwpaR8TbM.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/0XQiFJM9Cr45I0e_JVHY8LUa8VaMoFLDi2ZwpaR8TbM.png"
+  },
+  "clanLevel": 3,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0.0,
+  "members": [
+   {
+    "tag": "#LCJV2QC88",
+    "name": "Chaksi",
+    "townhallLevel": 12,
+    "mapPosition": 4,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QV0QP9JYU",
+    "name": "felix",
+    "townhallLevel": 7,
+    "mapPosition": 13,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#C0J8QL0R",
+    "name": "nuja",
+    "townhallLevel": 11,
+    "mapPosition": 7,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#LQJ88V8YY",
+    "name": "Kyra",
+    "townhallLevel": 11,
+    "mapPosition": 10,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#PYLVC9J8",
+    "name": "Marco",
+    "townhallLevel": 14,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#LU9QVUCQG",
+    "name": "Loni",
+    "townhallLevel": 14,
+    "mapPosition": 3,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#L0YYCPLQ8",
+    "name": "HOMEFRONT",
+    "townhallLevel": 15,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#LVLLY0QPC",
+    "name": "Marc",
+    "townhallLevel": 11,
+    "mapPosition": 8,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#RP299VJ8L",
+    "name": "annE",
+    "townhallLevel": 6,
+    "mapPosition": 14,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QULLQPYYJ",
+    "name": "atze",
+    "townhallLevel": 11,
+    "mapPosition": 11,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QGGQRVVP9",
+    "name": "Dark_Snowy",
+    "townhallLevel": 11,
+    "mapPosition": 6,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#RPLJ2VQ9J",
+    "name": "Ambooos91",
+    "townhallLevel": 8,
+    "mapPosition": 12,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#RLYPQLCYG",
+    "name": "Gaara",
+    "townhallLevel": 4,
+    "mapPosition": 15,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#RPVY9RCRV",
+    "name": "Rootstar",
+    "townhallLevel": 11,
+    "mapPosition": 5,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QL0ULQVQQ",
+    "name": "princessa",
+    "townhallLevel": 11,
+    "mapPosition": 9,
+    "opponentAttacks": 0
+   }
+  ]
+ },
+ "warStartTime": "20261208T112306.000Z",
+ "warTag": "#8JLY0GVVQ"
+}

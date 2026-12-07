@@ -1,5 +1,5 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "preparationStartTime": "20261205T111236.000Z",
  "startTime": "20261206T111235.000Z",
@@ -39,7 +39,7 @@
     "name": "lastank",
     "townhallLevel": 12,
     "mapPosition": 14,
-    "opponentAttacks": 1,
+    "opponentAttacks": 2,
     "bestOpponentAttack": {
      "attackerTag": "#RP22CVYP9",
      "defenderTag": "#GR9VL99CL",
@@ -79,7 +79,15 @@
       "duration": 65
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#QG2UV8JQ8",
+     "defenderTag": "#R99Q9L0L8",
+     "stars": 1,
+     "destructionPercentage": 74,
+     "order": 19,
+     "duration": 103
+    }
    },
    {
     "tag": "#YLJCYRPYP",
@@ -289,9 +297,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/t-Bfvzh2AI3-IHpQ0NQAZ9g-GbwuLMaXMRK4uonms9I.png"
   },
   "clanLevel": 4,
-  "attacks": 8,
-  "stars": 17,
-  "destructionPercentage": 40.266666666666666,
+  "attacks": 10,
+  "stars": 18,
+  "destructionPercentage": 45.2,
   "members": [
    {
     "tag": "#G092GJ88U",
@@ -305,6 +313,16 @@
     "name": "kurd",
     "townhallLevel": 11,
     "mapPosition": 4,
+    "attacks": [
+     {
+      "attackerTag": "#QG2UV8JQ8",
+      "defenderTag": "#R99Q9L0L8",
+      "stars": 1,
+      "destructionPercentage": 74,
+      "order": 19,
+      "duration": 103
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#P9Y8G2GRY",
@@ -466,6 +484,16 @@
     "name": "morteza",
     "townhallLevel": 10,
     "mapPosition": 8,
+    "attacks": [
+     {
+      "attackerTag": "#R98CYU892",
+      "defenderTag": "#GR9VL99CL",
+      "stars": 1,
+      "destructionPercentage": 54,
+      "order": 20,
+      "duration": 70
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#LQ0JCJYQP",
