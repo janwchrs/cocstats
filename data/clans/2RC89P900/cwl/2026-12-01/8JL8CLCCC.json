@@ -1,9 +1,9 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "preparationStartTime": "20261206T111243.000Z",
  "startTime": "20261207T111241.000Z",
- "endTime": "20261208T111241.000Z",
+ "endTime": "20261208T114528.000Z",
  "clan": {
   "tag": "#2J9GVCYUU",
   "name": "Sinners",
@@ -13,15 +13,25 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/ZQBqpyAAT0_nuBybWVqELLZJe8Doqf1U-I4c1wvrb7o.png"
   },
   "clanLevel": 5,
-  "attacks": 8,
-  "stars": 20,
-  "destructionPercentage": 49.53333333333333,
+  "attacks": 9,
+  "stars": 22,
+  "destructionPercentage": 54.4,
   "members": [
    {
     "tag": "#PQPL9JJR",
     "name": "spartacus",
     "townhallLevel": 12,
     "mapPosition": 7,
+    "attacks": [
+     {
+      "attackerTag": "#PQPL9JJR",
+      "defenderTag": "#QUJG0U029",
+      "stars": 2,
+      "destructionPercentage": 73,
+      "order": 12,
+      "duration": 89
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -324,7 +334,15 @@
     "name": "Muslim",
     "townhallLevel": 13,
     "mapPosition": 7,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#PQPL9JJR",
+     "defenderTag": "#QUJG0U029",
+     "stars": 2,
+     "destructionPercentage": 73,
+     "order": 12,
+     "duration": 89
+    }
    },
    {
     "tag": "#QUU2GPY88",

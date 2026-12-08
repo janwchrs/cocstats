@@ -1,9 +1,9 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "preparationStartTime": "20261206T111245.000Z",
  "startTime": "20261207T111243.000Z",
- "endTime": "20261208T111243.000Z",
+ "endTime": "20261208T114557.000Z",
  "clan": {
   "tag": "#2GL88QJ9Q",
   "name": "no hates clan❤️",
@@ -217,7 +217,15 @@
       "duration": 93
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#R9C08P9U9",
+     "defenderTag": "#R09GG2LC2",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 26,
+     "duration": 133
+    }
    },
    {
     "tag": "#GUR92G0RR",
@@ -355,9 +363,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/t-Bfvzh2AI3-IHpQ0NQAZ9g-GbwuLMaXMRK4uonms9I.png"
   },
   "clanLevel": 4,
-  "attacks": 10,
-  "stars": 21,
-  "destructionPercentage": 53.333333333333336,
+  "attacks": 11,
+  "stars": 24,
+  "destructionPercentage": 60.0,
   "members": [
    {
     "tag": "#G092GJ88U",
@@ -509,6 +517,16 @@
     "name": "CAPLAN",
     "townhallLevel": 15,
     "mapPosition": 1,
+    "attacks": [
+     {
+      "attackerTag": "#R9C08P9U9",
+      "defenderTag": "#R09GG2LC2",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 26,
+      "duration": 133
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#Q0J9GCGQ9",

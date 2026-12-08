@@ -1,0 +1,249 @@
+{
+ "state": "preparation",
+ "teamSize": 15,
+ "preparationStartTime": "20261207T225016.000Z",
+ "startTime": "20261208T232313.000Z",
+ "endTime": "20261209T232313.000Z",
+ "clan": {
+  "tag": "#80LRPQ9C",
+  "name": "les deserteurs",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/3igMxMz0V6-vhFHOh06waUoOK6ZNCYVb35BzQlGG1pI.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/3igMxMz0V6-vhFHOh06waUoOK6ZNCYVb35BzQlGG1pI.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/3igMxMz0V6-vhFHOh06waUoOK6ZNCYVb35BzQlGG1pI.png"
+  },
+  "clanLevel": 32,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0.0,
+  "members": [
+   {
+    "tag": "#QUYV0PY2",
+    "name": "Sgaeg 02",
+    "townhallLevel": 19,
+    "mapPosition": 6,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#22Y02U0JU",
+    "name": "greg80",
+    "townhallLevel": 19,
+    "mapPosition": 3,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#Y2J0VVPJ",
+    "name": "Ragnar",
+    "townhallLevel": 19,
+    "mapPosition": 8,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#VJUVRRQ9",
+    "name": "le killer",
+    "townhallLevel": 16,
+    "mapPosition": 25,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#220LPRPJ0",
+    "name": "elo&jul",
+    "townhallLevel": 19,
+    "mapPosition": 10,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2LV00QGUR",
+    "name": "Le Bourgeois",
+    "townhallLevel": 16,
+    "mapPosition": 21,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2GYCQPCRY",
+    "name": "luca",
+    "townhallLevel": 19,
+    "mapPosition": 5,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P2CCJ8JJC",
+    "name": "John_Lep",
+    "townhallLevel": 18,
+    "mapPosition": 11,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#RGUP9PV9",
+    "name": "luca",
+    "townhallLevel": 16,
+    "mapPosition": 26,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#8QJ28GRJP",
+    "name": "nico77450",
+    "townhallLevel": 19,
+    "mapPosition": 9,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2VQP0QRRC",
+    "name": "feus 2",
+    "townhallLevel": 19,
+    "mapPosition": 7,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#J2UC2P00",
+    "name": "simon22150",
+    "townhallLevel": 19,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#22JL0JUJ",
+    "name": "Björn",
+    "townhallLevel": 18,
+    "mapPosition": 12,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#29PYUPQLV",
+    "name": "feus",
+    "townhallLevel": 19,
+    "mapPosition": 4,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#9G0P0G9UU",
+    "name": "Khaos",
+    "townhallLevel": 17,
+    "mapPosition": 18,
+    "opponentAttacks": 0
+   }
+  ]
+ },
+ "opponent": {
+  "tag": "#2R9JP0R8R",
+  "name": "THE PEACE 15",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/k9OjtsYY1RnBUBnUDPOcJrynkqPz8OeM6F0c-lKbXlw.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/k9OjtsYY1RnBUBnUDPOcJrynkqPz8OeM6F0c-lKbXlw.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/k9OjtsYY1RnBUBnUDPOcJrynkqPz8OeM6F0c-lKbXlw.png"
+  },
+  "clanLevel": 13,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0.0,
+  "members": [
+   {
+    "tag": "#PQCP90JQG",
+    "name": "Langmangubot",
+    "townhallLevel": 17,
+    "mapPosition": 12,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#LGRG222P2",
+    "name": "Joker❤️",
+    "townhallLevel": 16,
+    "mapPosition": 14,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#PRPRJPP2R",
+    "name": "mangubotgerio",
+    "townhallLevel": 17,
+    "mapPosition": 4,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#29VUJ8L8P",
+    "name": "jongkix",
+    "townhallLevel": 17,
+    "mapPosition": 9,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#PLVVJUG0R",
+    "name": "Lario47",
+    "townhallLevel": 17,
+    "mapPosition": 6,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#Y9290J2VP",
+    "name": "snakeeater",
+    "townhallLevel": 17,
+    "mapPosition": 10,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#92YV9LYCV",
+    "name": "The PEACE",
+    "townhallLevel": 19,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#988V2JV0U",
+    "name": "Langging",
+    "townhallLevel": 17,
+    "mapPosition": 3,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P9VQYCR8U",
+    "name": "GamayPeroYayay",
+    "townhallLevel": 17,
+    "mapPosition": 7,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#9CJGJQUYV",
+    "name": "A.47",
+    "townhallLevel": 15,
+    "mapPosition": 15,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#9028L0282",
+    "name": "47z",
+    "townhallLevel": 17,
+    "mapPosition": 5,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#YYL289CUL",
+    "name": "kidlat",
+    "townhallLevel": 17,
+    "mapPosition": 13,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#92LY0RYC9",
+    "name": "Rico",
+    "townhallLevel": 17,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#90LLGPG29",
+    "name": "Langgin2",
+    "townhallLevel": 17,
+    "mapPosition": 8,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#8JR0JLG0Q",
+    "name": "Gerio",
+    "townhallLevel": 17,
+    "mapPosition": 11,
+    "opponentAttacks": 0
+   }
+  ]
+ },
+ "warStartTime": "20261208T232313.000Z",
+ "warTag": "#8JLL9VV2R"
+}

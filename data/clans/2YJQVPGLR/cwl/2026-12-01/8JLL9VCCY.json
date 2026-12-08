@@ -1,0 +1,249 @@
+{
+ "state": "preparation",
+ "teamSize": 15,
+ "preparationStartTime": "20261207T225015.000Z",
+ "startTime": "20261208T232300.000Z",
+ "endTime": "20261209T232300.000Z",
+ "clan": {
+  "tag": "#20QLYCLQ8",
+  "name": "الملوك",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/iL5bvlfj7mekxYqnsDV2rmSK85-UChyDQA-HN8ayIhU.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/iL5bvlfj7mekxYqnsDV2rmSK85-UChyDQA-HN8ayIhU.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/iL5bvlfj7mekxYqnsDV2rmSK85-UChyDQA-HN8ayIhU.png"
+  },
+  "clanLevel": 22,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0.0,
+  "members": [
+   {
+    "tag": "#QPGRQJ80P",
+    "name": "jap 72",
+    "townhallLevel": 18,
+    "mapPosition": 12,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#8PLYYCGV",
+    "name": "MR.X",
+    "townhallLevel": 19,
+    "mapPosition": 8,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QV88QLPR9",
+    "name": "عبدالله السرحان",
+    "townhallLevel": 18,
+    "mapPosition": 26,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#LVQLVLVRL",
+    "name": "ENG_M7MD",
+    "townhallLevel": 18,
+    "mapPosition": 19,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#8UPJUPJ2R",
+    "name": "ابو رعدو",
+    "townhallLevel": 18,
+    "mapPosition": 9,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#9VCR8ULU2",
+    "name": "ABOALMAJD",
+    "townhallLevel": 19,
+    "mapPosition": 5,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#8V0UQ90RU",
+    "name": "彡۝لابأس۝彡",
+    "townhallLevel": 18,
+    "mapPosition": 13,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P2LJ9JV2Y",
+    "name": "حيدر زعيم",
+    "townhallLevel": 18,
+    "mapPosition": 6,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QCRR00809",
+    "name": "Abo sobh",
+    "townhallLevel": 18,
+    "mapPosition": 23,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QJY9VQC28",
+    "name": "HAIDER",
+    "townhallLevel": 19,
+    "mapPosition": 25,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#YUP0RPQQG",
+    "name": "اللاعب",
+    "townhallLevel": 19,
+    "mapPosition": 3,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#8CGPPYJL",
+    "name": "يبقى الامل",
+    "townhallLevel": 19,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GLP2CJVJR",
+    "name": "jak",
+    "townhallLevel": 18,
+    "mapPosition": 18,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#YLL0YVCVU",
+    "name": "✌✌ حرب ✌✌",
+    "townhallLevel": 18,
+    "mapPosition": 16,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#98RPPRCG9",
+    "name": "Abu Khaled",
+    "townhallLevel": 19,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   }
+  ]
+ },
+ "opponent": {
+  "tag": "#2YUR92CRR",
+  "name": "داداشیا",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/79M8QxFPhua4QWOHqimB0-qjeI5A8Wgwac1KEvtsy3w.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/79M8QxFPhua4QWOHqimB0-qjeI5A8Wgwac1KEvtsy3w.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/79M8QxFPhua4QWOHqimB0-qjeI5A8Wgwac1KEvtsy3w.png"
+  },
+  "clanLevel": 25,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0.0,
+  "members": [
+   {
+    "tag": "#LC28UJUQ8",
+    "name": "mohammad❤️",
+    "townhallLevel": 19,
+    "mapPosition": 8,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QUV89RQ0P",
+    "name": "jumbo leader",
+    "townhallLevel": 17,
+    "mapPosition": 28,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#G29GL02CU",
+    "name": "AIZEN",
+    "townhallLevel": 18,
+    "mapPosition": 17,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QUQRLJQRJ",
+    "name": "Reza zed",
+    "townhallLevel": 19,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#Q9JLJPYRY",
+    "name": "fateme",
+    "townhallLevel": 19,
+    "mapPosition": 9,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#Q99VCPLYV",
+    "name": "ارادت خاص",
+    "townhallLevel": 19,
+    "mapPosition": 4,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#G2YLQ9YUJ",
+    "name": "®eza Zed¥",
+    "townhallLevel": 19,
+    "mapPosition": 3,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QJPJ8VLL8",
+    "name": "Amir khan",
+    "townhallLevel": 19,
+    "mapPosition": 10,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#92Q2R9JCV",
+    "name": "mohammad",
+    "townhallLevel": 19,
+    "mapPosition": 6,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2GQGGYLVY",
+    "name": "PANTHER",
+    "townhallLevel": 18,
+    "mapPosition": 15,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2G8ULURYR",
+    "name": "¥Mohammad¥",
+    "townhallLevel": 19,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2VLC90RRY",
+    "name": "Zodiac",
+    "townhallLevel": 18,
+    "mapPosition": 18,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QU89UGL09",
+    "name": "❤️¥مجید¥❤️",
+    "townhallLevel": 19,
+    "mapPosition": 7,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2RL0C2JPP",
+    "name": "¥petros¥",
+    "townhallLevel": 19,
+    "mapPosition": 5,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#G2YC28YCU",
+    "name": "afg",
+    "townhallLevel": 19,
+    "mapPosition": 11,
+    "opponentAttacks": 0
+   }
+  ]
+ },
+ "warStartTime": "20261208T232300.000Z",
+ "warTag": "#8JLL9VCCY"
+}

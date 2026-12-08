@@ -1,9 +1,9 @@
 {
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "preparationStartTime": "20261207T112304.000Z",
- "startTime": "20261208T112303.000Z",
- "endTime": "20261209T112303.000Z",
+ "startTime": "20261208T115617.000Z",
+ "endTime": "20261209T115617.000Z",
  "clan": {
   "tag": "#VUUYC8QP",
   "name": "كنق العرب",
@@ -13,15 +13,25 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/1Q84dGwmA8X0I7t1PGoL1keU5x1znFp2Wfcjnb6VKQQ.png"
   },
   "clanLevel": 7,
-  "attacks": 0,
-  "stars": 0,
-  "destructionPercentage": 0.0,
+  "attacks": 2,
+  "stars": 6,
+  "destructionPercentage": 13.333333333333334,
   "members": [
    {
     "tag": "#Q8C9VGQVQ",
     "name": "fhedan",
     "townhallLevel": 16,
     "mapPosition": 3,
+    "attacks": [
+     {
+      "attackerTag": "#Q8C9VGQVQ",
+      "defenderTag": "#R00R8J8JU",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 2,
+      "duration": 84
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -78,13 +88,31 @@
     "name": "القبطان",
     "townhallLevel": 12,
     "mapPosition": 10,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#R2YQGV0QC",
+     "defenderTag": "#9CCLC0QU8",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 5,
+     "duration": 135
+    }
    },
    {
     "tag": "#908PQGCC8",
     "name": "طلال",
     "townhallLevel": 13,
     "mapPosition": 8,
+    "attacks": [
+     {
+      "attackerTag": "#908PQGCC8",
+      "defenderTag": "#RP22CVYP9",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 6,
+      "duration": 96
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -92,21 +120,45 @@
     "name": "Dexter",
     "townhallLevel": 10,
     "mapPosition": 15,
-    "opponentAttacks": 0
+    "opponentAttacks": 3,
+    "bestOpponentAttack": {
+     "attackerTag": "#R8QJY9G0V",
+     "defenderTag": "#PJYG8Q9RG",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 8,
+     "duration": 109
+    }
    },
    {
     "tag": "#G88C0LCLU",
     "name": "S o p r n o s",
     "townhallLevel": 11,
     "mapPosition": 12,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#R00R8J8JU",
+     "defenderTag": "#G88C0LCLU",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 1,
+     "duration": 102
+    }
    },
    {
     "tag": "#8899YGJ8C",
     "name": "kink alhrbe",
     "townhallLevel": 10,
     "mapPosition": 13,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#GJGJ8QVG8",
+     "defenderTag": "#8899YGJ8C",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 7,
+     "duration": 74
+    }
    },
    {
     "tag": "#9Q0UPJCQJ",
@@ -120,7 +172,15 @@
     "name": "Faisal",
     "townhallLevel": 12,
     "mapPosition": 11,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#GVY0G8PJ9",
+     "defenderTag": "#Q889P0UVG",
+     "stars": 2,
+     "destructionPercentage": 67,
+     "order": 3,
+     "duration": 128
+    }
    }
   ]
  },
@@ -133,9 +193,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/t-Bfvzh2AI3-IHpQ0NQAZ9g-GbwuLMaXMRK4uonms9I.png"
   },
   "clanLevel": 4,
-  "attacks": 0,
-  "stars": 0,
-  "destructionPercentage": 0.0,
+  "attacks": 6,
+  "stars": 14,
+  "destructionPercentage": 31.133333333333333,
   "members": [
    {
     "tag": "#G092GJ88U",
@@ -156,6 +216,16 @@
     "name": "alexia",
     "townhallLevel": 7,
     "mapPosition": 15,
+    "attacks": [
+     {
+      "attackerTag": "#R8CRYVCQV",
+      "defenderTag": "#PJYG8Q9RG",
+      "stars": 0,
+      "destructionPercentage": 3,
+      "order": 4,
+      "duration": 34
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -163,6 +233,16 @@
     "name": "783",
     "townhallLevel": 12,
     "mapPosition": 2,
+    "attacks": [
+     {
+      "attackerTag": "#R2YQGV0QC",
+      "defenderTag": "#9CCLC0QU8",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 5,
+      "duration": 135
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -170,6 +250,16 @@
     "name": "MMD",
     "townhallLevel": 10,
     "mapPosition": 10,
+    "attacks": [
+     {
+      "attackerTag": "#R8QJY9G0V",
+      "defenderTag": "#PJYG8Q9RG",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 8,
+      "duration": 109
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -198,7 +288,15 @@
     "name": "nasim",
     "townhallLevel": 11,
     "mapPosition": 5,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#908PQGCC8",
+     "defenderTag": "#RP22CVYP9",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 6,
+     "duration": 96
+    }
    },
    {
     "tag": "#RYQU0JG9P",
@@ -226,6 +324,16 @@
     "name": "HOSSIN",
     "townhallLevel": 11,
     "mapPosition": 9,
+    "attacks": [
+     {
+      "attackerTag": "#GJGJ8QVG8",
+      "defenderTag": "#8899YGJ8C",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 7,
+      "duration": 74
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -233,6 +341,16 @@
     "name": "OnyxOcean",
     "townhallLevel": 11,
     "mapPosition": 6,
+    "attacks": [
+     {
+      "attackerTag": "#GVY0G8PJ9",
+      "defenderTag": "#Q889P0UVG",
+      "stars": 2,
+      "destructionPercentage": 67,
+      "order": 3,
+      "duration": 128
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -240,10 +358,28 @@
     "name": "Sama",
     "townhallLevel": 11,
     "mapPosition": 3,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#R00R8J8JU",
+      "defenderTag": "#G88C0LCLU",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 1,
+      "duration": 102
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#Q8C9VGQVQ",
+     "defenderTag": "#R00R8J8JU",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 2,
+     "duration": 84
+    }
    }
   ]
  },
- "warStartTime": "20261208T112303.000Z",
+ "warStartTime": "20261208T115617.000Z",
  "warTag": "#8JLY0GJ0R"
 }

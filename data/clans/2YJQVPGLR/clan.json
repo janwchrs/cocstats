@@ -17,7 +17,7 @@
  },
  "clanLevel": 19,
  "clanPoints": 91100,
- "clanBuilderBasePoints": 34506,
+ "clanBuilderBasePoints": 34512,
  "clanCapitalPoints": 2695,
  "capitalLeague": {
   "id": 85000013,
@@ -62,7 +62,7 @@
    "trophies": 0,
    "builderBaseTrophies": 4267,
    "clanRank": 1,
-   "previousClanRank": 2,
+   "previousClanRank": 1,
    "donations": 661,
    "donationsReceived": 520,
    "playerHouse": {
@@ -116,9 +116,9 @@
    "trophies": 0,
    "builderBaseTrophies": 3782,
    "clanRank": 2,
-   "previousClanRank": 1,
-   "donations": 1109,
-   "donationsReceived": 1462,
+   "previousClanRank": 2,
+   "donations": 1168,
+   "donationsReceived": 1521,
    "playerHouse": {
     "elements": [
      {
@@ -171,7 +171,7 @@
    "clanRank": 3,
    "previousClanRank": 3,
    "donations": 64,
-   "donationsReceived": 119,
+   "donationsReceived": 178,
    "playerHouse": {
     "elements": [
      {
@@ -198,6 +198,59 @@
    }
   },
   {
+   "tag": "#L9PVP880Y",
+   "name": "Nemo",
+   "role": "member",
+   "townHallLevel": 18,
+   "expLevel": 195,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000032,
+    "name": "Electro League 32",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png"
+    }
+   },
+   "trophies": 456,
+   "builderBaseTrophies": 3200,
+   "clanRank": 4,
+   "previousClanRank": 4,
+   "donations": 53,
+   "donationsReceived": 0,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000002
+     },
+     {
+      "type": "walls",
+      "id": 82000049
+     },
+     {
+      "type": "roof",
+      "id": 82000016
+     },
+     {
+      "type": "decoration",
+      "id": 82000063
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000026,
+    "name": "Steel League III"
+   }
+  },
+  {
    "tag": "#JL09Q2RJ",
    "name": "Жако",
    "role": "leader",
@@ -221,10 +274,10 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 2828,
-   "clanRank": 4,
-   "previousClanRank": 7,
+   "clanRank": 5,
+   "previousClanRank": 5,
    "donations": 123,
-   "donationsReceived": 236,
+   "donationsReceived": 295,
    "playerHouse": {
     "elements": [
      {
@@ -275,9 +328,9 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 3653,
-   "clanRank": 5,
-   "previousClanRank": 8,
-   "donations": 136,
+   "clanRank": 6,
+   "previousClanRank": 6,
+   "donations": 228,
    "donationsReceived": 57,
    "playerHouse": {
     "elements": [
@@ -305,59 +358,6 @@
    }
   },
   {
-   "tag": "#L9PVP880Y",
-   "name": "Nemo",
-   "role": "member",
-   "townHallLevel": 18,
-   "expLevel": 195,
-   "league": {
-    "id": 29000000,
-    "name": "Unranked",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-    }
-   },
-   "leagueTier": {
-    "id": 105000032,
-    "name": "Electro League 32",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leaguetiers/125/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png",
-     "large": "https://api-assets.clashofclans.com/leaguetiers/326/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png"
-    }
-   },
-   "trophies": 0,
-   "builderBaseTrophies": 3200,
-   "clanRank": 6,
-   "previousClanRank": 4,
-   "donations": 53,
-   "donationsReceived": 0,
-   "playerHouse": {
-    "elements": [
-     {
-      "type": "ground",
-      "id": 82000002
-     },
-     {
-      "type": "walls",
-      "id": 82000049
-     },
-     {
-      "type": "roof",
-      "id": 82000016
-     },
-     {
-      "type": "decoration",
-      "id": 82000063
-     }
-    ]
-   },
-   "builderBaseLeague": {
-    "id": 44000026,
-    "name": "Steel League III"
-   }
-  },
-  {
    "tag": "#P0LG9JRGL",
    "name": "TSCHASDIN",
    "role": "admin",
@@ -379,10 +379,10 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png"
     }
    },
-   "trophies": 12,
+   "trophies": 173,
    "builderBaseTrophies": 3029,
    "clanRank": 7,
-   "previousClanRank": 5,
+   "previousClanRank": 7,
    "donations": 453,
    "donationsReceived": 0,
    "playerHouse": {
@@ -432,12 +432,12 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png"
     }
    },
-   "trophies": 0,
+   "trophies": 48,
    "builderBaseTrophies": 3068,
    "clanRank": 8,
-   "previousClanRank": 6,
+   "previousClanRank": 8,
    "donations": 256,
-   "donationsReceived": 380,
+   "donationsReceived": 439,
    "playerHouse": {
     "elements": [
      {
@@ -485,12 +485,12 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png"
     }
    },
-   "trophies": 70,
+   "trophies": 91,
    "builderBaseTrophies": 3499,
    "clanRank": 9,
    "previousClanRank": 9,
-   "donations": 519,
-   "donationsReceived": 1199,
+   "donations": 575,
+   "donationsReceived": 1377,
    "playerHouse": {
     "elements": [
      {
@@ -538,7 +538,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png"
     }
    },
-   "trophies": 0,
+   "trophies": 56,
    "builderBaseTrophies": 2856,
    "clanRank": 10,
    "previousClanRank": 10,
@@ -591,7 +591,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png"
     }
    },
-   "trophies": 0,
+   "trophies": 9,
    "builderBaseTrophies": 2906,
    "clanRank": 11,
    "previousClanRank": 11,
@@ -644,11 +644,11 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png"
     }
    },
-   "trophies": 29,
+   "trophies": 59,
    "builderBaseTrophies": 3705,
    "clanRank": 12,
-   "previousClanRank": 13,
-   "donations": 126,
+   "previousClanRank": 12,
+   "donations": 185,
    "donationsReceived": 386,
    "playerHouse": {
     "elements": [
@@ -697,10 +697,10 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png"
     }
    },
-   "trophies": 15,
+   "trophies": 40,
    "builderBaseTrophies": 3420,
    "clanRank": 13,
-   "previousClanRank": 12,
+   "previousClanRank": 13,
    "donations": 573,
    "donationsReceived": 256,
    "playerHouse": {
@@ -750,11 +750,11 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
     }
    },
-   "trophies": 0,
+   "trophies": 17,
    "builderBaseTrophies": 3331,
    "clanRank": 14,
    "previousClanRank": 14,
-   "donations": 464,
+   "donations": 523,
    "donationsReceived": 0,
    "playerHouse": {
     "elements": [
@@ -857,10 +857,10 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 3090,
+   "builderBaseTrophies": 3113,
    "clanRank": 16,
    "previousClanRank": 16,
-   "donations": 325,
+   "donations": 414,
    "donationsReceived": 0,
    "playerHouse": {
     "elements": [
@@ -892,7 +892,7 @@
    "name": "[4k]Notuto",
    "role": "member",
    "townHallLevel": 17,
-   "expLevel": 191,
+   "expLevel": 192,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -909,7 +909,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/yIfqSgrhiYRcuMbAPCoeCj1FTmfylCLxnrAljEZc8K0.png"
     }
    },
-   "trophies": 40,
+   "trophies": 108,
    "builderBaseTrophies": 2961,
    "clanRank": 17,
    "previousClanRank": 17,
@@ -962,7 +962,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/yIfqSgrhiYRcuMbAPCoeCj1FTmfylCLxnrAljEZc8K0.png"
     }
    },
-   "trophies": 13,
+   "trophies": 40,
    "builderBaseTrophies": 2854,
    "clanRank": 18,
    "previousClanRank": 18,
@@ -1051,7 +1051,7 @@
    "name": "jajaja",
    "role": "member",
    "townHallLevel": 17,
-   "expLevel": 212,
+   "expLevel": 213,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1068,7 +1068,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/vxV7LI0votsz0_n-8lW-Lag96D5HwKsEgEk_7247zC4.png"
     }
    },
-   "trophies": 15,
+   "trophies": 147,
    "builderBaseTrophies": 4711,
    "clanRank": 20,
    "previousClanRank": 20,
@@ -1228,7 +1228,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/uizNRh8glQZuAbLdCa-EQSf3oJnge3nqoXHjtQ6O8pw.png"
     }
    },
-   "trophies": 0,
+   "trophies": 38,
    "builderBaseTrophies": 3252,
    "clanRank": 23,
    "previousClanRank": 23,
@@ -1264,7 +1264,7 @@
    "name": "boss",
    "role": "member",
    "townHallLevel": 16,
-   "expLevel": 83,
+   "expLevel": 84,
    "league": {
     "id": 29000000,
     "name": "Unranked",
