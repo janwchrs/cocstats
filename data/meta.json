@@ -1,12 +1,18 @@
 {
- "updated": "2026-12-07T21:28:49Z",
+ "updated": "2026-12-08T07:15:25Z",
  "players": [
   "#RYCJ9QCC9",
   "#PLGQUCGLJ"
  ],
- "clans": [
-  "#2RC89P900",
-  "#2YJQVPGLR"
- ],
- "errors": []
+ "clans": [],
+ "errors": [
+  "Gold Pass: Fehler 500 (unknownException)",
+  "Spieler #RYCJ9QCC9: Fehler 500 (unknownException)",
+  "Spieler #PLGQUCGLJ: Fehler 500 (unknownException)",
+  "Rangliste global/players-builder-base: Fehler 500 (unknownException)",
+  "Rangliste global/capitals: Fehler 500 (unknownException)",
+  "Rangliste global/clans: Fehler 500 (unknownException)",
+  "Rangliste global/clans-builder-base: Fehler 500 (unknownException)",
+  "Rangliste global/players: Fehler 500 (unknownException)"
+ ]
 }
