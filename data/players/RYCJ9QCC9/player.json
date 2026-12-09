@@ -9,7 +9,7 @@
  "attackWins": 0,
  "defenseWins": 0,
  "builderHallLevel": 6,
- "builderBaseTrophies": 1524,
+ "builderBaseTrophies": 1648,
  "bestBuilderBaseTrophies": 1699,
  "role": "member",
  "warPreference": "in",
@@ -35,8 +35,8 @@
   }
  },
  "builderBaseLeague": {
-  "id": 44000015,
-  "name": "Copper League V"
+  "id": 44000016,
+  "name": "Copper League IV"
  },
  "currentLeagueGroupTag": "#9PY9PYL",
  "currentLeagueSeasonId": 1796619600,
@@ -73,10 +73,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 2,
-   "value": 262,
+   "value": 263,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 262",
+   "completionInfo": "Total obstacles removed: 263",
    "village": "home"
   },
   {
@@ -288,11 +288,11 @@
   },
   {
    "name": "Un-Build It",
-   "stars": 1,
-   "value": 97,
-   "target": 100,
-   "info": "Destroy 100 Builder Halls in Builder Battles",
-   "completionInfo": "Total Builder Halls destroyed: 97",
+   "stars": 2,
+   "value": 107,
+   "target": 2000,
+   "info": "Destroy 2000 Builder Halls in Builder Battles",
+   "completionInfo": "Total Builder Halls destroyed: 107",
    "village": "builderBase"
   },
   {

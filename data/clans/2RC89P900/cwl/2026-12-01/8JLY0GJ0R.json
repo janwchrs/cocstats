@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/1Q84dGwmA8X0I7t1PGoL1keU5x1znFp2Wfcjnb6VKQQ.png"
   },
   "clanLevel": 7,
-  "attacks": 2,
-  "stars": 6,
-  "destructionPercentage": 13.333333333333334,
+  "attacks": 7,
+  "stars": 21,
+  "destructionPercentage": 46.666666666666664,
   "members": [
    {
     "tag": "#Q8C9VGQVQ",
@@ -39,6 +39,16 @@
     "name": "SIR SAUD",
     "townhallLevel": 13,
     "mapPosition": 9,
+    "attacks": [
+     {
+      "attackerTag": "#LVQJPRYR0",
+      "defenderTag": "#RYQU0JG9P",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 12,
+      "duration": 72
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -46,6 +56,16 @@
     "name": "تايقر",
     "townhallLevel": 19,
     "mapPosition": 1,
+    "attacks": [
+     {
+      "attackerTag": "#PJJV2JU",
+      "defenderTag": "#R9C08P9U9",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 13,
+      "duration": 76
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -60,6 +80,16 @@
     "name": "ذيبان",
     "townhallLevel": 15,
     "mapPosition": 4,
+    "attacks": [
+     {
+      "attackerTag": "#2L9YU2PGQ",
+      "defenderTag": "#QG2UV8JQ8",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 14,
+      "duration": 63
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -67,6 +97,16 @@
     "name": "3z",
     "townhallLevel": 16,
     "mapPosition": 2,
+    "attacks": [
+     {
+      "attackerTag": "#LR9LJRC8U",
+      "defenderTag": "#R8CRYVCQV",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 11,
+      "duration": 37
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -74,6 +114,16 @@
     "name": "Muslim",
     "townhallLevel": 13,
     "mapPosition": 7,
+    "attacks": [
+     {
+      "attackerTag": "#QUJG0U029",
+      "defenderTag": "#G092GJ88U",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 15,
+      "duration": 28
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -81,7 +131,15 @@
     "name": "بابلو سكوبار",
     "townhallLevel": 10,
     "mapPosition": 14,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#RP22CVYP9",
+     "defenderTag": "#QUU2GPY88",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 9,
+     "duration": 83
+    }
    },
    {
     "tag": "#9CCLC0QU8",
@@ -113,7 +171,15 @@
       "duration": 96
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#R9C08P9U9",
+     "defenderTag": "#908PQGCC8",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 10,
+     "duration": 95
+    }
    },
    {
     "tag": "#PJYG8Q9RG",
@@ -193,23 +259,39 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/t-Bfvzh2AI3-IHpQ0NQAZ9g-GbwuLMaXMRK4uonms9I.png"
   },
   "clanLevel": 4,
-  "attacks": 6,
-  "stars": 14,
-  "destructionPercentage": 31.133333333333333,
+  "attacks": 8,
+  "stars": 20,
+  "destructionPercentage": 44.46666666666667,
   "members": [
    {
     "tag": "#G092GJ88U",
     "name": "SAKURA",
     "townhallLevel": 8,
     "mapPosition": 14,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#QUJG0U029",
+     "defenderTag": "#G092GJ88U",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 15,
+     "duration": 28
+    }
    },
    {
     "tag": "#QG2UV8JQ8",
     "name": "kurd",
     "townhallLevel": 11,
     "mapPosition": 4,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#2L9YU2PGQ",
+     "defenderTag": "#QG2UV8JQ8",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 14,
+     "duration": 63
+    }
    },
    {
     "tag": "#R8CRYVCQV",
@@ -226,7 +308,15 @@
       "duration": 34
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#LR9LJRC8U",
+     "defenderTag": "#R8CRYVCQV",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 11,
+     "duration": 37
+    }
    },
    {
     "tag": "#R2YQGV0QC",
@@ -281,13 +371,41 @@
     "name": "CAPLAN",
     "townhallLevel": 15,
     "mapPosition": 1,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#R9C08P9U9",
+      "defenderTag": "#908PQGCC8",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 10,
+      "duration": 95
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#PJJV2JU",
+     "defenderTag": "#R9C08P9U9",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 13,
+     "duration": 76
+    }
    },
    {
     "tag": "#RP22CVYP9",
     "name": "nasim",
     "townhallLevel": 11,
     "mapPosition": 5,
+    "attacks": [
+     {
+      "attackerTag": "#RP22CVYP9",
+      "defenderTag": "#QUU2GPY88",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 9,
+      "duration": 83
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#908PQGCC8",
@@ -303,7 +421,15 @@
     "name": "محسن",
     "townhallLevel": 10,
     "mapPosition": 11,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#LVQJPRYR0",
+     "defenderTag": "#RYQU0JG9P",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 12,
+     "duration": 72
+    }
    },
    {
     "tag": "#R98CYU892",

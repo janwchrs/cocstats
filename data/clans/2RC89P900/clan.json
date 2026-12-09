@@ -17,7 +17,7 @@
  },
  "clanLevel": 3,
  "clanPoints": 14700,
- "clanBuilderBasePoints": 18344,
+ "clanBuilderBasePoints": 18356,
  "clanCapitalPoints": 593,
  "capitalLeague": {
   "id": 85000002,
@@ -41,7 +41,7 @@
    "name": "Marco",
    "role": "leader",
    "townHallLevel": 14,
-   "expLevel": 189,
+   "expLevel": 190,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -62,7 +62,7 @@
    "builderBaseTrophies": 3217,
    "clanRank": 1,
    "previousClanRank": 1,
-   "donations": 531,
+   "donations": 597,
    "donationsReceived": 48,
    "playerHouse": {
     "elements": [
@@ -496,7 +496,7 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 1810,
+   "builderBaseTrophies": 1825,
    "clanRank": 10,
    "previousClanRank": 10,
    "donations": 0,
@@ -553,7 +553,7 @@
    "clanRank": 11,
    "previousClanRank": 11,
    "donations": 41,
-   "donationsReceived": 270,
+   "donationsReceived": 336,
    "playerHouse": {
     "elements": [
      {
@@ -655,7 +655,7 @@
     }
    },
    "trophies": 61,
-   "builderBaseTrophies": 1524,
+   "builderBaseTrophies": 1648,
    "clanRank": 13,
    "previousClanRank": 13,
    "donations": 53,
@@ -681,8 +681,8 @@
     ]
    },
    "builderBaseLeague": {
-    "id": 44000015,
-    "name": "Copper League V"
+    "id": 44000016,
+    "name": "Copper League IV"
    }
   },
   {
@@ -867,7 +867,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/CmM-Tihn6ojPGJstmTK_HC-QairrpYLyRhdKhQjkacQ.png"
     }
    },
-   "trophies": 120,
+   "trophies": 180,
    "builderBaseTrophies": 114,
    "clanRank": 17,
    "previousClanRank": 17,
@@ -953,15 +953,15 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/CiSJYHyhMuloCpIIJ3n5-xCnRWrEd9vcq_zu6Ahkl3o.png"
     }
    },
-   "trophies": 308,
-   "builderBaseTrophies": 864,
+   "trophies": 348,
+   "builderBaseTrophies": 942,
    "clanRank": 19,
    "previousClanRank": 20,
    "donations": 25,
    "donationsReceived": 20,
    "builderBaseLeague": {
-    "id": 44000008,
-    "name": "Clay League II"
+    "id": 44000009,
+    "name": "Clay League I"
    }
   },
   {
@@ -1386,7 +1386,7 @@
    "name": "Cadfael",
    "role": "member",
    "townHallLevel": 5,
-   "expLevel": 17,
+   "expLevel": 18,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1472,7 +1472,7 @@
    "name": "CreePahYT",
    "role": "member",
    "townHallLevel": 5,
-   "expLevel": 13,
+   "expLevel": 14,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1763,7 +1763,7 @@
    "name": "Mikelklops",
    "role": "member",
    "townHallLevel": 5,
-   "expLevel": 20,
+   "expLevel": 21,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -2085,7 +2085,7 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 2329,
+   "builderBaseTrophies": 2263,
    "clanRank": 46,
    "previousClanRank": 46,
    "donations": 49,

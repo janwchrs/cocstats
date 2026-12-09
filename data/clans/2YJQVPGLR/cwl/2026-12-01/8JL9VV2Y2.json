@@ -1,5 +1,5 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "preparationStartTime": "20261206T222112.000Z",
  "startTime": "20261207T222111.000Z",
@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/2BfMFU1aqtln6DfNpzm8OxVNesm7ILIwh42pAow4zNo.png"
   },
   "clanLevel": 29,
-  "attacks": 13,
-  "stars": 24,
-  "destructionPercentage": 70.26666666666667,
+  "attacks": 14,
+  "stars": 26,
+  "destructionPercentage": 75.46666666666667,
   "members": [
    {
     "tag": "#9U0JQ22V",
@@ -32,7 +32,15 @@
       "duration": 130
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#Q9JLJPYRY",
+     "defenderTag": "#9U0JQ22V",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 22,
+     "duration": 119
+    }
    },
    {
     "tag": "#9GVV0PYJ",
@@ -49,7 +57,15 @@
       "duration": 121
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#QU89UGL09",
+     "defenderTag": "#9GVV0PYJ",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 21,
+     "duration": 103
+    }
    },
    {
     "tag": "#R90QYJ8G",
@@ -106,7 +122,15 @@
       "duration": 180
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#G2YLQ9YUJ",
+     "defenderTag": "#20YL8Q0GL",
+     "stars": 2,
+     "destructionPercentage": 98,
+     "order": 29,
+     "duration": 180
+    }
    },
    {
     "tag": "#80QYRQ",
@@ -198,14 +222,40 @@
       "duration": 180
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#2RL0C2JPP",
+     "defenderTag": "#PLJYJC02",
+     "stars": 2,
+     "destructionPercentage": 84,
+     "order": 26,
+     "duration": 125
+    }
    },
    {
     "tag": "#YPLVCGY2G",
     "name": "neil",
     "townhallLevel": 18,
     "mapPosition": 7,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#YPLVCGY2G",
+      "defenderTag": "#2RL0C2JPP",
+      "stars": 2,
+      "destructionPercentage": 78,
+      "order": 25,
+      "duration": 95
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#Q99VCPLYV",
+     "defenderTag": "#YPLVCGY2G",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 24,
+     "duration": 117
+    }
    },
    {
     "tag": "#LQQY0JQ28",
@@ -247,7 +297,15 @@
       "duration": 131
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#92Q2R9JCV",
+     "defenderTag": "#Q8C0U2R8Y",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 23,
+     "duration": 164
+    }
    },
    {
     "tag": "#9U00YJ20Q",
@@ -264,7 +322,15 @@
       "duration": 124
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#2G8ULURYR",
+     "defenderTag": "#9U00YJ20Q",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 27,
+     "duration": 168
+    }
    },
    {
     "tag": "#9YR09YV0",
@@ -281,7 +347,15 @@
       "duration": 180
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#QUQRLJQRJ",
+     "defenderTag": "#9YR09YV0",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 28,
+     "duration": 133
+    }
    },
    {
     "tag": "#LYC9P0RYU",
@@ -319,9 +393,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/79M8QxFPhua4QWOHqimB0-qjeI5A8Wgwac1KEvtsy3w.png"
   },
   "clanLevel": 25,
-  "attacks": 7,
-  "stars": 21,
-  "destructionPercentage": 46.666666666666664,
+  "attacks": 15,
+  "stars": 43,
+  "destructionPercentage": 98.8,
   "members": [
    {
     "tag": "#LC28UJUQ8",
@@ -403,6 +477,16 @@
     "name": "Reza zed",
     "townhallLevel": 19,
     "mapPosition": 1,
+    "attacks": [
+     {
+      "attackerTag": "#QUQRLJQRJ",
+      "defenderTag": "#9YR09YV0",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 28,
+      "duration": 133
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#9U00YJ20Q",
@@ -418,6 +502,16 @@
     "name": "fateme",
     "townhallLevel": 19,
     "mapPosition": 9,
+    "attacks": [
+     {
+      "attackerTag": "#Q9JLJPYRY",
+      "defenderTag": "#9U0JQ22V",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 22,
+      "duration": 119
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#9U0JQ22V",
@@ -433,6 +527,16 @@
     "name": "ارادت خاص",
     "townhallLevel": 19,
     "mapPosition": 4,
+    "attacks": [
+     {
+      "attackerTag": "#Q99VCPLYV",
+      "defenderTag": "#YPLVCGY2G",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 24,
+      "duration": 117
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#20YL8Q0GL",
@@ -448,6 +552,16 @@
     "name": "®eza Zed¥",
     "townhallLevel": 19,
     "mapPosition": 3,
+    "attacks": [
+     {
+      "attackerTag": "#G2YLQ9YUJ",
+      "defenderTag": "#20YL8Q0GL",
+      "stars": 2,
+      "destructionPercentage": 98,
+      "order": 29,
+      "duration": 180
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#Q8C0U2R8Y",
@@ -488,6 +602,16 @@
     "name": "mohammad",
     "townhallLevel": 19,
     "mapPosition": 5,
+    "attacks": [
+     {
+      "attackerTag": "#92Q2R9JCV",
+      "defenderTag": "#Q8C0U2R8Y",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 23,
+      "duration": 164
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#PLJYJC02",
@@ -528,6 +652,16 @@
     "name": "¥Mohammad¥",
     "townhallLevel": 19,
     "mapPosition": 2,
+    "attacks": [
+     {
+      "attackerTag": "#2G8ULURYR",
+      "defenderTag": "#9U00YJ20Q",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 27,
+      "duration": 168
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#80QYRQ",
@@ -568,6 +702,16 @@
     "name": "❤️¥مجید¥❤️",
     "townhallLevel": 19,
     "mapPosition": 7,
+    "attacks": [
+     {
+      "attackerTag": "#QU89UGL09",
+      "defenderTag": "#9GVV0PYJ",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 21,
+      "duration": 103
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -575,7 +719,25 @@
     "name": "¥petros¥",
     "townhallLevel": 19,
     "mapPosition": 6,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#2RL0C2JPP",
+      "defenderTag": "#PLJYJC02",
+      "stars": 2,
+      "destructionPercentage": 84,
+      "order": 26,
+      "duration": 125
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#YPLVCGY2G",
+     "defenderTag": "#2RL0C2JPP",
+     "stars": 2,
+     "destructionPercentage": 78,
+     "order": 25,
+     "duration": 95
+    }
    },
    {
     "tag": "#G2YC28YCU",

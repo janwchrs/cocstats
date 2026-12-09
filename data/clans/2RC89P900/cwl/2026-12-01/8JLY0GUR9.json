@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/d60nUTkExn4zzlytroPzXHol3qZQphC71-WMgZfe7_A.png"
   },
   "clanLevel": 16,
-  "attacks": 10,
-  "stars": 26,
-  "destructionPercentage": 62.2,
+  "attacks": 14,
+  "stars": 38,
+  "destructionPercentage": 88.86666666666666,
   "members": [
    {
     "tag": "#9PG0RG0UG",
@@ -99,13 +99,31 @@
       "duration": 132
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#LQ9QV2JJ0",
+     "defenderTag": "#PG28QCJC",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 22,
+     "duration": 156
+    }
    },
    {
     "tag": "#QLUVJ80R",
     "name": "+GÜL+",
     "townhallLevel": 16,
     "mapPosition": 8,
+    "attacks": [
+     {
+      "attackerTag": "#QLUVJ80R",
+      "defenderTag": "#R09QJ988Q",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 21,
+      "duration": 92
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#R09QJ988Q",
@@ -229,6 +247,16 @@
     "name": "Requ",
     "townhallLevel": 15,
     "mapPosition": 11,
+    "attacks": [
+     {
+      "attackerTag": "#YRPQQULG",
+      "defenderTag": "#GC0UVG98U",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 24,
+      "duration": 55
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#R08LR80YY",
@@ -244,14 +272,24 @@
     "name": "savaşcı",
     "townhallLevel": 13,
     "mapPosition": 13,
-    "opponentAttacks": 1,
+    "attacks": [
+     {
+      "attackerTag": "#2CLV9YJRR",
+      "defenderTag": "#GVQ0UP2GV",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 20,
+      "duration": 63
+     }
+    ],
+    "opponentAttacks": 2,
     "bestOpponentAttack": {
-     "attackerTag": "#GVQ0UP2GV",
+     "attackerTag": "#GUR92G0RR",
      "defenderTag": "#2CLV9YJRR",
-     "stars": 1,
-     "destructionPercentage": 40,
-     "order": 2,
-     "duration": 146
+     "stars": 2,
+     "destructionPercentage": 64,
+     "order": 23,
+     "duration": 87
     }
    },
    {
@@ -259,6 +297,16 @@
     "name": "muhammedmenek",
     "townhallLevel": 16,
     "mapPosition": 6,
+    "attacks": [
+     {
+      "attackerTag": "#L0C0PLLG2",
+      "defenderTag": "#R09GG2LC2",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 25,
+      "duration": 93
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -297,9 +345,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/oTg23bB276Xe9I3w-bYzQHzemoq0PXfNjroh40LX5w0.png"
   },
   "clanLevel": 7,
-  "attacks": 9,
-  "stars": 15,
-  "destructionPercentage": 36.266666666666666,
+  "attacks": 11,
+  "stars": 19,
+  "destructionPercentage": 44.53333333333333,
   "members": [
    {
     "tag": "#GC0UVG98U",
@@ -316,7 +364,15 @@
       "duration": 155
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#YRPQQULG",
+     "defenderTag": "#GC0UVG98U",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 24,
+     "duration": 55
+    }
    },
    {
     "tag": "#R08LR80YY",
@@ -390,6 +446,16 @@
     "name": "⭐⭐⭐C⭐L⭐31⭐⭐⭐",
     "townhallLevel": 18,
     "mapPosition": 3,
+    "attacks": [
+     {
+      "attackerTag": "#LQ9QV2JJ0",
+      "defenderTag": "#PG28QCJC",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 22,
+      "duration": 156
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#20RRGCPJY",
@@ -415,7 +481,15 @@
       "duration": 146
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#2CLV9YJRR",
+     "defenderTag": "#GVQ0UP2GV",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 20,
+     "duration": 63
+    }
    },
    {
     "tag": "#GR2VJLQV9",
@@ -497,13 +571,31 @@
       "duration": 161
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#L0C0PLLG2",
+     "defenderTag": "#R09GG2LC2",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 25,
+     "duration": 93
+    }
    },
    {
     "tag": "#GUR92G0RR",
     "name": "draizen 17",
     "townhallLevel": 11,
     "mapPosition": 9,
+    "attacks": [
+     {
+      "attackerTag": "#GUR92G0RR",
+      "defenderTag": "#2CLV9YJRR",
+      "stars": 2,
+      "destructionPercentage": 64,
+      "order": 23,
+      "duration": 87
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#YVCGYQVCU",
@@ -574,7 +666,15 @@
       "duration": 87
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#QLUVJ80R",
+     "defenderTag": "#R09QJ988Q",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 21,
+     "duration": 92
+    }
    }
   ]
  },

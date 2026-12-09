@@ -13,15 +13,25 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/ZQBqpyAAT0_nuBybWVqELLZJe8Doqf1U-I4c1wvrb7o.png"
   },
   "clanLevel": 5,
-  "attacks": 7,
-  "stars": 21,
-  "destructionPercentage": 46.666666666666664,
+  "attacks": 8,
+  "stars": 22,
+  "destructionPercentage": 50.733333333333334,
   "members": [
    {
     "tag": "#PQPL9JJR",
     "name": "spartacus",
     "townhallLevel": 12,
     "mapPosition": 7,
+    "attacks": [
+     {
+      "attackerTag": "#PQPL9JJR",
+      "defenderTag": "#P0YRQ9C8G",
+      "stars": 1,
+      "destructionPercentage": 61,
+      "order": 13,
+      "duration": 96
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#G00VPYRP9",
@@ -180,7 +190,15 @@
     "name": "moi",
     "townhallLevel": 13,
     "mapPosition": 3,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#YQ2GUR2J",
+     "defenderTag": "#LQ0JCJYQP",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 14,
+     "duration": 95
+    }
    },
    {
     "tag": "#R02G9CV20",
@@ -243,9 +261,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/POTGM5VeTUKTx4j2fWEC2Ab26fA2FU2F7B87lezpsO0.png"
   },
   "clanLevel": 11,
-  "attacks": 5,
-  "stars": 12,
-  "destructionPercentage": 29.733333333333334,
+  "attacks": 6,
+  "stars": 15,
+  "destructionPercentage": 36.4,
   "members": [
    {
     "tag": "#PGYGYVP0J",
@@ -367,6 +385,16 @@
     "name": "Dx Sabbir",
     "townhallLevel": 15,
     "mapPosition": 4,
+    "attacks": [
+     {
+      "attackerTag": "#YQ2GUR2J",
+      "defenderTag": "#LQ0JCJYQP",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 14,
+      "duration": 95
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -389,7 +417,15 @@
     "name": "SHADOW",
     "townhallLevel": 15,
     "mapPosition": 6,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#PQPL9JJR",
+     "defenderTag": "#P0YRQ9C8G",
+     "stars": 1,
+     "destructionPercentage": 61,
+     "order": 13,
+     "duration": 96
+    }
    },
    {
     "tag": "#R2PLGPU09",

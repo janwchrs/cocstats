@@ -1,5 +1,5 @@
 {
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "preparationStartTime": "20261207T225018.000Z",
  "startTime": "20261208T232329.000Z",
@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/i1oLGAC3_qs6Alt0hBLZPjb2wMiad3QrXgCa5RBVku4.png"
   },
   "clanLevel": 30,
-  "attacks": 0,
-  "stars": 0,
-  "destructionPercentage": 0.0,
+  "attacks": 7,
+  "stars": 18,
+  "destructionPercentage": 43.333333333333336,
   "members": [
    {
     "tag": "#J808JRYG",
@@ -43,6 +43,16 @@
     "name": "birgit",
     "townhallLevel": 18,
     "mapPosition": 17,
+    "attacks": [
+     {
+      "attackerTag": "#CU9C0YG2",
+      "defenderTag": "#LJQ90GG0Q",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 7,
+      "duration": 128
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -64,6 +74,16 @@
     "name": "HungrigerKobold",
     "townhallLevel": 19,
     "mapPosition": 4,
+    "attacks": [
+     {
+      "attackerTag": "#QRC2QRV89",
+      "defenderTag": "#9J9JRGRG8",
+      "stars": 2,
+      "destructionPercentage": 73,
+      "order": 5,
+      "duration": 115
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -71,6 +91,16 @@
     "name": "Chance",
     "townhallLevel": 19,
     "mapPosition": 7,
+    "attacks": [
+     {
+      "attackerTag": "#892GCY2L9",
+      "defenderTag": "#JL09Q2RJ",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 6,
+      "duration": 129
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -78,6 +108,16 @@
     "name": "Supergirl ⭐CTF",
     "townhallLevel": 19,
     "mapPosition": 8,
+    "attacks": [
+     {
+      "attackerTag": "#88YPG0QRJ",
+      "defenderTag": "#R9YRLGGV",
+      "stars": 2,
+      "destructionPercentage": 82,
+      "order": 2,
+      "duration": 180
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -92,6 +132,16 @@
     "name": "✴Amonidas✴",
     "townhallLevel": 19,
     "mapPosition": 5,
+    "attacks": [
+     {
+      "attackerTag": "#JL890CYJ",
+      "defenderTag": "#G22P88JVG",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 4,
+      "duration": 124
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -99,6 +149,16 @@
     "name": "Terminator⭐ CTF",
     "townhallLevel": 19,
     "mapPosition": 6,
+    "attacks": [
+     {
+      "attackerTag": "#2ULQLQJRP",
+      "defenderTag": "#GG9VVRUJ0",
+      "stars": 2,
+      "destructionPercentage": 95,
+      "order": 1,
+      "duration": 160
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -120,6 +180,16 @@
     "name": "Amonidas",
     "townhallLevel": 15,
     "mapPosition": 28,
+    "attacks": [
+     {
+      "attackerTag": "#L9Q9J8RRC",
+      "defenderTag": "#Y200JJJ88",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 3,
+      "duration": 156
+     }
+    ],
     "opponentAttacks": 0
    }
   ]
@@ -142,7 +212,15 @@
     "name": "Жако",
     "townhallLevel": 19,
     "mapPosition": 6,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#892GCY2L9",
+     "defenderTag": "#JL09Q2RJ",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 6,
+     "duration": 129
+    }
    },
    {
     "tag": "#89VRV2PP",
@@ -163,7 +241,15 @@
     "name": "Samu435",
     "townhallLevel": 16,
     "mapPosition": 24,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#L9Q9J8RRC",
+     "defenderTag": "#Y200JJJ88",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 3,
+     "duration": 156
+    }
    },
    {
     "tag": "#Q0R92PVC",
@@ -177,7 +263,15 @@
     "name": "William Wallace",
     "townhallLevel": 18,
     "mapPosition": 10,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#88YPG0QRJ",
+     "defenderTag": "#R9YRLGGV",
+     "stars": 2,
+     "destructionPercentage": 82,
+     "order": 2,
+     "duration": 180
+    }
    },
    {
     "tag": "#L9PVP880Y",
@@ -198,21 +292,45 @@
     "name": "LordGünther",
     "townhallLevel": 18,
     "mapPosition": 8,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#2ULQLQJRP",
+     "defenderTag": "#GG9VVRUJ0",
+     "stars": 2,
+     "destructionPercentage": 95,
+     "order": 1,
+     "duration": 160
+    }
    },
    {
     "tag": "#9J9JRGRG8",
     "name": "Ghost Winner",
     "townhallLevel": 19,
     "mapPosition": 4,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#QRC2QRV89",
+     "defenderTag": "#9J9JRGRG8",
+     "stars": 2,
+     "destructionPercentage": 73,
+     "order": 5,
+     "duration": 115
+    }
    },
    {
     "tag": "#G22P88JVG",
     "name": "Jay",
     "townhallLevel": 19,
     "mapPosition": 1,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#JL890CYJ",
+     "defenderTag": "#G22P88JVG",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 4,
+     "duration": 124
+    }
    },
    {
     "tag": "#G0CG8LQUP",
@@ -233,7 +351,15 @@
     "name": "Ludel_Nudel",
     "townhallLevel": 17,
     "mapPosition": 20,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#CU9C0YG2",
+     "defenderTag": "#LJQ90GG0Q",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 7,
+     "duration": 128
+    }
    },
    {
     "tag": "#Q9PGY90L8",

@@ -1,5 +1,5 @@
 {
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "preparationStartTime": "20261207T225015.000Z",
  "startTime": "20261208T232300.000Z",
@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/iL5bvlfj7mekxYqnsDV2rmSK85-UChyDQA-HN8ayIhU.png"
   },
   "clanLevel": 22,
-  "attacks": 0,
-  "stars": 0,
-  "destructionPercentage": 0.0,
+  "attacks": 4,
+  "stars": 11,
+  "destructionPercentage": 25.533333333333335,
   "members": [
    {
     "tag": "#QPGRQJ80P",
@@ -29,6 +29,16 @@
     "name": "MR.X",
     "townhallLevel": 19,
     "mapPosition": 8,
+    "attacks": [
+     {
+      "attackerTag": "#8PLYYCGV",
+      "defenderTag": "#92Q2R9JCV",
+      "stars": 2,
+      "destructionPercentage": 83,
+      "order": 1,
+      "duration": 144
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -71,6 +81,16 @@
     "name": "حيدر زعيم",
     "townhallLevel": 18,
     "mapPosition": 6,
+    "attacks": [
+     {
+      "attackerTag": "#P2LJ9JV2Y",
+      "defenderTag": "#2RL0C2JPP",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 2,
+      "duration": 161
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -85,6 +105,16 @@
     "name": "HAIDER",
     "townhallLevel": 19,
     "mapPosition": 25,
+    "attacks": [
+     {
+      "attackerTag": "#QJY9VQC28",
+      "defenderTag": "#2VLC90RRY",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 4,
+      "duration": 135
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -99,6 +129,16 @@
     "name": "يبقى الامل",
     "townhallLevel": 19,
     "mapPosition": 1,
+    "attacks": [
+     {
+      "attackerTag": "#8CGPPYJL",
+      "defenderTag": "#QUQRLJQRJ",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 3,
+      "duration": 168
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -163,7 +203,15 @@
     "name": "Reza zed",
     "townhallLevel": 19,
     "mapPosition": 1,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#8CGPPYJL",
+     "defenderTag": "#QUQRLJQRJ",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 3,
+     "duration": 168
+    }
    },
    {
     "tag": "#Q9JLJPYRY",
@@ -198,7 +246,15 @@
     "name": "mohammad",
     "townhallLevel": 19,
     "mapPosition": 6,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#8PLYYCGV",
+     "defenderTag": "#92Q2R9JCV",
+     "stars": 2,
+     "destructionPercentage": 83,
+     "order": 1,
+     "duration": 144
+    }
    },
    {
     "tag": "#2GQGGYLVY",
@@ -219,7 +275,15 @@
     "name": "Zodiac",
     "townhallLevel": 18,
     "mapPosition": 18,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#QJY9VQC28",
+     "defenderTag": "#2VLC90RRY",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 4,
+     "duration": 135
+    }
    },
    {
     "tag": "#QU89UGL09",
@@ -233,7 +297,15 @@
     "name": "¥petros¥",
     "townhallLevel": 19,
     "mapPosition": 5,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P2LJ9JV2Y",
+     "defenderTag": "#2RL0C2JPP",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 2,
+     "duration": 161
+    }
    },
    {
     "tag": "#G2YC28YCU",

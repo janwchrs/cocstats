@@ -1,5 +1,5 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "preparationStartTime": "20261206T222115.000Z",
  "startTime": "20261207T222112.000Z",
@@ -13,9 +13,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/iL5bvlfj7mekxYqnsDV2rmSK85-UChyDQA-HN8ayIhU.png"
   },
   "clanLevel": 22,
-  "attacks": 14,
-  "stars": 33,
-  "destructionPercentage": 83.06666666666666,
+  "attacks": 15,
+  "stars": 36,
+  "destructionPercentage": 89.73333333333333,
   "members": [
    {
     "tag": "#QPGRQJ80P",
@@ -241,7 +241,15 @@
       "duration": 156
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#R9YRLGGV",
+     "defenderTag": "#QJY9VQC28",
+     "stars": 2,
+     "destructionPercentage": 74,
+     "order": 26,
+     "duration": 146
+    }
    },
    {
     "tag": "#YUP0RPQQG",
@@ -333,13 +341,31 @@
       "duration": 122
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#G0CG8LQUP",
+     "defenderTag": "#YLL0YVCVU",
+     "stars": 1,
+     "destructionPercentage": 47,
+     "order": 28,
+     "duration": 75
+    }
    },
    {
     "tag": "#98RPPRCG9",
     "name": "Abu Khaled",
     "townhallLevel": 19,
     "mapPosition": 2,
+    "attacks": [
+     {
+      "attackerTag": "#98RPPRCG9",
+      "defenderTag": "#JL09Q2RJ",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 27,
+      "duration": 126
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#89VRV2PP",
@@ -361,9 +387,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png"
   },
   "clanLevel": 19,
-  "attacks": 11,
-  "stars": 28,
-  "destructionPercentage": 65.73333333333333,
+  "attacks": 13,
+  "stars": 31,
+  "destructionPercentage": 73.8,
   "members": [
    {
     "tag": "#JL09Q2RJ",
@@ -380,7 +406,15 @@
       "duration": 180
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#98RPPRCG9",
+     "defenderTag": "#JL09Q2RJ",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 27,
+     "duration": 126
+    }
    },
    {
     "tag": "#89VRV2PP",
@@ -477,6 +511,16 @@
     "name": "William Wallace",
     "townhallLevel": 18,
     "mapPosition": 10,
+    "attacks": [
+     {
+      "attackerTag": "#R9YRLGGV",
+      "defenderTag": "#QJY9VQC28",
+      "stars": 2,
+      "destructionPercentage": 74,
+      "order": 26,
+      "duration": 146
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#QPGRQJ80P",
@@ -617,6 +661,16 @@
     "name": "Ranya",
     "townhallLevel": 18,
     "mapPosition": 14,
+    "attacks": [
+     {
+      "attackerTag": "#G0CG8LQUP",
+      "defenderTag": "#YLL0YVCVU",
+      "stars": 1,
+      "destructionPercentage": 47,
+      "order": 28,
+      "duration": 75
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#YLL0YVCVU",
