@@ -13,16 +13,34 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/q_gLNlfrDNiShG59vXwBEc4_Zl9jABEZnGx66IXv_Y4.png"
   },
   "clanLevel": 24,
-  "attacks": 5,
-  "stars": 11,
-  "destructionPercentage": 28.533333333333335,
+  "attacks": 8,
+  "stars": 18,
+  "destructionPercentage": 46.93333333333333,
   "members": [
    {
     "tag": "#GCVJYQYL",
     "name": "Odin",
     "townhallLevel": 19,
     "mapPosition": 12,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#GCVJYQYL",
+      "defenderTag": "#LYC9P0RYU",
+      "stars": 2,
+      "destructionPercentage": 96,
+      "order": 21,
+      "duration": 150
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#LYC9P0RYU",
+     "defenderTag": "#GCVJYQYL",
+     "stars": 1,
+     "destructionPercentage": 85,
+     "order": 20,
+     "duration": 167
+    }
    },
    {
     "tag": "#P20LG9L2",
@@ -39,7 +57,15 @@
       "duration": 67
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#YPLVCGY2G",
+     "defenderTag": "#P20LG9L2",
+     "stars": 2,
+     "destructionPercentage": 70,
+     "order": 17,
+     "duration": 88
+    }
    },
    {
     "tag": "#PLRV022P",
@@ -56,14 +82,40 @@
       "duration": 122
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#9YR09YV0",
+     "defenderTag": "#PLRV022P",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 12,
+     "duration": 125
+    }
    },
    {
     "tag": "#PPRUJP8C",
     "name": "vikingo",
     "townhallLevel": 19,
     "mapPosition": 10,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#PPRUJP8C",
+      "defenderTag": "#9VGCY2LC",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 14,
+      "duration": 124
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#9VGCY2LC",
+     "defenderTag": "#PPRUJP8C",
+     "stars": 2,
+     "destructionPercentage": 82,
+     "order": 19,
+     "duration": 140
+    }
    },
    {
     "tag": "#QCPLU0Y8",
@@ -87,7 +139,15 @@
       "duration": 180
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#Q8C0U2R8Y",
+     "defenderTag": "#G8R0088C",
+     "stars": 2,
+     "destructionPercentage": 70,
+     "order": 11,
+     "duration": 139
+    }
    },
    {
     "tag": "#9JJ890RVQ",
@@ -111,14 +171,30 @@
       "duration": 121
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#YP888LVG",
+     "defenderTag": "#2V0G2RPJ",
+     "stars": 1,
+     "destructionPercentage": 74,
+     "order": 15,
+     "duration": 162
+    }
    },
    {
     "tag": "#QUJL2L9Q",
     "name": "The Crazy Byte",
     "townhallLevel": 19,
     "mapPosition": 5,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#PLJYJC02",
+     "defenderTag": "#QUJL2L9Q",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 18,
+     "duration": 147
+    }
    },
    {
     "tag": "#L2G98RQ8",
@@ -180,7 +256,15 @@
     "name": "mike",
     "townhallLevel": 19,
     "mapPosition": 4,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#20YL8Q0GL",
+     "defenderTag": "#2YLR8GVJ2",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 13,
+     "duration": 90
+    }
    },
    {
     "tag": "#8RJ0U9JVC",
@@ -202,7 +286,25 @@
     "name": "leito",
     "townhallLevel": 19,
     "mapPosition": 7,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#2L8UC9RJV",
+      "defenderTag": "#RYY2UPC",
+      "stars": 2,
+      "destructionPercentage": 80,
+      "order": 16,
+      "duration": 90
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#RYY2UPC",
+     "defenderTag": "#2L8UC9RJV",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 10,
+     "duration": 121
+    }
    }
   ]
  },
@@ -215,9 +317,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/2BfMFU1aqtln6DfNpzm8OxVNesm7ILIwh42pAow4zNo.png"
   },
   "clanLevel": 29,
-  "attacks": 4,
-  "stars": 7,
-  "destructionPercentage": 19.333333333333332,
+  "attacks": 13,
+  "stars": 27,
+  "destructionPercentage": 71.4,
   "members": [
    {
     "tag": "#9U0JQ22V",
@@ -265,13 +367,41 @@
     "name": "7shot",
     "townhallLevel": 19,
     "mapPosition": 8,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#RYY2UPC",
+      "defenderTag": "#2L8UC9RJV",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 10,
+      "duration": 121
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#2L8UC9RJV",
+     "defenderTag": "#RYY2UPC",
+     "stars": 2,
+     "destructionPercentage": 80,
+     "order": 16,
+     "duration": 90
+    }
    },
    {
     "tag": "#20YL8Q0GL",
     "name": "Ghengis Dalton",
     "townhallLevel": 19,
     "mapPosition": 5,
+    "attacks": [
+     {
+      "attackerTag": "#20YL8Q0GL",
+      "defenderTag": "#2YLR8GVJ2",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 13,
+      "duration": 90
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -286,6 +416,16 @@
     "name": "Gilthanas",
     "townhallLevel": 18,
     "mapPosition": 14,
+    "attacks": [
+     {
+      "attackerTag": "#YP888LVG",
+      "defenderTag": "#2V0G2RPJ",
+      "stars": 1,
+      "destructionPercentage": 74,
+      "order": 15,
+      "duration": 162
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#2V0G2RPJ",
@@ -301,13 +441,41 @@
     "name": "adam",
     "townhallLevel": 18,
     "mapPosition": 11,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#9VGCY2LC",
+      "defenderTag": "#PPRUJP8C",
+      "stars": 2,
+      "destructionPercentage": 82,
+      "order": 19,
+      "duration": 140
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#PPRUJP8C",
+     "defenderTag": "#9VGCY2LC",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 14,
+     "duration": 124
+    }
    },
    {
     "tag": "#PLJYJC02",
     "name": "sweeper14",
     "townhallLevel": 19,
     "mapPosition": 6,
+    "attacks": [
+     {
+      "attackerTag": "#PLJYJC02",
+      "defenderTag": "#QUJL2L9Q",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 18,
+      "duration": 147
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -315,6 +483,16 @@
     "name": "neil",
     "townhallLevel": 18,
     "mapPosition": 7,
+    "attacks": [
+     {
+      "attackerTag": "#YPLVCGY2G",
+      "defenderTag": "#P20LG9L2",
+      "stars": 2,
+      "destructionPercentage": 70,
+      "order": 17,
+      "duration": 88
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#P20LG9L2",
@@ -355,6 +533,16 @@
     "name": "JackAttack",
     "townhallLevel": 18,
     "mapPosition": 9,
+    "attacks": [
+     {
+      "attackerTag": "#Q8C0U2R8Y",
+      "defenderTag": "#G8R0088C",
+      "stars": 2,
+      "destructionPercentage": 70,
+      "order": 11,
+      "duration": 139
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#G8R0088C",
@@ -387,6 +575,16 @@
     "name": "Stoney",
     "townhallLevel": 19,
     "mapPosition": 3,
+    "attacks": [
+     {
+      "attackerTag": "#9YR09YV0",
+      "defenderTag": "#PLRV022P",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 12,
+      "duration": 125
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#PLRV022P",
@@ -402,7 +600,25 @@
     "name": "That’s Cap!",
     "townhallLevel": 18,
     "mapPosition": 12,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#LYC9P0RYU",
+      "defenderTag": "#GCVJYQYL",
+      "stars": 1,
+      "destructionPercentage": 85,
+      "order": 20,
+      "duration": 167
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#GCVJYQYL",
+     "defenderTag": "#LYC9P0RYU",
+     "stars": 2,
+     "destructionPercentage": 96,
+     "order": 21,
+     "duration": 150
+    }
    }
   ]
  },

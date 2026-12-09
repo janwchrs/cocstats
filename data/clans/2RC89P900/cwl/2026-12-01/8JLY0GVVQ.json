@@ -1,5 +1,5 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "preparationStartTime": "20261207T112308.000Z",
  "startTime": "20261208T115443.000Z",
@@ -178,14 +178,14 @@
       "duration": 46
      }
     ],
-    "opponentAttacks": 1,
+    "opponentAttacks": 2,
     "bestOpponentAttack": {
-     "attackerTag": "#RP299VJ8L",
+     "attackerTag": "#RPVY9RCRV",
      "defenderTag": "#RYJQJVYL2",
-     "stars": 0,
-     "destructionPercentage": 32,
-     "order": 8,
-     "duration": 65
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 19,
+     "duration": 52
     }
    },
    {
@@ -297,9 +297,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/0XQiFJM9Cr45I0e_JVHY8LUa8VaMoFLDi2ZwpaR8TbM.png"
   },
   "clanLevel": 3,
-  "attacks": 8,
-  "stars": 12,
-  "destructionPercentage": 34.666666666666664,
+  "attacks": 9,
+  "stars": 15,
+  "destructionPercentage": 39.2,
   "members": [
    {
     "tag": "#LCJV2QC88",
@@ -531,6 +531,16 @@
     "name": "Rootstar",
     "townhallLevel": 11,
     "mapPosition": 5,
+    "attacks": [
+     {
+      "attackerTag": "#RPVY9RCRV",
+      "defenderTag": "#RYJQJVYL2",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 19,
+      "duration": 52
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#2QC8UU89J",

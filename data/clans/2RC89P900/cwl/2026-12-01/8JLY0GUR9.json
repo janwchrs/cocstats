@@ -1,5 +1,5 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "preparationStartTime": "20261207T112307.000Z",
  "startTime": "20261208T115434.000Z",
@@ -198,7 +198,15 @@
       "duration": 99
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#GR2VJLQV9",
+     "defenderTag": "#9PG0802Y2",
+     "stars": 2,
+     "destructionPercentage": 80,
+     "order": 26,
+     "duration": 163
+    }
    },
    {
     "tag": "#YVCGYQVCU",
@@ -215,7 +223,15 @@
       "duration": 90
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#RP2UG880Q",
+     "defenderTag": "#YVCGYQVCU",
+     "stars": 0,
+     "destructionPercentage": 48,
+     "order": 27,
+     "duration": 90
+    }
    },
    {
     "tag": "#889QC0VR",
@@ -345,9 +361,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/oTg23bB276Xe9I3w-bYzQHzemoq0PXfNjroh40LX5w0.png"
   },
   "clanLevel": 7,
-  "attacks": 11,
-  "stars": 19,
-  "destructionPercentage": 44.53333333333333,
+  "attacks": 13,
+  "stars": 21,
+  "destructionPercentage": 53.06666666666667,
   "members": [
    {
     "tag": "#GC0UVG98U",
@@ -496,6 +512,16 @@
     "name": "marilo",
     "townhallLevel": 15,
     "mapPosition": 4,
+    "attacks": [
+     {
+      "attackerTag": "#GR2VJLQV9",
+      "defenderTag": "#9PG0802Y2",
+      "stars": 2,
+      "destructionPercentage": 80,
+      "order": 26,
+      "duration": 163
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#889QC0VR",
@@ -626,6 +652,16 @@
     "name": "#Draizen1731",
     "townhallLevel": 12,
     "mapPosition": 7,
+    "attacks": [
+     {
+      "attackerTag": "#RP2UG880Q",
+      "defenderTag": "#YVCGYQVCU",
+      "stars": 0,
+      "destructionPercentage": 48,
+      "order": 27,
+      "duration": 90
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#PU8J8G2P",

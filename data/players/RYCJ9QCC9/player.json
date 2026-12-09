@@ -2,7 +2,7 @@
  "tag": "#RYCJ9QCC9",
  "name": "DonJaw",
  "townHallLevel": 8,
- "expLevel": 47,
+ "expLevel": 48,
  "trophies": 61,
  "bestTrophies": 303,
  "warStars": 0,
@@ -73,10 +73,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 2,
-   "value": 263,
+   "value": 281,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 263",
+   "completionInfo": "Total obstacles removed: 281",
    "village": "home"
   },
   {
@@ -162,11 +162,11 @@
   },
   {
    "name": "Unbreakable",
-   "stars": 0,
-   "value": 9,
-   "target": 10,
-   "info": "Successfully defend against 10 attacks",
-   "completionInfo": "Total defenses won: 9",
+   "stars": 1,
+   "value": 10,
+   "target": 250,
+   "info": "Successfully defend against 250 attacks",
+   "completionInfo": "Total defenses won: 10",
    "village": "home"
   },
   {
@@ -361,10 +361,10 @@
   {
    "name": "Well Seasoned",
    "stars": 1,
-   "value": 12220,
+   "value": 12310,
    "target": 15000,
    "info": "Earn 15000 points in Season Challenges",
-   "completionInfo": "Total Season Challenges points: 12220",
+   "completionInfo": "Total Season Challenges points: 12310",
    "village": "home"
   },
   {
