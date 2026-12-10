@@ -1,5 +1,5 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "preparationStartTime": "20261207T225018.000Z",
  "startTime": "20261208T232329.000Z",
@@ -57,7 +57,15 @@
       "duration": 143
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#G0CG8LQUP",
+     "defenderTag": "#9QGYCRU9",
+     "stars": 1,
+     "destructionPercentage": 74,
+     "order": 27,
+     "duration": 94
+    }
    },
    {
     "tag": "#GY808829",
@@ -141,7 +149,15 @@
       "duration": 117
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#YUR0LVGV",
+     "defenderTag": "#9C2C2U9VP",
+     "stars": 2,
+     "destructionPercentage": 69,
+     "order": 26,
+     "duration": 99
+    }
    },
    {
     "tag": "#QRC2QRV89",
@@ -275,7 +291,15 @@
       "duration": 160
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#GG9VVRUJ0",
+     "defenderTag": "#2ULQLQJRP",
+     "stars": 1,
+     "destructionPercentage": 98,
+     "order": 28,
+     "duration": 180
+    }
    },
    {
     "tag": "#98C0UUP2Y",
@@ -292,7 +316,15 @@
       "duration": 108
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0LG9JRGL",
+     "defenderTag": "#98C0UUP2Y",
+     "stars": 1,
+     "destructionPercentage": 66,
+     "order": 25,
+     "duration": 126
+    }
    },
    {
     "tag": "#9J0JUC8QP",
@@ -355,9 +387,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png"
   },
   "clanLevel": 19,
-  "attacks": 9,
-  "stars": 18,
-  "destructionPercentage": 48.0,
+  "attacks": 13,
+  "stars": 23,
+  "destructionPercentage": 68.46666666666667,
   "members": [
    {
     "tag": "#JL09Q2RJ",
@@ -539,6 +571,16 @@
     "name": "OHG",
     "townhallLevel": 19,
     "mapPosition": 16,
+    "attacks": [
+     {
+      "attackerTag": "#YUR0LVGV",
+      "defenderTag": "#9C2C2U9VP",
+      "stars": 2,
+      "destructionPercentage": 69,
+      "order": 26,
+      "duration": 99
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#9C2C2U9VP",
@@ -554,6 +596,16 @@
     "name": "LordGünther",
     "townhallLevel": 18,
     "mapPosition": 8,
+    "attacks": [
+     {
+      "attackerTag": "#GG9VVRUJ0",
+      "defenderTag": "#2ULQLQJRP",
+      "stars": 1,
+      "destructionPercentage": 98,
+      "order": 28,
+      "duration": 180
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#2ULQLQJRP",
@@ -609,6 +661,16 @@
     "name": "Ranya",
     "townhallLevel": 18,
     "mapPosition": 14,
+    "attacks": [
+     {
+      "attackerTag": "#G0CG8LQUP",
+      "defenderTag": "#9QGYCRU9",
+      "stars": 1,
+      "destructionPercentage": 74,
+      "order": 27,
+      "duration": 94
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#9QGYCRU9",
@@ -624,6 +686,16 @@
     "name": "TSCHASDIN",
     "townhallLevel": 18,
     "mapPosition": 11,
+    "attacks": [
+     {
+      "attackerTag": "#P0LG9JRGL",
+      "defenderTag": "#98C0UUP2Y",
+      "stars": 1,
+      "destructionPercentage": 66,
+      "order": 25,
+      "duration": 126
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#98C0UUP2Y",

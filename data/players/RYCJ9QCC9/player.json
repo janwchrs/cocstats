@@ -9,7 +9,7 @@
  "attackWins": 0,
  "defenseWins": 0,
  "builderHallLevel": 6,
- "builderBaseTrophies": 1648,
+ "builderBaseTrophies": 1584,
  "bestBuilderBaseTrophies": 1699,
  "role": "member",
  "warPreference": "in",
@@ -35,8 +35,8 @@
   }
  },
  "builderBaseLeague": {
-  "id": 44000016,
-  "name": "Copper League IV"
+  "id": 44000015,
+  "name": "Copper League V"
  },
  "currentLeagueGroupTag": "#9PY9PYL",
  "currentLeagueSeasonId": 1796619600,
@@ -73,10 +73,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 2,
-   "value": 281,
+   "value": 283,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 281",
+   "completionInfo": "Total obstacles removed: 283",
    "village": "home"
   },
   {
@@ -91,19 +91,19 @@
   {
    "name": "Gold Grab",
    "stars": 2,
-   "value": 40273355,
+   "value": 42216764,
    "target": 100000000,
    "info": "Steal 100000000 Gold",
-   "completionInfo": "Total Gold looted: 40273355",
+   "completionInfo": "Total Gold looted: 42216764",
    "village": "home"
   },
   {
    "name": "Elixir Escapade",
    "stars": 2,
-   "value": 39748548,
+   "value": 41549068,
    "target": 100000000,
    "info": "Steal 100000000 elixir",
-   "completionInfo": "Total Elixir looted: 39748548",
+   "completionInfo": "Total Elixir looted: 41549068",
    "village": "home"
   },
   {
@@ -136,28 +136,28 @@
   {
    "name": "Humiliator",
    "stars": 2,
-   "value": 109,
+   "value": 111,
    "target": 2000,
    "info": "Destroy 2000 Town Halls in Multiplayer battles",
-   "completionInfo": "Total Town Halls destroyed: 109",
+   "completionInfo": "Total Town Halls destroyed: 111",
    "village": "home"
   },
   {
    "name": "Union Buster",
    "stars": 2,
-   "value": 289,
+   "value": 294,
    "target": 2500,
    "info": "Destroy 2500 Builder's Huts in Multiplayer battles",
-   "completionInfo": "Total Builder's Huts destroyed: 289",
+   "completionInfo": "Total Builder's Huts destroyed: 294",
    "village": "home"
   },
   {
    "name": "Conqueror",
    "stars": 1,
-   "value": 118,
+   "value": 120,
    "target": 250,
    "info": "Win 250 Multiplayer battles",
-   "completionInfo": "Total multiplayer battles won: 118",
+   "completionInfo": "Total multiplayer battles won: 120",
    "village": "home"
   },
   {
@@ -181,19 +181,19 @@
   {
    "name": "Mortar Mauler",
    "stars": 1,
-   "value": 271,
+   "value": 278,
    "target": 500,
    "info": "Destroy 500 Mortars in Multiplayer battles",
-   "completionInfo": "Total Mortars destroyed: 271",
+   "completionInfo": "Total Mortars destroyed: 278",
    "village": "home"
   },
   {
    "name": "Heroic Heist",
    "stars": 1,
-   "value": 120964,
+   "value": 127231,
    "target": 250000,
    "info": "Steal 250000 Dark Elixir",
-   "completionInfo": "Total Dark Elixir looted: 120964",
+   "completionInfo": "Total Dark Elixir looted: 127231",
    "village": "home"
   },
   {
@@ -289,10 +289,10 @@
   {
    "name": "Un-Build It",
    "stars": 2,
-   "value": 107,
+   "value": 117,
    "target": 2000,
    "info": "Destroy 2000 Builder Halls in Builder Battles",
-   "completionInfo": "Total Builder Halls destroyed: 107",
+   "completionInfo": "Total Builder Halls destroyed: 117",
    "village": "builderBase"
   },
   {
@@ -645,7 +645,7 @@
   },
   {
    "name": "Hog Rider",
-   "level": 3,
+   "level": 4,
    "maxLevel": 16,
    "village": "home"
   },
