@@ -17,7 +17,7 @@
  },
  "clanLevel": 19,
  "clanPoints": 86400,
- "clanBuilderBasePoints": 33942,
+ "clanBuilderBasePoints": 33945,
  "clanCapitalPoints": 2695,
  "capitalLeague": {
   "id": 85000013,
@@ -117,7 +117,7 @@
    "builderBaseTrophies": 3782,
    "clanRank": 2,
    "previousClanRank": 2,
-   "donations": 1168,
+   "donations": 1232,
    "donationsReceived": 1521,
    "playerHouse": {
     "elements": [
@@ -219,7 +219,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png"
     }
    },
-   "trophies": 582,
+   "trophies": 607,
    "builderBaseTrophies": 3172,
    "clanRank": 4,
    "previousClanRank": 4,
@@ -379,7 +379,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png"
     }
    },
-   "trophies": 274,
+   "trophies": 324,
    "builderBaseTrophies": 3029,
    "clanRank": 7,
    "previousClanRank": 7,
@@ -432,7 +432,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png"
     }
    },
-   "trophies": 168,
+   "trophies": 202,
    "builderBaseTrophies": 3068,
    "clanRank": 8,
    "previousClanRank": 8,
@@ -485,7 +485,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png"
     }
    },
-   "trophies": 102,
+   "trophies": 133,
    "builderBaseTrophies": 2856,
    "clanRank": 9,
    "previousClanRank": 9,
@@ -538,7 +538,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png"
     }
    },
-   "trophies": 25,
+   "trophies": 52,
    "builderBaseTrophies": 2906,
    "clanRank": 10,
    "previousClanRank": 10,
@@ -697,7 +697,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
     }
    },
-   "trophies": 40,
+   "trophies": 66,
    "builderBaseTrophies": 3331,
    "clanRank": 13,
    "previousClanRank": 13,
@@ -856,7 +856,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/yIfqSgrhiYRcuMbAPCoeCj1FTmfylCLxnrAljEZc8K0.png"
     }
    },
-   "trophies": 123,
+   "trophies": 208,
    "builderBaseTrophies": 3058,
    "clanRank": 16,
    "previousClanRank": 16,
@@ -967,7 +967,7 @@
    "clanRank": 18,
    "previousClanRank": 18,
    "donations": 59,
-   "donationsReceived": 192,
+   "donationsReceived": 256,
    "playerHouse": {
     "elements": [
      {
@@ -1015,7 +1015,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/vxV7LI0votsz0_n-8lW-Lag96D5HwKsEgEk_7247zC4.png"
     }
    },
-   "trophies": 166,
+   "trophies": 425,
    "builderBaseTrophies": 4711,
    "clanRank": 19,
    "previousClanRank": 19,
@@ -1175,7 +1175,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/uizNRh8glQZuAbLdCa-EQSf3oJnge3nqoXHjtQ6O8pw.png"
     }
    },
-   "trophies": 57,
+   "trophies": 76,
    "builderBaseTrophies": 3252,
    "clanRank": 22,
    "previousClanRank": 22,
@@ -1229,7 +1229,7 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 1704,
+   "builderBaseTrophies": 1734,
    "clanRank": 23,
    "previousClanRank": 23,
    "donations": 0,
@@ -1546,7 +1546,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/A_ZoGbh1g8wYRWygsQ_wMgbVz8GXvvfavKwlSx8C8PQ.png"
     }
    },
-   "trophies": 0,
+   "trophies": 89,
    "builderBaseTrophies": 1670,
    "clanRank": 29,
    "previousClanRank": 32,
@@ -1668,7 +1668,7 @@
    "name": "Gorilla",
    "role": "member",
    "townHallLevel": 16,
-   "expLevel": 74,
+   "expLevel": 75,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -2200,7 +2200,7 @@
    "name": "☻☻☻",
    "role": "member",
    "townHallLevel": 16,
-   "expLevel": 151,
+   "expLevel": 152,
    "league": {
     "id": 29000000,
     "name": "Unranked",
