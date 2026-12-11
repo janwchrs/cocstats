@@ -1,0 +1,705 @@
+{
+ "state": "ongoing",
+ "startTime": "20261211T070000.000Z",
+ "endTime": "20261214T070000.000Z",
+ "capitalTotalLoot": 133875,
+ "raidsCompleted": 1,
+ "totalAttacks": 39,
+ "enemyDistrictsDestroyed": 13,
+ "offensiveReward": 0,
+ "defensiveReward": 0,
+ "members": [
+  {
+   "tag": "#L9PVP880Y",
+   "name": "Nemo",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 28694
+  },
+  {
+   "tag": "#GG9VVRUJ0",
+   "name": "LordGünther",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 23193
+  },
+  {
+   "tag": "#GYJ0LULJP",
+   "name": "Emilie",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 16482
+  },
+  {
+   "tag": "#8Y2LUYJPU",
+   "name": "MaDs",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 21123
+  },
+  {
+   "tag": "#G9VRCRULP",
+   "name": "PizzaMine1134",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 19429
+  },
+  {
+   "tag": "#QJLYV2R0Y",
+   "name": "Nemo",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 11345
+  },
+  {
+   "tag": "#GQRJVGRQY",
+   "name": "Pizza-Bär",
+   "attacks": 3,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 13609
+  }
+ ],
+ "attackLog": [
+  {
+   "defender": {
+    "tag": "#2VQ99UVG",
+    "name": "Spartan Reserve",
+    "level": 16,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/4dIDi7VoXA9gKzJdxUYSz8eyNdm57bHM82H5t8LRki8.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/4dIDi7VoXA9gKzJdxUYSz8eyNdm57bHM82H5t8LRki8.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/4dIDi7VoXA9gKzJdxUYSz8eyNdm57bHM82H5t8LRki8.png"
+    }
+   },
+   "attackCount": 25,
+   "districtCount": 9,
+   "districtsDestroyed": 9,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 9,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 12127,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#GYJ0LULJP",
+        "name": "Emilie"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#GYJ0LULJP",
+        "name": "Emilie"
+       },
+       "destructionPercent": 82,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#GYJ0LULJP",
+        "name": "Emilie"
+       },
+       "destructionPercent": 59,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#GYJ0LULJP",
+        "name": "Emilie"
+       },
+       "destructionPercent": 31,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 5,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11253,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#8Y2LUYJPU",
+        "name": "MaDs"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#8Y2LUYJPU",
+        "name": "MaDs"
+       },
+       "destructionPercent": 82,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#8Y2LUYJPU",
+        "name": "MaDs"
+       },
+       "destructionPercent": 29,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 4,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 9124,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#GQRJVGRQY",
+        "name": "Pizza-Bär"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#GQRJVGRQY",
+        "name": "Pizza-Bär"
+       },
+       "destructionPercent": 50,
+       "stars": 2
+      }
+     ]
+    },
+    {
+     "id": 70000003,
+     "name": "Balloon Lagoon",
+     "districtHallLevel": 4,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 9318,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#L9PVP880Y",
+        "name": "Nemo"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#L9PVP880Y",
+        "name": "Nemo"
+       },
+       "destructionPercent": 55,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#QJLYV2R0Y",
+        "name": "Nemo"
+       },
+       "destructionPercent": 0,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000004,
+     "name": "Builder's Workshop",
+     "districtHallLevel": 4,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 9679,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#L9PVP880Y",
+        "name": "Nemo"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#L9PVP880Y",
+        "name": "Nemo"
+       },
+       "destructionPercent": 51,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#QJLYV2R0Y",
+        "name": "Nemo"
+       },
+       "destructionPercent": 0,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000005,
+     "name": "Dragon Cliffs",
+     "districtHallLevel": 4,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 9870,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#8Y2LUYJPU",
+        "name": "MaDs"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#8Y2LUYJPU",
+        "name": "MaDs"
+       },
+       "destructionPercent": 74,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#8Y2LUYJPU",
+        "name": "MaDs"
+       },
+       "destructionPercent": 39,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000006,
+     "name": "Golem Quarry",
+     "districtHallLevel": 4,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 9697,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#L9PVP880Y",
+        "name": "Nemo"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#L9PVP880Y",
+        "name": "Nemo"
+       },
+       "destructionPercent": 51,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#QJLYV2R0Y",
+        "name": "Nemo"
+       },
+       "destructionPercent": 0,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000007,
+     "name": "Skeleton Park",
+     "districtHallLevel": 3,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 9515,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#GQRJVGRQY",
+        "name": "Pizza-Bär"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#QJLYV2R0Y",
+        "name": "Nemo"
+       },
+       "destructionPercent": 45,
+       "stars": 1
+      }
+     ]
+    },
+    {
+     "id": 70000008,
+     "name": "Goblin Mines",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 6315,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#QJLYV2R0Y",
+        "name": "Nemo"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#QJLYV2R0Y",
+        "name": "Nemo"
+       },
+       "destructionPercent": 97,
+       "stars": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#VJYG2QL8",
+    "name": "765プロ",
+    "level": 19,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/pTnIdmH4SwCG32SYT42sJNCh1zmTMxGE5rVcn2TiEl0.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/pTnIdmH4SwCG32SYT42sJNCh1zmTMxGE5rVcn2TiEl0.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/pTnIdmH4SwCG32SYT42sJNCh1zmTMxGE5rVcn2TiEl0.png"
+    }
+   },
+   "attackCount": 14,
+   "districtCount": 9,
+   "districtsDestroyed": 4,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 10,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000003,
+     "name": "Balloon Lagoon",
+     "districtHallLevel": 5,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11710,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#GG9VVRUJ0",
+        "name": "LordGünther"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#GG9VVRUJ0",
+        "name": "LordGünther"
+       },
+       "destructionPercent": 92,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#GG9VVRUJ0",
+        "name": "LordGünther"
+       },
+       "destructionPercent": 43,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000004,
+     "name": "Builder's Workshop",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000005,
+     "name": "Dragon Cliffs",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000006,
+     "name": "Golem Quarry",
+     "districtHallLevel": 5,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 11574,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#G9VRCRULP",
+        "name": "PizzaMine1134"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#G9VRCRULP",
+        "name": "PizzaMine1134"
+       },
+       "destructionPercent": 72,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#GYJ0LULJP",
+        "name": "Emilie"
+       },
+       "destructionPercent": 54,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#GYJ0LULJP",
+        "name": "Emilie"
+       },
+       "destructionPercent": 40,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000007,
+     "name": "Skeleton Park",
+     "districtHallLevel": 4,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11483,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#GG9VVRUJ0",
+        "name": "LordGünther"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#GG9VVRUJ0",
+        "name": "LordGünther"
+       },
+       "destructionPercent": 45,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#GG9VVRUJ0",
+        "name": "LordGünther"
+       },
+       "destructionPercent": 24,
+       "stars": 1
+      }
+     ]
+    },
+    {
+     "id": 70000008,
+     "name": "Goblin Mines",
+     "districtHallLevel": 4,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 12210,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#G9VRCRULP",
+        "name": "PizzaMine1134"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#G9VRCRULP",
+        "name": "PizzaMine1134"
+       },
+       "destructionPercent": 93,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#G9VRCRULP",
+        "name": "PizzaMine1134"
+       },
+       "destructionPercent": 56,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#G9VRCRULP",
+        "name": "PizzaMine1134"
+       },
+       "destructionPercent": 30,
+       "stars": 0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "defenseLog": [
+  {
+   "attacker": {
+    "tag": "#2YR2VR92C",
+    "name": "Honey Boba",
+    "level": 19,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/kzYi5ckOciyrZa6K9fPICRPuMqo7WNMmEGVA7LqucZ4.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/kzYi5ckOciyrZa6K9fPICRPuMqo7WNMmEGVA7LqucZ4.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/kzYi5ckOciyrZa6K9fPICRPuMqo7WNMmEGVA7LqucZ4.png"
+    }
+   },
+   "attackCount": 0,
+   "districtCount": 9,
+   "districtsDestroyed": 0,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 10,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000003,
+     "name": "Balloon Lagoon",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000004,
+     "name": "Builder's Workshop",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000005,
+     "name": "Dragon Cliffs",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000006,
+     "name": "Golem Quarry",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000007,
+     "name": "Skeleton Park",
+     "districtHallLevel": 4,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000008,
+     "name": "Goblin Mines",
+     "districtHallLevel": 4,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    }
+   ]
+  }
+ ]
+}
