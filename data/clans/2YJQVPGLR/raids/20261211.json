@@ -2,13 +2,21 @@
  "state": "ongoing",
  "startTime": "20261211T070000.000Z",
  "endTime": "20261214T070000.000Z",
- "capitalTotalLoot": 133875,
+ "capitalTotalLoot": 153683,
  "raidsCompleted": 1,
- "totalAttacks": 39,
- "enemyDistrictsDestroyed": 13,
+ "totalAttacks": 45,
+ "enemyDistrictsDestroyed": 14,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
+  {
+   "tag": "#89VRV2PP",
+   "name": "Nudeler",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 19808
+  },
   {
    "tag": "#L9PVP880Y",
    "name": "Nemo",
@@ -394,9 +402,9 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/pTnIdmH4SwCG32SYT42sJNCh1zmTMxGE5rVcn2TiEl0.png"
     }
    },
-   "attackCount": 14,
+   "attackCount": 20,
    "districtCount": 9,
-   "districtsDestroyed": 4,
+   "districtsDestroyed": 5,
    "districts": [
     {
      "id": 70000000,
@@ -464,19 +472,71 @@
      "id": 70000004,
      "name": "Builder's Workshop",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 12338,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#89VRV2PP",
+        "name": "Nudeler"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#89VRV2PP",
+        "name": "Nudeler"
+       },
+       "destructionPercent": 90,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#89VRV2PP",
+        "name": "Nudeler"
+       },
+       "destructionPercent": 29,
+       "stars": 0
+      },
+      {
+       "attacker": {
+        "tag": "#89VRV2PP",
+        "name": "Nudeler"
+       },
+       "destructionPercent": 10,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000005,
      "name": "Dragon Cliffs",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 75,
+     "stars": 2,
+     "attackCount": 2,
+     "totalLooted": 7470,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#89VRV2PP",
+        "name": "Nudeler"
+       },
+       "destructionPercent": 75,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#89VRV2PP",
+        "name": "Nudeler"
+       },
+       "destructionPercent": 29,
+       "stars": 1
+      }
+     ]
     },
     {
      "id": 70000006,
@@ -614,9 +674,9 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/kzYi5ckOciyrZa6K9fPICRPuMqo7WNMmEGVA7LqucZ4.png"
     }
    },
-   "attackCount": 0,
+   "attackCount": 6,
    "districtCount": 9,
-   "districtsDestroyed": 0,
+   "districtsDestroyed": 2,
    "districts": [
     {
      "id": 70000000,
@@ -631,19 +691,71 @@
      "id": 70000001,
      "name": "Barbarian Camp",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11676,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#QU2U8V2YR",
+        "name": "buttercup"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#QU2U8V2YR",
+        "name": "buttercup"
+       },
+       "destructionPercent": 69,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#QU2U8V2YR",
+        "name": "buttercup"
+       },
+       "destructionPercent": 44,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000002,
      "name": "Wizard Valley",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 10643,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#QU2U8V2YR",
+        "name": "buttercup"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#QU2U8V2YR",
+        "name": "buttercup"
+       },
+       "destructionPercent": 74,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#QU2U8V2YR",
+        "name": "buttercup"
+       },
+       "destructionPercent": 37,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000003,

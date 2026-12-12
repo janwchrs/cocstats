@@ -2,10 +2,10 @@
  "state": "ongoing",
  "startTime": "20261211T070000.000Z",
  "endTime": "20261214T070000.000Z",
- "capitalTotalLoot": 58087,
- "raidsCompleted": 4,
- "totalAttacks": 48,
- "enemyDistrictsDestroyed": 14,
+ "capitalTotalLoot": 95072,
+ "raidsCompleted": 7,
+ "totalAttacks": 77,
+ "enemyDistrictsDestroyed": 23,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
@@ -16,6 +16,22 @@
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 7336
+  },
+  {
+   "tag": "#LV28RJLPP",
+   "name": "Werner",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 7303
+  },
+  {
+   "tag": "#R9U2Y0YJC",
+   "name": "Cadfael",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 8214
   },
   {
    "tag": "#LU9QVUCQG",
@@ -58,6 +74,22 @@
    "capitalResourcesLooted": 8167
   },
   {
+   "tag": "#RPVY9RCRV",
+   "name": "Rootstar",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 6347
+  },
+  {
+   "tag": "#RYCJ9QCC9",
+   "name": "DonJaw",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 8066
+  },
+  {
    "tag": "#RPUCRJY2Q",
    "name": "smittz",
    "attacks": 6,
@@ -72,6 +104,14 @@
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 9175
+  },
+  {
+   "tag": "#GUQ2UYRGY",
+   "name": "Milka",
+   "attacks": 5,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 7055
   }
  ],
  "attackLog": [
@@ -614,19 +654,35 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/x5dbDZwurehSeWZrQPudhdPnb-7EA155EkDdIWCnOvw.png"
     }
    },
-   "attackCount": 7,
+   "attackCount": 9,
    "districtCount": 3,
-   "districtsDestroyed": 2,
+   "districtsDestroyed": 3,
    "districts": [
     {
      "id": 70000000,
      "name": "Capital Peak",
      "districtHallLevel": 3,
-     "destructionPercent": 79,
-     "stars": 1,
-     "attackCount": 1,
-     "totalLooted": 2400,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 4612,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#RPVY9RCRV",
+        "name": "Rootstar"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#RPVY9RCRV",
+        "name": "Rootstar"
+       },
+       "destructionPercent": 91,
+       "stars": 1
+      },
       {
        "attacker": {
         "tag": "#GR0UQRRRQ",
@@ -703,6 +759,372 @@
         "name": "smittz"
        },
        "destructionPercent": 39,
+       "stars": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#LYYVP20L",
+    "name": "7God's Generals",
+    "level": 11,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/ERwPo-69g9Uyjr8rfhRuw6YSv9B0r24ODEsh2radCOQ.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/ERwPo-69g9Uyjr8rfhRuw6YSv9B0r24ODEsh2radCOQ.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/ERwPo-69g9Uyjr8rfhRuw6YSv9B0r24ODEsh2radCOQ.png"
+    }
+   },
+   "attackCount": 10,
+   "districtCount": 3,
+   "districtsDestroyed": 3,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 3,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 4618,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#R9U2Y0YJC",
+        "name": "Cadfael"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#R9U2Y0YJC",
+        "name": "Cadfael"
+       },
+       "destructionPercent": 79,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#R9U2Y0YJC",
+        "name": "Cadfael"
+       },
+       "destructionPercent": 64,
+       "stars": 1
+      }
+     ]
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 4106,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#R9U2Y0YJC",
+        "name": "Cadfael"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#R9U2Y0YJC",
+        "name": "Cadfael"
+       },
+       "destructionPercent": 73,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#R9U2Y0YJC",
+        "name": "Cadfael"
+       },
+       "destructionPercent": 50,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#RPVY9RCRV",
+        "name": "Rootstar"
+       },
+       "destructionPercent": 19,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 3625,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#RPVY9RCRV",
+        "name": "Rootstar"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#RPVY9RCRV",
+        "name": "Rootstar"
+       },
+       "destructionPercent": 74,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#RPVY9RCRV",
+        "name": "Rootstar"
+       },
+       "destructionPercent": 44,
+       "stars": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#LY0YYQUU",
+    "name": "undergrone",
+    "level": 14,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/mgJA1X_j1G6xd8CG5kvLSIjzYPkAHchpcpRITQ1LxGE.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/mgJA1X_j1G6xd8CG5kvLSIjzYPkAHchpcpRITQ1LxGE.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/mgJA1X_j1G6xd8CG5kvLSIjzYPkAHchpcpRITQ1LxGE.png"
+    }
+   },
+   "attackCount": 9,
+   "districtCount": 3,
+   "districtsDestroyed": 3,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 3,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 4570,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#GUQ2UYRGY",
+        "name": "Milka"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#GUQ2UYRGY",
+        "name": "Milka"
+       },
+       "destructionPercent": 91,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#GUQ2UYRGY",
+        "name": "Milka"
+       },
+       "destructionPercent": 77,
+       "stars": 1
+      }
+     ]
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 4261,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 63,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 42,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 3805,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 69,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 42,
+       "stars": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#LVCR022Y",
+    "name": "marand var",
+    "level": 5,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/YM9o6BsRdE5jyJCfuOsIj6SsIvrszd70gQQV7JTzl6E.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/YM9o6BsRdE5jyJCfuOsIj6SsIvrszd70gQQV7JTzl6E.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/YM9o6BsRdE5jyJCfuOsIj6SsIvrszd70gQQV7JTzl6E.png"
+    }
+   },
+   "attackCount": 8,
+   "districtCount": 3,
+   "districtsDestroyed": 2,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 3,
+     "destructionPercent": 81,
+     "stars": 1,
+     "attackCount": 2,
+     "totalLooted": 2480,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#LV28RJLPP",
+        "name": "Werner"
+       },
+       "destructionPercent": 81,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#LV28RJLPP",
+        "name": "Werner"
+       },
+       "destructionPercent": 40,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 4135,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#LV28RJLPP",
+        "name": "Werner"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#LV28RJLPP",
+        "name": "Werner"
+       },
+       "destructionPercent": 53,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#LV28RJLPP",
+        "name": "Werner"
+       },
+       "destructionPercent": 34,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 3173,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#LV28RJLPP",
+        "name": "Werner"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#GUQ2UYRGY",
+        "name": "Milka"
+       },
+       "destructionPercent": 92,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#GUQ2UYRGY",
+        "name": "Milka"
+       },
+       "destructionPercent": 49,
        "stars": 0
       }
      ]
