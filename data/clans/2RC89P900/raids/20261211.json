@@ -2,13 +2,21 @@
  "state": "ongoing",
  "startTime": "20261211T070000.000Z",
  "endTime": "20261214T070000.000Z",
- "capitalTotalLoot": 122120,
+ "capitalTotalLoot": 127521,
  "raidsCompleted": 10,
- "totalAttacks": 99,
- "enemyDistrictsDestroyed": 30,
+ "totalAttacks": 103,
+ "enemyDistrictsDestroyed": 31,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
+  {
+   "tag": "#C0J8QL0R",
+   "name": "nuja",
+   "attacks": 4,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 5401
+  },
   {
    "tag": "#PYLVC9J8",
    "name": "Marco",
@@ -1442,9 +1450,9 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/rTFseodzEUYkqbNxXO_YqG57bBvyQk0OW5PcqKvPcBQ.png"
     }
    },
-   "attackCount": 1,
+   "attackCount": 5,
    "districtCount": 3,
-   "districtsDestroyed": 0,
+   "districtsDestroyed": 1,
    "districts": [
     {
      "id": 70000000,
@@ -1459,20 +1467,54 @@
      "id": 70000001,
      "name": "Barbarian Camp",
      "districtHallLevel": 2,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 63,
+     "stars": 1,
+     "attackCount": 2,
+     "totalLooted": 2390,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#C0J8QL0R",
+        "name": "nuja"
+       },
+       "destructionPercent": 63,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#C0J8QL0R",
+        "name": "nuja"
+       },
+       "destructionPercent": 25,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000002,
      "name": "Wizard Valley",
      "districtHallLevel": 1,
-     "destructionPercent": 20,
-     "stars": 0,
-     "attackCount": 1,
-     "totalLooted": 545,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 3556,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#C0J8QL0R",
+        "name": "nuja"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#C0J8QL0R",
+        "name": "nuja"
+       },
+       "destructionPercent": 49,
+       "stars": 1
+      },
       {
        "attacker": {
         "tag": "#QVJQC2PRU",

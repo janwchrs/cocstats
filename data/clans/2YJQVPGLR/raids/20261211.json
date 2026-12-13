@@ -2,10 +2,10 @@
  "state": "ongoing",
  "startTime": "20261211T070000.000Z",
  "endTime": "20261214T070000.000Z",
- "capitalTotalLoot": 235523,
+ "capitalTotalLoot": 266111,
  "raidsCompleted": 2,
- "totalAttacks": 65,
- "enemyDistrictsDestroyed": 22,
+ "totalAttacks": 71,
+ "enemyDistrictsDestroyed": 25,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
@@ -64,6 +64,14 @@
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 7205
+  },
+  {
+   "tag": "#G22P88JVG",
+   "name": "Jay",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 30588
   },
   {
    "tag": "#8Y2LUYJPU",
@@ -806,9 +814,9 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/SfewAMajmC1nKwju4MMzp91hmJw8K677Vg7nOCfZubU.png"
     }
    },
-   "attackCount": 8,
+   "attackCount": 14,
    "districtCount": 9,
-   "districtsDestroyed": 4,
+   "districtsDestroyed": 7,
    "districts": [
     {
      "id": 70000000,
@@ -931,19 +939,55 @@
      "id": 70000005,
      "name": "Dragon Cliffs",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 9915,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#G22P88JVG",
+        "name": "Jay"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#G22P88JVG",
+        "name": "Jay"
+       },
+       "destructionPercent": 72,
+       "stars": 2
+      }
+     ]
     },
     {
      "id": 70000006,
      "name": "Golem Quarry",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 10437,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#G22P88JVG",
+        "name": "Jay"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#G22P88JVG",
+        "name": "Jay"
+       },
+       "destructionPercent": 62,
+       "stars": 2
+      }
+     ]
     },
     {
      "id": 70000007,
@@ -958,10 +1002,28 @@
      "id": 70000008,
      "name": "Goblin Mines",
      "districtHallLevel": 4,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 10236,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#G22P88JVG",
+        "name": "Jay"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#G22P88JVG",
+        "name": "Jay"
+       },
+       "destructionPercent": 50,
+       "stars": 1
+      }
+     ]
     }
    ]
   }
@@ -978,7 +1040,7 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/kzYi5ckOciyrZa6K9fPICRPuMqo7WNMmEGVA7LqucZ4.png"
     }
    },
-   "attackCount": 6,
+   "attackCount": 9,
    "districtCount": 9,
    "districtsDestroyed": 2,
    "districts": [
@@ -1101,10 +1163,36 @@
      "id": 70000007,
      "name": "Skeleton Park",
      "districtHallLevel": 4,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 99,
+     "stars": 2,
+     "attackCount": 3,
+     "totalLooted": 11330,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#28V2URUVL",
+        "name": "kilog"
+       },
+       "destructionPercent": 99,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#28V2URUVL",
+        "name": "kilog"
+       },
+       "destructionPercent": 66,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#28V2URUVL",
+        "name": "kilog"
+       },
+       "destructionPercent": 48,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000008,
@@ -1128,9 +1216,9 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/9gu7ZfUljm0fX4EftXljEz2w3cvSqH68XTvkKSjjtqk.png"
     }
    },
-   "attackCount": 4,
+   "attackCount": 9,
    "districtCount": 9,
-   "districtsDestroyed": 1,
+   "districtsDestroyed": 3,
    "districts": [
     {
      "id": 70000000,
@@ -1163,10 +1251,36 @@
      "id": 70000003,
      "name": "Balloon Lagoon",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11433,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#8RVPYYG0V",
+        "name": "911"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#8RVPYYG0V",
+        "name": "911"
+       },
+       "destructionPercent": 83,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#8RVPYYG0V",
+        "name": "911"
+       },
+       "destructionPercent": 46,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000004,
@@ -1208,20 +1322,38 @@
      "id": 70000006,
      "name": "Golem Quarry",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
+     "destructionPercent": 48,
      "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "attackCount": 1,
+     "totalLooted": 3385,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#8RVPYYG0V",
+        "name": "911"
+       },
+       "destructionPercent": 48,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000007,
      "name": "Skeleton Park",
      "districtHallLevel": 4,
-     "destructionPercent": 82,
-     "stars": 2,
-     "attackCount": 2,
-     "totalLooted": 9045,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11989,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#8RVPYYG0V",
+        "name": "911"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
       {
        "attacker": {
         "tag": "#Q0VL9CGRG",
