@@ -2,7 +2,7 @@
  "tag": "#RYCJ9QCC9",
  "name": "DonJaw",
  "townHallLevel": 8,
- "expLevel": 50,
+ "expLevel": 51,
  "trophies": 61,
  "bestTrophies": 303,
  "warStars": 0,
@@ -73,10 +73,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 2,
-   "value": 292,
+   "value": 294,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 292",
+   "completionInfo": "Total obstacles removed: 294",
    "village": "home"
   },
   {
@@ -91,19 +91,19 @@
   {
    "name": "Gold Grab",
    "stars": 2,
-   "value": 46018160,
+   "value": 51469775,
    "target": 100000000,
    "info": "Steal 100000000 Gold",
-   "completionInfo": "Total Gold looted: 46018160",
+   "completionInfo": "Total Gold looted: 51469775",
    "village": "home"
   },
   {
    "name": "Elixir Escapade",
    "stars": 2,
-   "value": 45324165,
+   "value": 49938236,
    "target": 100000000,
    "info": "Steal 100000000 elixir",
-   "completionInfo": "Total Elixir looted: 45324165",
+   "completionInfo": "Total Elixir looted: 49938236",
    "village": "home"
   },
   {
@@ -136,28 +136,28 @@
   {
    "name": "Humiliator",
    "stars": 2,
-   "value": 117,
+   "value": 125,
    "target": 2000,
    "info": "Destroy 2000 Town Halls in Multiplayer battles",
-   "completionInfo": "Total Town Halls destroyed: 117",
+   "completionInfo": "Total Town Halls destroyed: 125",
    "village": "home"
   },
   {
    "name": "Union Buster",
    "stars": 2,
-   "value": 319,
+   "value": 349,
    "target": 2500,
    "info": "Destroy 2500 Builder's Huts in Multiplayer battles",
-   "completionInfo": "Total Builder's Huts destroyed: 319",
+   "completionInfo": "Total Builder's Huts destroyed: 349",
    "village": "home"
   },
   {
    "name": "Conqueror",
    "stars": 1,
-   "value": 128,
+   "value": 137,
    "target": 250,
    "info": "Win 250 Multiplayer battles",
-   "completionInfo": "Total multiplayer battles won: 128",
+   "completionInfo": "Total multiplayer battles won: 137",
    "village": "home"
   },
   {
@@ -181,19 +181,19 @@
   {
    "name": "Mortar Mauler",
    "stars": 1,
-   "value": 309,
+   "value": 337,
    "target": 500,
    "info": "Destroy 500 Mortars in Multiplayer battles",
-   "completionInfo": "Total Mortars destroyed: 309",
+   "completionInfo": "Total Mortars destroyed: 337",
    "village": "home"
   },
   {
    "name": "Heroic Heist",
    "stars": 1,
-   "value": 148290,
+   "value": 167842,
    "target": 250000,
    "info": "Steal 250000 Dark Elixir",
-   "completionInfo": "Total Dark Elixir looted: 148290",
+   "completionInfo": "Total Dark Elixir looted: 167842",
    "village": "home"
   },
   {
@@ -208,10 +208,10 @@
   {
    "name": "X-Bow Exterminator",
    "stars": 1,
-   "value": 12,
+   "value": 15,
    "target": 250,
    "info": "Destroy 250 X-Bows in Multiplayer battles",
-   "completionInfo": "Total X-Bows destroyed: 12",
+   "completionInfo": "Total X-Bows destroyed: 15",
    "village": "home"
   },
   {
@@ -235,10 +235,10 @@
   {
    "name": "Clan War Wealth",
    "stars": 2,
-   "value": 17183796,
+   "value": 17571796,
    "target": 100000000,
    "info": "Collect 100000000 Gold from the Clan Castle",
-   "completionInfo": "Total Gold collected in Clan War bonuses: 17183796",
+   "completionInfo": "Total Gold collected in Clan War bonuses: 17571796",
    "village": "home"
   },
   {
@@ -361,10 +361,10 @@
   {
    "name": "Well Seasoned",
    "stars": 1,
-   "value": 12490,
+   "value": 12580,
    "target": 15000,
    "info": "Earn 15000 points in Season Challenges",
-   "completionInfo": "Total Season Challenges points: 12490",
+   "completionInfo": "Total Season Challenges points: 12580",
    "village": "home"
   },
   {
@@ -633,7 +633,7 @@
   },
   {
    "name": "P.E.K.K.A",
-   "level": 2,
+   "level": 3,
    "maxLevel": 14,
    "village": "home"
   },
