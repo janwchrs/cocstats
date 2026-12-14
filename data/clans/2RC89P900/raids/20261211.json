@@ -2,10 +2,10 @@
  "state": "ongoing",
  "startTime": "20261211T070000.000Z",
  "endTime": "20261214T070000.000Z",
- "capitalTotalLoot": 127521,
- "raidsCompleted": 10,
- "totalAttacks": 103,
- "enemyDistrictsDestroyed": 31,
+ "capitalTotalLoot": 134974,
+ "raidsCompleted": 11,
+ "totalAttacks": 112,
+ "enemyDistrictsDestroyed": 33,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
@@ -44,10 +44,10 @@
   {
    "tag": "#QVJQC2PRU",
    "name": "oleg",
-   "attacks": 3,
+   "attacks": 6,
    "attackLimit": 5,
    "bonusAttackLimit": 1,
-   "capitalResourcesLooted": 3150
+   "capitalResourcesLooted": 5406
   },
   {
    "tag": "#LU9QVUCQG",
@@ -128,6 +128,14 @@
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 8066
+  },
+  {
+   "tag": "#LRRV88QP2",
+   "name": "It With Deal",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 5197
   },
   {
    "tag": "#RPUCRJY2Q",
@@ -1450,28 +1458,78 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/rTFseodzEUYkqbNxXO_YqG57bBvyQk0OW5PcqKvPcBQ.png"
     }
    },
-   "attackCount": 5,
+   "attackCount": 11,
    "districtCount": 3,
-   "districtsDestroyed": 1,
+   "districtsDestroyed": 3,
    "districts": [
     {
      "id": 70000000,
      "name": "Capital Peak",
      "districtHallLevel": 3,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 4402,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#LRRV88QP2",
+        "name": "It With Deal"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#LRRV88QP2",
+        "name": "It With Deal"
+       },
+       "destructionPercent": 88,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#LRRV88QP2",
+        "name": "It With Deal"
+       },
+       "destructionPercent": 44,
+       "stars": 0
+      },
+      {
+       "attacker": {
+        "tag": "#QVJQC2PRU",
+        "name": "oleg"
+       },
+       "destructionPercent": 22,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000001,
      "name": "Barbarian Camp",
      "districtHallLevel": 2,
-     "destructionPercent": 63,
-     "stars": 1,
-     "attackCount": 2,
-     "totalLooted": 2390,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 4196,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#QVJQC2PRU",
+        "name": "oleg"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#QVJQC2PRU",
+        "name": "oleg"
+       },
+       "destructionPercent": 88,
+       "stars": 2
+      },
       {
        "attacker": {
         "tag": "#C0J8QL0R",
@@ -1521,6 +1579,76 @@
         "name": "oleg"
        },
        "destructionPercent": 20,
+       "stars": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#2L2G22U2C",
+    "name": "Be•Winner✓",
+    "level": 4,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/vaxQN0ClDQyFvsYU2tmmbbMgwCPkzNcv5UMVMd_10sc.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/vaxQN0ClDQyFvsYU2tmmbbMgwCPkzNcv5UMVMd_10sc.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/vaxQN0ClDQyFvsYU2tmmbbMgwCPkzNcv5UMVMd_10sc.png"
+    }
+   },
+   "attackCount": 3,
+   "districtCount": 3,
+   "districtsDestroyed": 0,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 3,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 2,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 1,
+     "destructionPercent": 52,
+     "stars": 1,
+     "attackCount": 3,
+     "totalLooted": 1245,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#LRRV88QP2",
+        "name": "It With Deal"
+       },
+       "destructionPercent": 52,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#LRRV88QP2",
+        "name": "It With Deal"
+       },
+       "destructionPercent": 44,
+       "stars": 0
+      },
+      {
+       "attacker": {
+        "tag": "#LRRV88QP2",
+        "name": "It With Deal"
+       },
+       "destructionPercent": 40,
        "stars": 0
       }
      ]
