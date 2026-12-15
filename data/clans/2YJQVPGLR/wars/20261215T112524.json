@@ -1,0 +1,179 @@
+{
+ "state": "preparation",
+ "teamSize": 10,
+ "attacksPerMember": 2,
+ "battleModifier": "none",
+ "preparationStartTime": "20261215T112524.000Z",
+ "startTime": "20261216T102524.000Z",
+ "endTime": "20261217T102524.000Z",
+ "clan": {
+  "tag": "#2YJQVPGLR",
+  "name": "Gesundheit",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png"
+  },
+  "clanLevel": 19,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0.0,
+  "members": [
+   {
+    "tag": "#JL09Q2RJ",
+    "name": "Жако",
+    "townhallLevel": 19,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R2CGJJLJ",
+    "name": "Iris",
+    "townhallLevel": 18,
+    "mapPosition": 4,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#Y200JJJ88",
+    "name": "Samu435",
+    "townhallLevel": 16,
+    "mapPosition": 7,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#YUR0LVGV",
+    "name": "OHG",
+    "townhallLevel": 19,
+    "mapPosition": 5,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#9J9JRGRG8",
+    "name": "Ghost Winner",
+    "townhallLevel": 19,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#Q8Y90JLRP",
+    "name": "ANUBIS",
+    "townhallLevel": 16,
+    "mapPosition": 8,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#98VUCPJ9V",
+    "name": "Mr. T",
+    "townhallLevel": 19,
+    "mapPosition": 3,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GY80CUJPP",
+    "name": "boss",
+    "townhallLevel": 16,
+    "mapPosition": 10,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#Q9PGY90L8",
+    "name": "Louis",
+    "townhallLevel": 18,
+    "mapPosition": 6,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GQRJVGRQY",
+    "name": "Pizza-Bär",
+    "townhallLevel": 14,
+    "mapPosition": 9,
+    "opponentAttacks": 0
+   }
+  ]
+ },
+ "opponent": {
+  "tag": "#R9G8C08",
+  "name": "Ragnarök",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/eXT_SK7puEb6jObR4Kbdzvvm-yldGkCqGzD-VB_Q2os.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/eXT_SK7puEb6jObR4Kbdzvvm-yldGkCqGzD-VB_Q2os.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/eXT_SK7puEb6jObR4Kbdzvvm-yldGkCqGzD-VB_Q2os.png"
+  },
+  "clanLevel": 26,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0.0,
+  "members": [
+   {
+    "tag": "#G8CJRUQ00",
+    "name": "Luci",
+    "townhallLevel": 17,
+    "mapPosition": 10,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#JV290J80",
+    "name": "iLenni",
+    "townhallLevel": 17,
+    "mapPosition": 6,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2089PYV9P",
+    "name": "...eyDau...",
+    "townhallLevel": 19,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QCVYVPVL9",
+    "name": "DrEcksfubi",
+    "townhallLevel": 19,
+    "mapPosition": 4,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2J09R08GP",
+    "name": "Luca",
+    "townhallLevel": 19,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#G9UYPRRUR",
+    "name": "Fubnub",
+    "townhallLevel": 16,
+    "mapPosition": 7,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GP80L00YJ",
+    "name": "KingGeedorah",
+    "townhallLevel": 16,
+    "mapPosition": 8,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#G0QPRGUGC",
+    "name": "Madvillainy",
+    "townhallLevel": 19,
+    "mapPosition": 3,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#G0CR9LCUR",
+    "name": "MF_DOOM",
+    "townhallLevel": 16,
+    "mapPosition": 9,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GYJYPPL98",
+    "name": "Eisfubi",
+    "townhallLevel": 18,
+    "mapPosition": 5,
+    "opponentAttacks": 0
+   }
+  ]
+ }
+}

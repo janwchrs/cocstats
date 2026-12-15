@@ -17,7 +17,7 @@
  },
  "clanLevel": 19,
  "clanPoints": 83150,
- "clanBuilderBasePoints": 33525,
+ "clanBuilderBasePoints": 33514,
  "clanCapitalPoints": 2628,
  "capitalLeague": {
   "id": 85000013,
@@ -59,11 +59,11 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
     }
    },
-   "trophies": 25,
+   "trophies": 65,
    "builderBaseTrophies": 4267,
    "clanRank": 1,
    "previousClanRank": 1,
-   "donations": 834,
+   "donations": 865,
    "donationsReceived": 520,
    "playerHouse": {
     "elements": [
@@ -198,6 +198,59 @@
    }
   },
   {
+   "tag": "#L9PVP880Y",
+   "name": "Nemo",
+   "role": "member",
+   "townHallLevel": 18,
+   "expLevel": 196,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000032,
+    "name": "Electro League 32",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png"
+    }
+   },
+   "trophies": 657,
+   "builderBaseTrophies": 3089,
+   "clanRank": 4,
+   "previousClanRank": 6,
+   "donations": 53,
+   "donationsReceived": 0,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000002
+     },
+     {
+      "type": "walls",
+      "id": 82000049
+     },
+     {
+      "type": "roof",
+      "id": 82000016
+     },
+     {
+      "type": "decoration",
+      "id": 82000063
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000025,
+    "name": "Iron League I"
+   }
+  },
+  {
    "tag": "#P0LG9JRGL",
    "name": "TSCHASDIN",
    "role": "admin",
@@ -219,10 +272,10 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png"
     }
    },
-   "trophies": 142,
+   "trophies": 314,
    "builderBaseTrophies": 3029,
-   "clanRank": 4,
-   "previousClanRank": 6,
+   "clanRank": 5,
+   "previousClanRank": 4,
    "donations": 453,
    "donationsReceived": 0,
    "playerHouse": {
@@ -274,8 +327,8 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 2828,
-   "clanRank": 5,
-   "previousClanRank": 4,
+   "clanRank": 6,
+   "previousClanRank": 5,
    "donations": 438,
    "donationsReceived": 354,
    "playerHouse": {
@@ -304,59 +357,6 @@
    }
   },
   {
-   "tag": "#L9PVP880Y",
-   "name": "Nemo",
-   "role": "member",
-   "townHallLevel": 18,
-   "expLevel": 196,
-   "league": {
-    "id": 29000000,
-    "name": "Unranked",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-    }
-   },
-   "leagueTier": {
-    "id": 105000032,
-    "name": "Electro League 32",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leaguetiers/125/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png",
-     "large": "https://api-assets.clashofclans.com/leaguetiers/326/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png"
-    }
-   },
-   "trophies": 0,
-   "builderBaseTrophies": 3089,
-   "clanRank": 6,
-   "previousClanRank": 5,
-   "donations": 53,
-   "donationsReceived": 0,
-   "playerHouse": {
-    "elements": [
-     {
-      "type": "ground",
-      "id": 82000002
-     },
-     {
-      "type": "walls",
-      "id": 82000049
-     },
-     {
-      "type": "roof",
-      "id": 82000016
-     },
-     {
-      "type": "decoration",
-      "id": 82000063
-     }
-    ]
-   },
-   "builderBaseLeague": {
-    "id": 44000025,
-    "name": "Iron League I"
-   }
-  },
-  {
    "tag": "#89VRV2PP",
    "name": "Nudeler",
    "role": "admin",
@@ -378,7 +378,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png"
     }
    },
-   "trophies": 12,
+   "trophies": 35,
    "builderBaseTrophies": 3068,
    "clanRank": 7,
    "previousClanRank": 7,
@@ -590,7 +590,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
     }
    },
-   "trophies": 29,
+   "trophies": 81,
    "builderBaseTrophies": 3331,
    "clanRank": 11,
    "previousClanRank": 12,
@@ -643,8 +643,8 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
     }
    },
-   "trophies": 27,
-   "builderBaseTrophies": 3058,
+   "trophies": 55,
+   "builderBaseTrophies": 2996,
    "clanRank": 12,
    "previousClanRank": 11,
    "donations": 0,
@@ -670,8 +670,8 @@
     ]
    },
    "builderBaseLeague": {
-    "id": 44000025,
-    "name": "Iron League I"
+    "id": 44000024,
+    "name": "Iron League II"
    }
   },
   {
@@ -696,7 +696,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
     }
    },
-   "trophies": 12,
+   "trophies": 44,
    "builderBaseTrophies": 3113,
    "clanRank": 13,
    "previousClanRank": 15,
@@ -961,7 +961,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/JLqVXdNkAGjD_yqMRDgu9KK-hDrulNPjsKU4EugHqX8.png"
     }
    },
-   "trophies": 0,
+   "trophies": 71,
    "builderBaseTrophies": 4711,
    "clanRank": 18,
    "previousClanRank": 18,
@@ -1179,7 +1179,7 @@
    "clanRank": 22,
    "previousClanRank": 22,
    "donations": 0,
-   "donationsReceived": 202,
+   "donationsReceived": 280,
    "playerHouse": {
     "elements": [
      {
@@ -2114,7 +2114,7 @@
    "builderBaseTrophies": 2456,
    "clanRank": 40,
    "previousClanRank": 40,
-   "donations": 0,
+   "donations": 47,
    "donationsReceived": 0,
    "playerHouse": {
     "elements": [
