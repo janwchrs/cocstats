@@ -4,7 +4,7 @@
  "townHallLevel": 17,
  "townHallWeaponLevel": 1,
  "expLevel": 213,
- "trophies": 71,
+ "trophies": 120,
  "bestTrophies": 5073,
  "warStars": 283,
  "attackWins": 0,
@@ -47,7 +47,7 @@
    "trophies": 5011
   },
   "currentSeason": {
-   "trophies": 71
+   "trophies": 120
   }
  },
  "currentLeagueGroupTag": "#9PCJ9C8",
@@ -139,46 +139,46 @@
   {
    "name": "Wall Buster",
    "stars": 3,
-   "value": 66992,
+   "value": 67151,
    "target": 2000,
    "info": "Destroy 2000 Walls in Multiplayer battles",
-   "completionInfo": "Total Walls destroyed: 66992",
+   "completionInfo": "Total Walls destroyed: 67151",
    "village": "home"
   },
   {
    "name": "Humiliator",
    "stars": 3,
-   "value": 2886,
+   "value": 2889,
    "target": 2000,
    "info": "Destroy 2000 Town Halls in Multiplayer battles",
-   "completionInfo": "Total Town Halls destroyed: 2886",
+   "completionInfo": "Total Town Halls destroyed: 2889",
    "village": "home"
   },
   {
    "name": "Union Buster",
    "stars": 3,
-   "value": 17467,
+   "value": 17482,
    "target": 2500,
    "info": "Destroy 2500 Builder's Huts in Multiplayer battles",
-   "completionInfo": "Total Builder's Huts destroyed: 17467",
+   "completionInfo": "Total Builder's Huts destroyed: 17482",
    "village": "home"
   },
   {
    "name": "Conqueror",
    "stars": 2,
-   "value": 4450,
+   "value": 4453,
    "target": 5000,
    "info": "Win 5000 Multiplayer battles",
-   "completionInfo": "Total multiplayer battles won: 4450",
+   "completionInfo": "Total multiplayer battles won: 4453",
    "village": "home"
   },
   {
    "name": "Unbreakable",
    "stars": 2,
-   "value": 459,
+   "value": 460,
    "target": 500,
    "info": "Successfully defend against 500 attacks",
-   "completionInfo": "Total defenses won: 459",
+   "completionInfo": "Total defenses won: 460",
    "village": "home"
   },
   {
@@ -193,19 +193,19 @@
   {
    "name": "Mortar Mauler",
    "stars": 3,
-   "value": 14430,
+   "value": 14440,
    "target": 5000,
    "info": "Destroy 5000 Mortars in Multiplayer battles",
-   "completionInfo": "Total Mortars destroyed: 14430",
+   "completionInfo": "Total Mortars destroyed: 14440",
    "village": "home"
   },
   {
    "name": "Heroic Heist",
    "stars": 3,
-   "value": 26858736,
+   "value": 26913522,
    "target": 1000000,
    "info": "Steal 1000000 Dark Elixir",
-   "completionInfo": "Total Dark Elixir looted: 26858736",
+   "completionInfo": "Total Dark Elixir looted: 26913522",
    "village": "home"
   },
   {
@@ -220,19 +220,19 @@
   {
    "name": "X-Bow Exterminator",
    "stars": 3,
-   "value": 10581,
+   "value": 10592,
    "target": 2500,
    "info": "Destroy 2500 X-Bows in Multiplayer battles",
-   "completionInfo": "Total X-Bows destroyed: 10581",
+   "completionInfo": "Total X-Bows destroyed: 10592",
    "village": "home"
   },
   {
    "name": "Firefighter",
    "stars": 3,
-   "value": 6912,
+   "value": 6920,
    "target": 5000,
    "info": "Destroy 5000 Inferno Towers in Multiplayer battles",
-   "completionInfo": "Total Inferno Towers destroyed: 6912",
+   "completionInfo": "Total Inferno Towers destroyed: 6920",
    "village": "home"
   },
   {
@@ -256,10 +256,10 @@
   {
    "name": "Anti-Artillery",
    "stars": 3,
-   "value": 2690,
+   "value": 2693,
    "target": 2000,
    "info": "Destroy 2000 Eagle or Inferno Artilleries in Multiplayer battles",
-   "completionInfo": "Total Eagle or Inferno Artilleries destroyed: 2690",
+   "completionInfo": "Total Eagle or Inferno Artilleries destroyed: 2693",
    "village": "home"
   },
   {
@@ -373,37 +373,37 @@
   {
    "name": "Well Seasoned",
    "stars": 3,
-   "value": 155890,
+   "value": 156000,
    "target": 50000,
    "info": "Earn 50000 points in Season Challenges",
-   "completionInfo": "Total Season Challenges points: 155890",
+   "completionInfo": "Total Season Challenges points: 156000",
    "village": "home"
   },
   {
    "name": "Shattered and Scattered",
    "stars": 2,
-   "value": 3519,
+   "value": 3523,
    "target": 4000,
    "info": "Destroy 4000 Scattershots in Multiplayer battles",
-   "completionInfo": "Total Scattershots destroyed: 3519",
+   "completionInfo": "Total Scattershots destroyed: 3523",
    "village": "home"
   },
   {
    "name": "Not So Easy This Time",
    "stars": 3,
-   "value": 2035,
+   "value": 2038,
    "target": 2000,
    "info": "Destroy 2000 weaponized Town Halls in Multiplayer battles",
-   "completionInfo": "Weaponized Town Halls destroyed: 2035",
+   "completionInfo": "Weaponized Town Halls destroyed: 2038",
    "village": "home"
   },
   {
    "name": "Bust This!",
    "stars": 3,
-   "value": 6472,
+   "value": 6487,
    "target": 2500,
    "info": "Destroy 2500 weaponized Builder's Huts in Multiplayer battles",
-   "completionInfo": "Total weaponized Builder's Huts destroyed: 6472",
+   "completionInfo": "Total weaponized Builder's Huts destroyed: 6487",
    "village": "home"
   },
   {
@@ -445,19 +445,19 @@
   {
    "name": "Counterspell",
    "stars": 2,
-   "value": 1790,
+   "value": 1796,
    "target": 4000,
    "info": "Destroy 4000 Spell Towers in Multiplayer Battles",
-   "completionInfo": "Total Spell Towers Destroyed: 1790",
+   "completionInfo": "Total Spell Towers Destroyed: 1796",
    "village": "home"
   },
   {
    "name": "Monolith Masher",
    "stars": 2,
-   "value": 858,
+   "value": 861,
    "target": 2000,
    "info": "Destroy 2000 Monoliths in Multiplayer Battles",
-   "completionInfo": "Total Monoliths Destroyed: 858",
+   "completionInfo": "Total Monoliths Destroyed: 861",
    "village": "home"
   },
   {
@@ -481,37 +481,37 @@
   {
    "name": "Multi-Archer Tower Terminator",
    "stars": 2,
-   "value": 609,
+   "value": 616,
    "target": 5000,
    "info": "Destroy 5000 Multi-Archer Towers in Multiplayer Battles",
-   "completionInfo": "Total Multi-Archer Towers Destroyed: 609",
+   "completionInfo": "Total Multi-Archer Towers Destroyed: 616",
    "village": "home"
   },
   {
    "name": "Ricochet Cannon Crusher",
    "stars": 2,
-   "value": 658,
+   "value": 666,
    "target": 5000,
    "info": "Destroy 5000 Ricochet Cannons in Multiplayer Battles",
-   "completionInfo": "Total Ricochet Cannons Destroyed: 658",
+   "completionInfo": "Total Ricochet Cannons Destroyed: 666",
    "village": "home"
   },
   {
    "name": "Firespitter Finisher",
    "stars": 1,
-   "value": 142,
+   "value": 148,
    "target": 400,
    "info": "Destroy 400 Firespitters in Multiplayer Battles",
-   "completionInfo": "Total Firespitters Destroyed: 142",
+   "completionInfo": "Total Firespitters Destroyed: 148",
    "village": "home"
   },
   {
    "name": "Multi-Gear Tower Trampler",
    "stars": 1,
-   "value": 71,
+   "value": 73,
    "target": 200,
    "info": "Destroy 200 Multi-Gear Towers in Multiplayer Battles",
-   "completionInfo": "Total Multi-Gear Towers Destroyed: 71",
+   "completionInfo": "Total Multi-Gear Towers Destroyed: 73",
    "village": "home"
   },
   {
@@ -526,10 +526,10 @@
   {
    "name": "Crafter’s Nightmare",
    "stars": 2,
-   "value": 374,
+   "value": 377,
    "target": 2000,
    "info": "Destroy 2000 Crafted Defenses in Multiplayer Battles",
-   "completionInfo": "Total Crafted Defenses Destroyed: 374",
+   "completionInfo": "Total Crafted Defenses Destroyed: 377",
    "village": "home"
   },
   {
