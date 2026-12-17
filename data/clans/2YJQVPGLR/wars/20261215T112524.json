@@ -1,5 +1,5 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 10,
  "attacksPerMember": 2,
  "battleModifier": "none",
@@ -15,9 +15,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png"
   },
   "clanLevel": 19,
-  "attacks": 9,
-  "stars": 19,
-  "destructionPercentage": 75.2,
+  "attacks": 10,
+  "stars": 22,
+  "destructionPercentage": 85.2,
   "members": [
    {
     "tag": "#JL09Q2RJ",
@@ -65,6 +65,14 @@
       "destructionPercentage": 100,
       "order": 8,
       "duration": 129
+     },
+     {
+      "attackerTag": "#R2CGJJLJ",
+      "defenderTag": "#GP80L00YJ",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 24,
+      "duration": 94
      }
     ],
     "opponentAttacks": 2,
@@ -445,7 +453,15 @@
     "name": "KingGeedorah",
     "townhallLevel": 16,
     "mapPosition": 8,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#R2CGJJLJ",
+     "defenderTag": "#GP80L00YJ",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 24,
+     "duration": 94
+    }
    },
    {
     "tag": "#G0QPRGUGC",

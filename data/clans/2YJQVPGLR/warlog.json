@@ -1,5 +1,38 @@
 [
  {
+  "result": "lose",
+  "endTime": "20261217T102524.000Z",
+  "teamSize": 10,
+  "attacksPerMember": 2,
+  "battleModifier": "none",
+  "clan": {
+   "tag": "#2YJQVPGLR",
+   "name": "Gesundheit",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png"
+   },
+   "clanLevel": 19,
+   "attacks": 10,
+   "stars": 22,
+   "destructionPercentage": 85.2,
+   "expEarned": 175
+  },
+  "opponent": {
+   "tag": "#R9G8C08",
+   "name": "Ragnarök",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/eXT_SK7puEb6jObR4Kbdzvvm-yldGkCqGzD-VB_Q2os.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/eXT_SK7puEb6jObR4Kbdzvvm-yldGkCqGzD-VB_Q2os.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/eXT_SK7puEb6jObR4Kbdzvvm-yldGkCqGzD-VB_Q2os.png"
+   },
+   "clanLevel": 26,
+   "stars": 29,
+   "destructionPercentage": 95.2
+  }
+ },
+ {
   "result": "tie",
   "endTime": "20261209T233419.000Z",
   "teamSize": 15,

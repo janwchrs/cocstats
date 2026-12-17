@@ -25,10 +25,10 @@
  },
  "requiredTrophies": 3000,
  "warFrequency": "moreThanOncePerWeek",
- "warWinStreak": 1,
+ "warWinStreak": 0,
  "warWins": 97,
  "warTies": 7,
- "warLosses": 82,
+ "warLosses": 83,
  "isWarLogPublic": true,
  "warLeague": {
   "id": 48000012,
@@ -59,7 +59,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
     }
    },
-   "trophies": 266,
+   "trophies": 346,
    "builderBaseTrophies": 4267,
    "clanRank": 1,
    "previousClanRank": 1,
@@ -434,7 +434,7 @@
    "trophies": 11,
    "builderBaseTrophies": 2906,
    "clanRank": 8,
-   "previousClanRank": 9,
+   "previousClanRank": 8,
    "donations": 34,
    "donationsReceived": 0,
    "playerHouse": {
@@ -487,7 +487,7 @@
    "trophies": 0,
    "builderBaseTrophies": 2856,
    "clanRank": 9,
-   "previousClanRank": 8,
+   "previousClanRank": 9,
    "donations": 3,
    "donationsReceived": 0,
    "playerHouse": {
@@ -569,6 +569,59 @@
    }
   },
   {
+   "tag": "#Q9PGY90L8",
+   "name": "Louis",
+   "role": "admin",
+   "townHallLevel": 18,
+   "expLevel": 217,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000027,
+    "name": "Titan League 27",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
+    }
+   },
+   "trophies": 166,
+   "builderBaseTrophies": 3113,
+   "clanRank": 11,
+   "previousClanRank": 13,
+   "donations": 414,
+   "donationsReceived": 59,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000004
+     },
+     {
+      "type": "walls",
+      "id": 82000049
+     },
+     {
+      "type": "roof",
+      "id": 82000035
+     },
+     {
+      "type": "decoration",
+      "id": 82000066
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000025,
+    "name": "Iron League I"
+   }
+  },
+  {
    "tag": "#8J9C892VR",
    "name": "Hydracor",
    "role": "admin",
@@ -592,7 +645,7 @@
    },
    "trophies": 139,
    "builderBaseTrophies": 3331,
-   "clanRank": 11,
+   "clanRank": 12,
    "previousClanRank": 11,
    "donations": 523,
    "donationsReceived": 0,
@@ -622,59 +675,6 @@
    }
   },
   {
-   "tag": "#Q9PGY90L8",
-   "name": "Louis",
-   "role": "admin",
-   "townHallLevel": 18,
-   "expLevel": 217,
-   "league": {
-    "id": 29000000,
-    "name": "Unranked",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-    }
-   },
-   "leagueTier": {
-    "id": 105000027,
-    "name": "Titan League 27",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leaguetiers/125/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png",
-     "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
-    }
-   },
-   "trophies": 123,
-   "builderBaseTrophies": 3113,
-   "clanRank": 12,
-   "previousClanRank": 12,
-   "donations": 414,
-   "donationsReceived": 59,
-   "playerHouse": {
-    "elements": [
-     {
-      "type": "ground",
-      "id": 82000004
-     },
-     {
-      "type": "walls",
-      "id": 82000049
-     },
-     {
-      "type": "roof",
-      "id": 82000035
-     },
-     {
-      "type": "decoration",
-      "id": 82000066
-     }
-    ]
-   },
-   "builderBaseLeague": {
-    "id": 44000025,
-    "name": "Iron League I"
-   }
-  },
-  {
    "tag": "#LPUL0CQJQ",
    "name": "[4k]Notuto",
    "role": "member",
@@ -696,10 +696,10 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
     }
    },
-   "trophies": 101,
+   "trophies": 124,
    "builderBaseTrophies": 2626,
    "clanRank": 13,
-   "previousClanRank": 13,
+   "previousClanRank": 12,
    "donations": 0,
    "donationsReceived": 0,
    "playerHouse": {
@@ -1121,7 +1121,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/uizNRh8glQZuAbLdCa-EQSf3oJnge3nqoXHjtQ6O8pw.png"
     }
    },
-   "trophies": 0,
+   "trophies": 68,
    "builderBaseTrophies": 3252,
    "clanRank": 21,
    "previousClanRank": 21,

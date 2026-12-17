@@ -9,8 +9,8 @@
  "attackWins": 0,
  "defenseWins": 0,
  "builderHallLevel": 7,
- "builderBaseTrophies": 1931,
- "bestBuilderBaseTrophies": 1931,
+ "builderBaseTrophies": 1964,
+ "bestBuilderBaseTrophies": 1964,
  "role": "member",
  "warPreference": "in",
  "donations": 53,
@@ -73,10 +73,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 2,
-   "value": 312,
+   "value": 315,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 312",
+   "completionInfo": "Total obstacles removed: 315",
    "village": "home"
   },
   {
@@ -118,10 +118,10 @@
   {
    "name": "Empire Builder",
    "stars": 3,
-   "value": 4,
+   "value": 5,
    "target": 4,
    "info": "Upgrade Clan Castle to level 4",
-   "completionInfo": "Current Clan Castle level: 4",
+   "completionInfo": "Current Clan Castle level: 5",
    "village": "home"
   },
   {
@@ -235,10 +235,10 @@
   {
    "name": "Clan War Wealth",
    "stars": 2,
-   "value": 20176156,
+   "value": 20647666,
    "target": 100000000,
    "info": "Collect 100000000 Gold from the Clan Castle",
-   "completionInfo": "Total Gold collected in Clan War bonuses: 20176156",
+   "completionInfo": "Total Gold collected in Clan War bonuses: 20647666",
    "village": "home"
   },
   {
@@ -289,19 +289,19 @@
   {
    "name": "Un-Build It",
    "stars": 2,
-   "value": 150,
+   "value": 152,
    "target": 2000,
    "info": "Destroy 2000 Builder Halls in Builder Battles",
-   "completionInfo": "Total Builder Halls destroyed: 150",
+   "completionInfo": "Total Builder Halls destroyed: 152",
    "village": "builderBase"
   },
   {
    "name": "Champion Builder",
    "stars": 2,
-   "value": 1931,
+   "value": 1964,
    "target": 3000,
    "info": "Achieve a total of 3000 trophies in Builder Battles",
-   "completionInfo": "Builder Trophy record: 1931",
+   "completionInfo": "Builder Trophy record: 1964",
    "village": "builderBase"
   },
   {
@@ -361,10 +361,10 @@
   {
    "name": "Well Seasoned",
    "stars": 1,
-   "value": 12940,
+   "value": 13030,
    "target": 15000,
    "info": "Earn 15000 points in Season Challenges",
-   "completionInfo": "Total Season Challenges points: 12940",
+   "completionInfo": "Total Season Challenges points: 13030",
    "village": "home"
   },
   {
@@ -627,7 +627,7 @@
   },
   {
    "name": "Dragon",
-   "level": 3,
+   "level": 4,
    "maxLevel": 14,
    "village": "home"
   },
@@ -825,15 +825,15 @@
    "maxLevel": 115,
    "equipment": [
     {
-     "name": "Earthquake Boots",
+     "name": "Blizzard Axe",
      "level": 9,
-     "maxLevel": 18,
+     "maxLevel": 33,
      "village": "home"
     },
     {
-     "name": "Giant Gauntlet",
-     "level": 6,
-     "maxLevel": 27,
+     "name": "Earthquake Boots",
+     "level": 9,
+     "maxLevel": 18,
      "village": "home"
     }
    ],
@@ -852,7 +852,7 @@
     },
     {
      "name": "Archer Puppet",
-     "level": 1,
+     "level": 2,
      "maxLevel": 18,
      "village": "home"
     }
@@ -864,19 +864,45 @@
    "level": 3,
    "maxLevel": 35,
    "village": "builderBase"
+  },
+  {
+   "name": "Minion Prince",
+   "level": 1,
+   "maxLevel": 100,
+   "equipment": [
+    {
+     "name": "Dark Orb",
+     "level": 1,
+     "maxLevel": 18,
+     "village": "home"
+    },
+    {
+     "name": "Henchmen Puppet",
+     "level": 1,
+     "maxLevel": 18,
+     "village": "home"
+    }
+   ],
+   "village": "home"
   }
  ],
  "heroEquipment": [
   {
    "name": "Giant Gauntlet",
-   "level": 6,
+   "level": 8,
    "maxLevel": 27,
    "village": "home"
   },
   {
    "name": "Blizzard Axe",
-   "level": 1,
+   "level": 9,
    "maxLevel": 33,
+   "village": "home"
+  },
+  {
+   "name": "Archer Puppet",
+   "level": 2,
+   "maxLevel": 18,
    "village": "home"
   },
   {
@@ -904,7 +930,13 @@
    "village": "home"
   },
   {
-   "name": "Archer Puppet",
+   "name": "Henchmen Puppet",
+   "level": 1,
+   "maxLevel": 18,
+   "village": "home"
+  },
+  {
+   "name": "Dark Orb",
    "level": 1,
    "maxLevel": 18,
    "village": "home"
