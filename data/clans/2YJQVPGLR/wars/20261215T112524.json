@@ -15,15 +15,33 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png"
   },
   "clanLevel": 19,
-  "attacks": 4,
-  "stars": 10,
-  "destructionPercentage": 33.0,
+  "attacks": 8,
+  "stars": 18,
+  "destructionPercentage": 69.8,
   "members": [
    {
     "tag": "#JL09Q2RJ",
     "name": "Жако",
     "townhallLevel": 19,
     "mapPosition": 1,
+    "attacks": [
+     {
+      "attackerTag": "#JL09Q2RJ",
+      "defenderTag": "#2J09R08GP",
+      "stars": 2,
+      "destructionPercentage": 83,
+      "order": 21,
+      "duration": 144
+     },
+     {
+      "attackerTag": "#JL09Q2RJ",
+      "defenderTag": "#2089PYV9P",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 22,
+      "duration": 162
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#2J09R08GP",
@@ -79,6 +97,16 @@
     "name": "OHG",
     "townhallLevel": 19,
     "mapPosition": 5,
+    "attacks": [
+     {
+      "attackerTag": "#YUR0LVGV",
+      "defenderTag": "#JV290J80",
+      "stars": 1,
+      "destructionPercentage": 87,
+      "order": 20,
+      "duration": 120
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#JV290J80",
@@ -197,6 +225,16 @@
     "name": "Pizza-Bär",
     "townhallLevel": 14,
     "mapPosition": 9,
+    "attacks": [
+     {
+      "attackerTag": "#GQRJVGRQY",
+      "defenderTag": "#G8CJRUQ00",
+      "stars": 2,
+      "destructionPercentage": 98,
+      "order": 19,
+      "duration": 180
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#G8CJRUQ00",
@@ -245,7 +283,15 @@
       "duration": 94
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#GQRJVGRQY",
+     "defenderTag": "#G8CJRUQ00",
+     "stars": 2,
+     "destructionPercentage": 98,
+     "order": 19,
+     "duration": 180
+    }
    },
    {
     "tag": "#JV290J80",
@@ -270,14 +316,30 @@
       "duration": 178
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#YUR0LVGV",
+     "defenderTag": "#JV290J80",
+     "stars": 1,
+     "destructionPercentage": 87,
+     "order": 20,
+     "duration": 120
+    }
    },
    {
     "tag": "#2089PYV9P",
     "name": "...eyDau...",
     "townhallLevel": 19,
     "mapPosition": 2,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#JL09Q2RJ",
+     "defenderTag": "#2089PYV9P",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 22,
+     "duration": 162
+    }
    },
    {
     "tag": "#QCVYVPVL9",
@@ -335,7 +397,15 @@
       "duration": 153
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#JL09Q2RJ",
+     "defenderTag": "#2J09R08GP",
+     "stars": 2,
+     "destructionPercentage": 83,
+     "order": 21,
+     "duration": 144
+    }
    },
    {
     "tag": "#G9UYPRRUR",

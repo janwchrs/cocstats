@@ -4,7 +4,7 @@
  "townHallLevel": 17,
  "townHallWeaponLevel": 1,
  "expLevel": 213,
- "trophies": 240,
+ "trophies": 262,
  "bestTrophies": 5073,
  "warStars": 283,
  "attackWins": 0,
@@ -47,7 +47,7 @@
    "trophies": 5011
   },
   "currentSeason": {
-   "trophies": 240
+   "trophies": 262
   }
  },
  "currentLeagueGroupTag": "#9PCJ9C8",
@@ -175,10 +175,10 @@
   {
    "name": "Unbreakable",
    "stars": 2,
-   "value": 460,
+   "value": 461,
    "target": 500,
    "info": "Successfully defend against 500 attacks",
-   "completionInfo": "Total defenses won: 460",
+   "completionInfo": "Total defenses won: 461",
    "village": "home"
   },
   {
