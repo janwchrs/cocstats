@@ -15,9 +15,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png"
   },
   "clanLevel": 19,
-  "attacks": 8,
-  "stars": 18,
-  "destructionPercentage": 69.8,
+  "attacks": 9,
+  "stars": 19,
+  "destructionPercentage": 75.2,
   "members": [
    {
     "tag": "#JL09Q2RJ",
@@ -233,6 +233,14 @@
       "destructionPercentage": 98,
       "order": 19,
       "duration": 180
+     },
+     {
+      "attackerTag": "#GQRJVGRQY",
+      "defenderTag": "#G0CR9LCUR",
+      "stars": 1,
+      "destructionPercentage": 54,
+      "order": 23,
+      "duration": 33
      }
     ],
     "opponentAttacks": 1,
@@ -487,7 +495,15 @@
       "duration": 121
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#GQRJVGRQY",
+     "defenderTag": "#G0CR9LCUR",
+     "stars": 1,
+     "destructionPercentage": 54,
+     "order": 23,
+     "duration": 33
+    }
    },
    {
     "tag": "#GYJYPPL98",

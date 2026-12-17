@@ -576,50 +576,6 @@
    }
   }
  ],
- "heroEquipment": [
-  {
-   "name": "Giant Gauntlet",
-   "level": 6,
-   "maxLevel": 27,
-   "village": "home"
-  },
-  {
-   "name": "Blizzard Axe",
-   "level": 1,
-   "maxLevel": 33,
-   "village": "home"
-  },
-  {
-   "name": "Invisibility Vial",
-   "level": 9,
-   "maxLevel": 18,
-   "village": "home"
-  },
-  {
-   "name": "Earthquake Boots",
-   "level": 9,
-   "maxLevel": 18,
-   "village": "home"
-  },
-  {
-   "name": "Barbarian Puppet",
-   "level": 1,
-   "maxLevel": 18,
-   "village": "home"
-  },
-  {
-   "name": "Rage Vial",
-   "level": 1,
-   "maxLevel": 18,
-   "village": "home"
-  },
-  {
-   "name": "Archer Puppet",
-   "level": 1,
-   "maxLevel": 18,
-   "village": "home"
-  }
- ],
  "troops": [
   {
    "name": "Barbarian",
@@ -908,6 +864,50 @@
    "level": 3,
    "maxLevel": 35,
    "village": "builderBase"
+  }
+ ],
+ "heroEquipment": [
+  {
+   "name": "Giant Gauntlet",
+   "level": 6,
+   "maxLevel": 27,
+   "village": "home"
+  },
+  {
+   "name": "Blizzard Axe",
+   "level": 1,
+   "maxLevel": 33,
+   "village": "home"
+  },
+  {
+   "name": "Invisibility Vial",
+   "level": 9,
+   "maxLevel": 18,
+   "village": "home"
+  },
+  {
+   "name": "Earthquake Boots",
+   "level": 9,
+   "maxLevel": 18,
+   "village": "home"
+  },
+  {
+   "name": "Barbarian Puppet",
+   "level": 1,
+   "maxLevel": 18,
+   "village": "home"
+  },
+  {
+   "name": "Rage Vial",
+   "level": 1,
+   "maxLevel": 18,
+   "village": "home"
+  },
+  {
+   "name": "Archer Puppet",
+   "level": 1,
+   "maxLevel": 18,
+   "village": "home"
   }
  ],
  "spells": [
