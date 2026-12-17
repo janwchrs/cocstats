@@ -2,15 +2,15 @@
  "tag": "#RYCJ9QCC9",
  "name": "DonJaw",
  "townHallLevel": 9,
- "expLevel": 54,
+ "expLevel": 55,
  "trophies": 202,
  "bestTrophies": 303,
  "warStars": 0,
  "attackWins": 0,
  "defenseWins": 0,
  "builderHallLevel": 7,
- "builderBaseTrophies": 1964,
- "bestBuilderBaseTrophies": 1964,
+ "builderBaseTrophies": 2041,
+ "bestBuilderBaseTrophies": 2089,
  "role": "member",
  "warPreference": "in",
  "donations": 53,
@@ -35,8 +35,8 @@
   }
  },
  "builderBaseLeague": {
-  "id": 44000019,
-  "name": "Copper League I"
+  "id": 44000020,
+  "name": "Brass League III"
  },
  "currentLeagueGroupTag": "#9PQ8CGJ",
  "currentLeagueSeasonId": 1797224400,
@@ -73,10 +73,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 2,
-   "value": 315,
+   "value": 316,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 315",
+   "completionInfo": "Total obstacles removed: 316",
    "village": "home"
   },
   {
@@ -91,19 +91,19 @@
   {
    "name": "Gold Grab",
    "stars": 2,
-   "value": 61719103,
+   "value": 62529687,
    "target": 100000000,
    "info": "Steal 100000000 Gold",
-   "completionInfo": "Total Gold looted: 61719103",
+   "completionInfo": "Total Gold looted: 62529687",
    "village": "home"
   },
   {
    "name": "Elixir Escapade",
    "stars": 2,
-   "value": 59362154,
+   "value": 60180832,
    "target": 100000000,
    "info": "Steal 100000000 elixir",
-   "completionInfo": "Total Elixir looted: 59362154",
+   "completionInfo": "Total Elixir looted: 60180832",
    "village": "home"
   },
   {
@@ -127,37 +127,37 @@
   {
    "name": "Wall Buster",
    "stars": 2,
-   "value": 294,
+   "value": 361,
    "target": 2000,
    "info": "Destroy 2000 Walls in Multiplayer battles",
-   "completionInfo": "Total Walls destroyed: 294",
+   "completionInfo": "Total Walls destroyed: 361",
    "village": "home"
   },
   {
    "name": "Humiliator",
    "stars": 2,
-   "value": 144,
+   "value": 146,
    "target": 2000,
    "info": "Destroy 2000 Town Halls in Multiplayer battles",
-   "completionInfo": "Total Town Halls destroyed: 144",
+   "completionInfo": "Total Town Halls destroyed: 146",
    "village": "home"
   },
   {
    "name": "Union Buster",
    "stars": 2,
-   "value": 422,
+   "value": 430,
    "target": 2500,
    "info": "Destroy 2500 Builder's Huts in Multiplayer battles",
-   "completionInfo": "Total Builder's Huts destroyed: 422",
+   "completionInfo": "Total Builder's Huts destroyed: 430",
    "village": "home"
   },
   {
    "name": "Conqueror",
    "stars": 1,
-   "value": 158,
+   "value": 160,
    "target": 250,
    "info": "Win 250 Multiplayer battles",
-   "completionInfo": "Total multiplayer battles won: 158",
+   "completionInfo": "Total multiplayer battles won: 160",
    "village": "home"
   },
   {
@@ -181,19 +181,19 @@
   {
    "name": "Mortar Mauler",
    "stars": 1,
-   "value": 410,
+   "value": 418,
    "target": 500,
    "info": "Destroy 500 Mortars in Multiplayer battles",
-   "completionInfo": "Total Mortars destroyed: 410",
+   "completionInfo": "Total Mortars destroyed: 418",
    "village": "home"
   },
   {
    "name": "Heroic Heist",
    "stars": 1,
-   "value": 218640,
+   "value": 221671,
    "target": 250000,
    "info": "Steal 250000 Dark Elixir",
-   "completionInfo": "Total Dark Elixir looted: 218640",
+   "completionInfo": "Total Dark Elixir looted: 221671",
    "village": "home"
   },
   {
@@ -289,19 +289,19 @@
   {
    "name": "Un-Build It",
    "stars": 2,
-   "value": 152,
+   "value": 156,
    "target": 2000,
    "info": "Destroy 2000 Builder Halls in Builder Battles",
-   "completionInfo": "Total Builder Halls destroyed: 152",
+   "completionInfo": "Total Builder Halls destroyed: 156",
    "village": "builderBase"
   },
   {
    "name": "Champion Builder",
    "stars": 2,
-   "value": 1964,
+   "value": 2089,
    "target": 3000,
    "info": "Achieve a total of 3000 trophies in Builder Battles",
-   "completionInfo": "Builder Trophy record: 1964",
+   "completionInfo": "Builder Trophy record: 2089",
    "village": "builderBase"
   },
   {
@@ -867,18 +867,18 @@
   },
   {
    "name": "Minion Prince",
-   "level": 1,
+   "level": 2,
    "maxLevel": 100,
    "equipment": [
     {
      "name": "Dark Orb",
-     "level": 1,
+     "level": 6,
      "maxLevel": 18,
      "village": "home"
     },
     {
      "name": "Henchmen Puppet",
-     "level": 1,
+     "level": 4,
      "maxLevel": 18,
      "village": "home"
     }
@@ -918,6 +918,18 @@
    "village": "home"
   },
   {
+   "name": "Henchmen Puppet",
+   "level": 4,
+   "maxLevel": 18,
+   "village": "home"
+  },
+  {
+   "name": "Dark Orb",
+   "level": 6,
+   "maxLevel": 18,
+   "village": "home"
+  },
+  {
    "name": "Barbarian Puppet",
    "level": 1,
    "maxLevel": 18,
@@ -925,18 +937,6 @@
   },
   {
    "name": "Rage Vial",
-   "level": 1,
-   "maxLevel": 18,
-   "village": "home"
-  },
-  {
-   "name": "Henchmen Puppet",
-   "level": 1,
-   "maxLevel": 18,
-   "village": "home"
-  },
-  {
-   "name": "Dark Orb",
    "level": 1,
    "maxLevel": 18,
    "village": "home"
