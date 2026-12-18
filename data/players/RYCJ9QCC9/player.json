@@ -576,62 +576,6 @@
    }
   }
  ],
- "heroEquipment": [
-  {
-   "name": "Giant Gauntlet",
-   "level": 8,
-   "maxLevel": 27,
-   "village": "home"
-  },
-  {
-   "name": "Blizzard Axe",
-   "level": 9,
-   "maxLevel": 33,
-   "village": "home"
-  },
-  {
-   "name": "Archer Puppet",
-   "level": 2,
-   "maxLevel": 18,
-   "village": "home"
-  },
-  {
-   "name": "Invisibility Vial",
-   "level": 9,
-   "maxLevel": 18,
-   "village": "home"
-  },
-  {
-   "name": "Earthquake Boots",
-   "level": 9,
-   "maxLevel": 18,
-   "village": "home"
-  },
-  {
-   "name": "Henchmen Puppet",
-   "level": 4,
-   "maxLevel": 18,
-   "village": "home"
-  },
-  {
-   "name": "Dark Orb",
-   "level": 6,
-   "maxLevel": 18,
-   "village": "home"
-  },
-  {
-   "name": "Barbarian Puppet",
-   "level": 1,
-   "maxLevel": 18,
-   "village": "home"
-  },
-  {
-   "name": "Rage Vial",
-   "level": 1,
-   "maxLevel": 18,
-   "village": "home"
-  }
- ],
  "troops": [
   {
    "name": "Barbarian",
@@ -939,6 +883,62 @@
      "village": "home"
     }
    ],
+   "village": "home"
+  }
+ ],
+ "heroEquipment": [
+  {
+   "name": "Giant Gauntlet",
+   "level": 8,
+   "maxLevel": 27,
+   "village": "home"
+  },
+  {
+   "name": "Blizzard Axe",
+   "level": 9,
+   "maxLevel": 33,
+   "village": "home"
+  },
+  {
+   "name": "Archer Puppet",
+   "level": 2,
+   "maxLevel": 18,
+   "village": "home"
+  },
+  {
+   "name": "Invisibility Vial",
+   "level": 9,
+   "maxLevel": 18,
+   "village": "home"
+  },
+  {
+   "name": "Earthquake Boots",
+   "level": 9,
+   "maxLevel": 18,
+   "village": "home"
+  },
+  {
+   "name": "Henchmen Puppet",
+   "level": 4,
+   "maxLevel": 18,
+   "village": "home"
+  },
+  {
+   "name": "Dark Orb",
+   "level": 6,
+   "maxLevel": 18,
+   "village": "home"
+  },
+  {
+   "name": "Barbarian Puppet",
+   "level": 1,
+   "maxLevel": 18,
+   "village": "home"
+  },
+  {
+   "name": "Rage Vial",
+   "level": 1,
+   "maxLevel": 18,
    "village": "home"
   }
  ],

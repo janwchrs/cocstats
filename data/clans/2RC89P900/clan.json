@@ -17,7 +17,7 @@
  },
  "clanLevel": 3,
  "clanPoints": 18700,
- "clanBuilderBasePoints": 18757,
+ "clanBuilderBasePoints": 18764,
  "clanCapitalPoints": 747,
  "capitalLeague": {
   "id": 85000003,
@@ -270,7 +270,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/a3zg3PSqri2WrWD8tGzKs0hJ5OrND1Rx1SJ45f5O0gE.png"
     }
    },
-   "trophies": 320,
+   "trophies": 329,
    "builderBaseTrophies": 2324,
    "clanRank": 5,
    "previousClanRank": 4,
@@ -1059,7 +1059,7 @@
     }
    },
    "trophies": 266,
-   "builderBaseTrophies": 272,
+   "builderBaseTrophies": 327,
    "clanRank": 21,
    "previousClanRank": 20,
    "donations": 22,
@@ -1085,8 +1085,8 @@
     ]
    },
    "builderBaseLeague": {
-    "id": 44000002,
-    "name": "Wood League III"
+    "id": 44000003,
+    "name": "Wood League II"
    }
   },
   {
@@ -1835,7 +1835,7 @@
    "name": "Niklas",
    "role": "member",
    "townHallLevel": 5,
-   "expLevel": 19,
+   "expLevel": 20,
    "league": {
     "id": 29000000,
     "name": "Unranked",
