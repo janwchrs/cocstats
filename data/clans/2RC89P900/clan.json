@@ -17,7 +17,7 @@
  },
  "clanLevel": 3,
  "clanPoints": 18700,
- "clanBuilderBasePoints": 18734,
+ "clanBuilderBasePoints": 18774,
  "clanCapitalPoints": 747,
  "capitalLeague": {
   "id": 85000003,
@@ -58,7 +58,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/JLqVXdNkAGjD_yqMRDgu9KK-hDrulNPjsKU4EugHqX8.png"
     }
    },
-   "trophies": 563,
+   "trophies": 574,
    "builderBaseTrophies": 4208,
    "clanRank": 1,
    "previousClanRank": 0,
@@ -165,10 +165,10 @@
     }
    },
    "trophies": 233,
-   "builderBaseTrophies": 3170,
+   "builderBaseTrophies": 3194,
    "clanRank": 3,
    "previousClanRank": 2,
-   "donations": 1079,
+   "donations": 1146,
    "donationsReceived": 48,
    "playerHouse": {
     "elements": [
@@ -520,7 +520,7 @@
    "clanRank": 10,
    "previousClanRank": 9,
    "donations": 11,
-   "donationsReceived": 67,
+   "donationsReceived": 134,
    "playerHouse": {
     "elements": [
      {
@@ -781,7 +781,7 @@
     }
    },
    "trophies": 202,
-   "builderBaseTrophies": 2041,
+   "builderBaseTrophies": 2045,
    "clanRank": 15,
    "previousClanRank": 14,
    "donations": 53,
@@ -886,15 +886,15 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/YMnWU25Xs2SvtAkVS2WDDbcUQY-PTfCK9OSvCKJnwJU.png"
     }
    },
-   "trophies": 269,
-   "builderBaseTrophies": 1367,
+   "trophies": 309,
+   "builderBaseTrophies": 1430,
    "clanRank": 17,
    "previousClanRank": 17,
    "donations": 35,
    "donationsReceived": 70,
    "builderBaseLeague": {
-    "id": 44000013,
-    "name": "Stone League II"
+    "id": 44000014,
+    "name": "Stone League I"
    }
   },
   {
@@ -1059,7 +1059,7 @@
     }
    },
    "trophies": 266,
-   "builderBaseTrophies": 404,
+   "builderBaseTrophies": 495,
    "clanRank": 21,
    "previousClanRank": 21,
    "donations": 22,
@@ -1835,7 +1835,7 @@
    "name": "Niklas",
    "role": "member",
    "townHallLevel": 5,
-   "expLevel": 20,
+   "expLevel": 21,
    "league": {
     "id": 29000000,
     "name": "Unranked",

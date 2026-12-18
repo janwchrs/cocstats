@@ -2,13 +2,29 @@
  "state": "ongoing",
  "startTime": "20261218T070000.000Z",
  "endTime": "20261221T070000.000Z",
- "capitalTotalLoot": 46629,
- "raidsCompleted": 3,
- "totalAttacks": 40,
- "enemyDistrictsDestroyed": 11,
+ "capitalTotalLoot": 69396,
+ "raidsCompleted": 5,
+ "totalAttacks": 58,
+ "enemyDistrictsDestroyed": 16,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
+  {
+   "tag": "#C0J8QL0R",
+   "name": "nuja",
+   "attacks": 5,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 7762
+  },
+  {
+   "tag": "#PYLVC9J8",
+   "name": "Marco",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 7225
+  },
   {
    "tag": "#LV28RJLPP",
    "name": "Werner",
@@ -16,6 +32,14 @@
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 6583
+  },
+  {
+   "tag": "#R9U2Y0YJC",
+   "name": "Cadfael",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 7195
   },
   {
    "tag": "#L0YYCPLQ8",
@@ -28,10 +52,10 @@
   {
    "tag": "#R9URU0V2J",
    "name": "guizo",
-   "attacks": 4,
+   "attacks": 5,
    "attackLimit": 5,
    "bonusAttackLimit": 0,
-   "capitalResourcesLooted": 2190
+   "capitalResourcesLooted": 2775
   },
   {
    "tag": "#QGGQRVVP9",
@@ -468,19 +492,35 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/3lxyGSCe-RFwTyO5L71iJ7Ii7dZiffqqzvQ4uiVf6Ok.png"
     }
    },
-   "attackCount": 10,
+   "attackCount": 12,
    "districtCount": 3,
-   "districtsDestroyed": 2,
+   "districtsDestroyed": 3,
    "districts": [
     {
      "id": 70000000,
      "name": "Capital Peak",
      "districtHallLevel": 3,
-     "destructionPercent": 57,
-     "stars": 1,
-     "attackCount": 4,
-     "totalLooted": 1900,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 6,
+     "totalLooted": 4537,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#PYLVC9J8",
+        "name": "Marco"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#PYLVC9J8",
+        "name": "Marco"
+       },
+       "destructionPercent": 74,
+       "stars": 2
+      },
       {
        "attacker": {
         "tag": "#RPVY9RCRV",
@@ -582,6 +622,232 @@
        },
        "destructionPercent": 42,
        "stars": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#2YJP29C9L",
+    "name": "MadMax",
+    "level": 3,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/-4aOscwelrBDhSQ4L-xNKYWT4Evk4e2dqkC2fqudheU.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/-4aOscwelrBDhSQ4L-xNKYWT4Evk4e2dqkC2fqudheU.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/-4aOscwelrBDhSQ4L-xNKYWT4Evk4e2dqkC2fqudheU.png"
+    }
+   },
+   "attackCount": 11,
+   "districtCount": 3,
+   "districtsDestroyed": 3,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 3,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 4459,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#R9U2Y0YJC",
+        "name": "Cadfael"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#R9U2Y0YJC",
+        "name": "Cadfael"
+       },
+       "destructionPercent": 65,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#R9U2Y0YJC",
+        "name": "Cadfael"
+       },
+       "destructionPercent": 57,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#R9U2Y0YJC",
+        "name": "Cadfael"
+       },
+       "destructionPercent": 26,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 4116,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#R9U2Y0YJC",
+        "name": "Cadfael"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#R9U2Y0YJC",
+        "name": "Cadfael"
+       },
+       "destructionPercent": 69,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#R9URU0V2J",
+        "name": "guizo"
+       },
+       "destructionPercent": 44,
+       "stars": 0
+      },
+      {
+       "attacker": {
+        "tag": "#PYLVC9J8",
+        "name": "Marco"
+       },
+       "destructionPercent": 28,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 3793,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#PYLVC9J8",
+        "name": "Marco"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#PYLVC9J8",
+        "name": "Marco"
+       },
+       "destructionPercent": 71,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#PYLVC9J8",
+        "name": "Marco"
+       },
+       "destructionPercent": 35,
+       "stars": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#2Q0U9P2QR",
+    "name": "kingz world",
+    "level": 4,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/fiwStXgWweB_n35Wsq51LV-01BKx7Vgmd58jN1okO4Y.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/fiwStXgWweB_n35Wsq51LV-01BKx7Vgmd58jN1okO4Y.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/fiwStXgWweB_n35Wsq51LV-01BKx7Vgmd58jN1okO4Y.png"
+    }
+   },
+   "attackCount": 5,
+   "districtCount": 3,
+   "districtsDestroyed": 1,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 3,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 2,
+     "destructionPercent": 98,
+     "stars": 2,
+     "attackCount": 2,
+     "totalLooted": 4050,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#C0J8QL0R",
+        "name": "nuja"
+       },
+       "destructionPercent": 98,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#C0J8QL0R",
+        "name": "nuja"
+       },
+       "destructionPercent": 59,
+       "stars": 2
+      }
+     ]
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 3712,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#C0J8QL0R",
+        "name": "nuja"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#C0J8QL0R",
+        "name": "nuja"
+       },
+       "destructionPercent": 88,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#C0J8QL0R",
+        "name": "nuja"
+       },
+       "destructionPercent": 54,
+       "stars": 2
       }
      ]
     }
