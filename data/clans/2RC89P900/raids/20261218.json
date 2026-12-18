@@ -1,0 +1,59 @@
+{
+ "state": "ongoing",
+ "startTime": "20261218T070000.000Z",
+ "endTime": "20261221T070000.000Z",
+ "capitalTotalLoot": 0,
+ "raidsCompleted": 0,
+ "totalAttacks": 0,
+ "enemyDistrictsDestroyed": 0,
+ "offensiveReward": 0,
+ "defensiveReward": 0,
+ "members": [],
+ "attackLog": [
+  {
+   "defender": {
+    "tag": "#2YCYCUG0Q",
+    "name": "Shot",
+    "level": 5,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/3jEgT0iPK0aacLxZjMlXWaS4EsrOEKpTBhaLU1ZO9eo.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/3jEgT0iPK0aacLxZjMlXWaS4EsrOEKpTBhaLU1ZO9eo.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/3jEgT0iPK0aacLxZjMlXWaS4EsrOEKpTBhaLU1ZO9eo.png"
+    }
+   },
+   "attackCount": 0,
+   "districtCount": 3,
+   "districtsDestroyed": 0,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 3,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 2,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 1,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    }
+   ]
+  }
+ ],
+ "defenseLog": []
+}

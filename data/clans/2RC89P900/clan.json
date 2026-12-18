@@ -17,7 +17,7 @@
  },
  "clanLevel": 3,
  "clanPoints": 18700,
- "clanBuilderBasePoints": 18764,
+ "clanBuilderBasePoints": 18759,
  "clanCapitalPoints": 747,
  "capitalLeague": {
   "id": 85000003,
@@ -497,7 +497,7 @@
    "tag": "#LRRV88QP2",
    "name": "It With Deal",
    "role": "member",
-   "townHallLevel": 11,
+   "townHallLevel": 12,
    "expLevel": 95,
    "league": {
     "id": 29000000,
@@ -675,7 +675,7 @@
     }
    },
    "trophies": 68,
-   "builderBaseTrophies": 1582,
+   "builderBaseTrophies": 1562,
    "clanRank": 13,
    "previousClanRank": 12,
    "donations": 0,
@@ -869,7 +869,7 @@
    "name": "AlKi",
    "role": "member",
    "townHallLevel": 9,
-   "expLevel": 52,
+   "expLevel": 53,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1008,7 +1008,7 @@
    "trophies": 320,
    "builderBaseTrophies": 268,
    "clanRank": 20,
-   "previousClanRank": 23,
+   "previousClanRank": 19,
    "donations": 10,
    "donationsReceived": 10,
    "playerHouse": {
@@ -1061,7 +1061,7 @@
    "trophies": 266,
    "builderBaseTrophies": 327,
    "clanRank": 21,
-   "previousClanRank": 20,
+   "previousClanRank": 21,
    "donations": 22,
    "donationsReceived": 30,
    "playerHouse": {
@@ -1114,7 +1114,7 @@
    "trophies": 260,
    "builderBaseTrophies": 1089,
    "clanRank": 22,
-   "previousClanRank": 19,
+   "previousClanRank": 20,
    "donations": 41,
    "donationsReceived": 117,
    "playerHouse": {
@@ -1167,7 +1167,7 @@
    "trophies": 215,
    "builderBaseTrophies": 787,
    "clanRank": 23,
-   "previousClanRank": 21,
+   "previousClanRank": 22,
    "donations": 6,
    "donationsReceived": 55,
    "playerHouse": {
@@ -1217,10 +1217,10 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/CiSJYHyhMuloCpIIJ3n5-xCnRWrEd9vcq_zu6Ahkl3o.png"
     }
    },
-   "trophies": 54,
+   "trophies": 69,
    "builderBaseTrophies": 40,
    "clanRank": 24,
-   "previousClanRank": 22,
+   "previousClanRank": 23,
    "donations": 0,
    "donationsReceived": 40,
    "builderBaseLeague": {
