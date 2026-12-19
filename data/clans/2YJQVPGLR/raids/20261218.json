@@ -2,13 +2,21 @@
  "state": "ongoing",
  "startTime": "20261218T070000.000Z",
  "endTime": "20261221T070000.000Z",
- "capitalTotalLoot": 138775,
+ "capitalTotalLoot": 165763,
  "raidsCompleted": 2,
- "totalAttacks": 34,
- "enemyDistrictsDestroyed": 13,
+ "totalAttacks": 40,
+ "enemyDistrictsDestroyed": 16,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
+  {
+   "tag": "#89VRV2PP",
+   "name": "Nudeler",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 26988
+  },
   {
    "tag": "#L9PVP880Y",
    "name": "Nemo",
@@ -386,9 +394,9 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/9A_M3EKn5ho78OVGFHIM735XlyVQAyktY-WvmYlBPwA.png"
     }
    },
-   "attackCount": 10,
+   "attackCount": 16,
    "districtCount": 9,
-   "districtsDestroyed": 4,
+   "districtsDestroyed": 7,
    "districts": [
     {
      "id": 70000000,
@@ -538,28 +546,82 @@
      "id": 70000006,
      "name": "Golem Quarry",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 9105,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#89VRV2PP",
+        "name": "Nudeler"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#89VRV2PP",
+        "name": "Nudeler"
+       },
+       "destructionPercent": 53,
+       "stars": 1
+      }
+     ]
     },
     {
      "id": 70000007,
      "name": "Skeleton Park",
      "districtHallLevel": 4,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 9590,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#89VRV2PP",
+        "name": "Nudeler"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#89VRV2PP",
+        "name": "Nudeler"
+       },
+       "destructionPercent": 39,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000008,
      "name": "Goblin Mines",
      "districtHallLevel": 4,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 8293,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#89VRV2PP",
+        "name": "Nudeler"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#89VRV2PP",
+        "name": "Nudeler"
+       },
+       "destructionPercent": 75,
+       "stars": 2
+      }
+     ]
     }
    ]
   }
