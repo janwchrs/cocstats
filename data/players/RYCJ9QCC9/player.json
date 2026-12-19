@@ -5,7 +5,7 @@
  "expLevel": 56,
  "trophies": 202,
  "bestTrophies": 303,
- "warStars": 0,
+ "warStars": 3,
  "attackWins": 0,
  "defenseWins": 0,
  "builderHallLevel": 7,
@@ -14,7 +14,7 @@
  "role": "member",
  "warPreference": "in",
  "donations": 53,
- "donationsReceived": 103,
+ "donationsReceived": 134,
  "clanCapitalContributions": 44657,
  "clan": {
   "tag": "#2RC89P900",
@@ -73,10 +73,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 2,
-   "value": 333,
+   "value": 334,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 333",
+   "completionInfo": "Total obstacles removed: 334",
    "village": "home"
   },
   {
@@ -91,19 +91,19 @@
   {
    "name": "Gold Grab",
    "stars": 2,
-   "value": 66216096,
+   "value": 66286096,
    "target": 100000000,
    "info": "Steal 100000000 Gold",
-   "completionInfo": "Total Gold looted: 66216096",
+   "completionInfo": "Total Gold looted: 66286096",
    "village": "home"
   },
   {
    "name": "Elixir Escapade",
    "stars": 2,
-   "value": 63901922,
+   "value": 63971922,
    "target": 100000000,
    "info": "Steal 100000000 elixir",
-   "completionInfo": "Total Elixir looted: 63901922",
+   "completionInfo": "Total Elixir looted: 63971922",
    "village": "home"
   },
   {
@@ -190,10 +190,10 @@
   {
    "name": "Heroic Heist",
    "stars": 2,
-   "value": 258749,
+   "value": 259079,
    "target": 1000000,
    "info": "Steal 1000000 Dark Elixir",
-   "completionInfo": "Total Dark Elixir looted: 258749",
+   "completionInfo": "Total Dark Elixir looted: 259079",
    "village": "home"
   },
   {
@@ -226,10 +226,10 @@
   {
    "name": "War Hero",
    "stars": 0,
-   "value": 0,
+   "value": 3,
    "target": 10,
    "info": "Score 10 Stars for your clan in Clan War battles",
-   "completionInfo": "Total Stars scored for clan in Clan War battles: 0",
+   "completionInfo": "Total Stars scored for clan in Clan War battles: 3",
    "village": "home"
   },
   {

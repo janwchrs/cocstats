@@ -2,10 +2,10 @@
  "state": "ongoing",
  "startTime": "20261218T070000.000Z",
  "endTime": "20261221T070000.000Z",
- "capitalTotalLoot": 187982,
+ "capitalTotalLoot": 233566,
  "raidsCompleted": 3,
- "totalAttacks": 46,
- "enemyDistrictsDestroyed": 18,
+ "totalAttacks": 58,
+ "enemyDistrictsDestroyed": 21,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
@@ -26,20 +26,28 @@
    "capitalResourcesLooted": 33351
   },
   {
-   "tag": "#G22P88JVG",
-   "name": "Jay",
-   "attacks": 4,
+   "tag": "#98VUCPJ9V",
+   "name": "Mr. T",
+   "attacks": 6,
    "attackLimit": 5,
    "bonusAttackLimit": 1,
-   "capitalResourcesLooted": 18876
+   "capitalResourcesLooted": 24562
+  },
+  {
+   "tag": "#G22P88JVG",
+   "name": "Jay",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 27886
   },
   {
    "tag": "#P0LG9JRGL",
    "name": "TSCHASDIN",
-   "attacks": 3,
+   "attacks": 6,
    "attackLimit": 5,
    "bonusAttackLimit": 1,
-   "capitalResourcesLooted": 12775
+   "capitalResourcesLooted": 22445
   },
   {
    "tag": "#8Y2LUYJPU",
@@ -76,10 +84,10 @@
   {
    "tag": "#GQRJVGRQY",
    "name": "Pizza-Bär",
-   "attacks": 5,
+   "attacks": 6,
    "attackLimit": 5,
    "bonusAttackLimit": 1,
-   "capitalResourcesLooted": 14587
+   "capitalResourcesLooted": 16929
   }
  ],
  "attackLog": [
@@ -686,9 +694,9 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/xwHVb_ebloxRK2qA2VAbzzsTR90WMRKJuMUfLwrbMos.png"
     }
    },
-   "attackCount": 1,
+   "attackCount": 13,
    "districtCount": 9,
-   "districtsDestroyed": 0,
+   "districtsDestroyed": 3,
    "districts": [
     {
      "id": 70000000,
@@ -721,10 +729,36 @@
      "id": 70000003,
      "name": "Balloon Lagoon",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11352,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#GQRJVGRQY",
+        "name": "Pizza-Bär"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#G22P88JVG",
+        "name": "Jay"
+       },
+       "destructionPercent": 80,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#G22P88JVG",
+        "name": "Jay"
+       },
+       "destructionPercent": 54,
+       "stars": 1
+      }
+     ]
     },
     {
      "id": 70000004,
@@ -739,20 +773,62 @@
      "id": 70000005,
      "name": "Dragon Cliffs",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 85,
+     "stars": 2,
+     "attackCount": 3,
+     "totalLooted": 9670,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#P0LG9JRGL",
+        "name": "TSCHASDIN"
+       },
+       "destructionPercent": 85,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#P0LG9JRGL",
+        "name": "TSCHASDIN"
+       },
+       "destructionPercent": 43,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#P0LG9JRGL",
+        "name": "TSCHASDIN"
+       },
+       "destructionPercent": 24,
+       "stars": 1
+      }
+     ]
     },
     {
      "id": 70000006,
      "name": "Golem Quarry",
      "districtHallLevel": 5,
-     "destructionPercent": 36,
-     "stars": 0,
-     "attackCount": 1,
-     "totalLooted": 3710,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11354,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#98VUCPJ9V",
+        "name": "Mr. T"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#98VUCPJ9V",
+        "name": "Mr. T"
+       },
+       "destructionPercent": 94,
+       "stars": 1
+      },
       {
        "attacker": {
         "tag": "#8Y2LUYJPU",
@@ -767,19 +843,55 @@
      "id": 70000007,
      "name": "Skeleton Park",
      "districtHallLevel": 4,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11783,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#98VUCPJ9V",
+        "name": "Mr. T"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#98VUCPJ9V",
+        "name": "Mr. T"
+       },
+       "destructionPercent": 64,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#98VUCPJ9V",
+        "name": "Mr. T"
+       },
+       "destructionPercent": 44,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000008,
      "name": "Goblin Mines",
      "districtHallLevel": 4,
-     "destructionPercent": 0,
+     "destructionPercent": 47,
      "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "attackCount": 1,
+     "totalLooted": 5135,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#98VUCPJ9V",
+        "name": "Mr. T"
+       },
+       "destructionPercent": 47,
+       "stars": 0
+      }
+     ]
     }
    ]
   }

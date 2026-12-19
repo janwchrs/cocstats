@@ -17,7 +17,7 @@
  },
  "clanLevel": 3,
  "clanPoints": 18700,
- "clanBuilderBasePoints": 18782,
+ "clanBuilderBasePoints": 18810,
  "clanCapitalPoints": 747,
  "capitalLeague": {
   "id": 85000003,
@@ -58,7 +58,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/JLqVXdNkAGjD_yqMRDgu9KK-hDrulNPjsKU4EugHqX8.png"
     }
    },
-   "trophies": 574,
+   "trophies": 586,
    "builderBaseTrophies": 4208,
    "clanRank": 1,
    "previousClanRank": 1,
@@ -112,7 +112,7 @@
     }
    },
    "trophies": 621,
-   "builderBaseTrophies": 2890,
+   "builderBaseTrophies": 2953,
    "clanRank": 2,
    "previousClanRank": 2,
    "donations": 935,
@@ -323,7 +323,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/3kJYaYpDwKF8AEkwRLkm-947_t2mAhpEQcZJYulPPIA.png"
     }
    },
-   "trophies": 63,
+   "trophies": 262,
    "builderBaseTrophies": 1844,
    "clanRank": 6,
    "previousClanRank": 6,
@@ -413,7 +413,7 @@
    "builderBaseTrophies": 2334,
    "clanRank": 8,
    "previousClanRank": 8,
-   "donations": 97,
+   "donations": 128,
    "donationsReceived": 199,
    "playerHouse": {
     "elements": [
@@ -785,7 +785,7 @@
    "clanRank": 15,
    "previousClanRank": 15,
    "donations": 53,
-   "donationsReceived": 103,
+   "donationsReceived": 134,
    "playerHouse": {
     "elements": [
      {
@@ -869,7 +869,7 @@
    "name": "AlKi",
    "role": "member",
    "townHallLevel": 9,
-   "expLevel": 54,
+   "expLevel": 55,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -887,7 +887,7 @@
     }
    },
    "trophies": 339,
-   "builderBaseTrophies": 1480,
+   "builderBaseTrophies": 1463,
    "clanRank": 17,
    "previousClanRank": 17,
    "donations": 35,
@@ -1041,7 +1041,7 @@
    "name": "Gene",
    "role": "member",
    "townHallLevel": 7,
-   "expLevel": 31,
+   "expLevel": 32,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1112,7 +1112,7 @@
     }
    },
    "trophies": 266,
-   "builderBaseTrophies": 565,
+   "builderBaseTrophies": 583,
    "clanRank": 22,
    "previousClanRank": 21,
    "donations": 22,
