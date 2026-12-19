@@ -2,10 +2,10 @@
  "state": "ongoing",
  "startTime": "20261218T070000.000Z",
  "endTime": "20261221T070000.000Z",
- "capitalTotalLoot": 78647,
- "raidsCompleted": 6,
- "totalAttacks": 66,
- "enemyDistrictsDestroyed": 18,
+ "capitalTotalLoot": 97949,
+ "raidsCompleted": 7,
+ "totalAttacks": 82,
+ "enemyDistrictsDestroyed": 23,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
@@ -58,12 +58,28 @@
    "capitalResourcesLooted": 2775
   },
   {
+   "tag": "#R9URP9VG8",
+   "name": "Gene",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 5247
+  },
+  {
    "tag": "#QGGQRVVP9",
    "name": "Dark_Snowy",
    "attacks": 6,
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 6868
+  },
+  {
+   "tag": "#RPLJ2VQ9J",
+   "name": "Ambooos91",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 9160
   },
   {
    "tag": "#RLYUUR8VQ",
@@ -92,10 +108,10 @@
   {
    "tag": "#RYCJ9QCC9",
    "name": "DonJaw",
-   "attacks": 2,
+   "attacks": 6,
    "attackLimit": 5,
-   "bonusAttackLimit": 0,
-   "capitalResourcesLooted": 2075
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 6970
   },
   {
    "tag": "#GUQ2UYRGY",
@@ -914,28 +930,86 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/-PtVLehMsnHzPr--mceVoDVhwe7Nfc7nDlrn4FVQR9U.png"
     }
    },
-   "attackCount": 4,
+   "attackCount": 13,
    "districtCount": 3,
-   "districtsDestroyed": 0,
+   "districtsDestroyed": 3,
    "districts": [
     {
      "id": 70000000,
      "name": "Capital Peak",
      "districtHallLevel": 3,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 5,
+     "totalLooted": 4660,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 82,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 64,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#R9URP9VG8",
+        "name": "Gene"
+       },
+       "destructionPercent": 53,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#R9URP9VG8",
+        "name": "Gene"
+       },
+       "destructionPercent": 20,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000001,
      "name": "Barbarian Camp",
      "districtHallLevel": 2,
-     "destructionPercent": 53,
-     "stars": 1,
-     "attackCount": 2,
-     "totalLooted": 2075,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 4314,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#R9URP9VG8",
+        "name": "Gene"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#R9URP9VG8",
+        "name": "Gene"
+       },
+       "destructionPercent": 78,
+       "stars": 1
+      },
       {
        "attacker": {
         "tag": "#RYCJ9QCC9",
@@ -958,11 +1032,27 @@
      "id": 70000002,
      "name": "Wizard Valley",
      "districtHallLevel": 1,
-     "destructionPercent": 66,
-     "stars": 2,
-     "attackCount": 2,
-     "totalLooted": 2220,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 3808,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#R9URP9VG8",
+        "name": "Gene"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#R9URP9VG8",
+        "name": "Gene"
+       },
+       "destructionPercent": 88,
+       "stars": 2
+      },
       {
        "attacker": {
         "tag": "#RLYUUR8VQ",
@@ -978,6 +1068,112 @@
        },
        "destructionPercent": 44,
        "stars": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#2QQPJCY88",
+    "name": "KURD",
+    "level": 3,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/MLP4gAx8y6otnrDvM_YUPgg8fJ0oUx7WBKvjwhQjegg.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/MLP4gAx8y6otnrDvM_YUPgg8fJ0oUx7WBKvjwhQjegg.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/MLP4gAx8y6otnrDvM_YUPgg8fJ0oUx7WBKvjwhQjegg.png"
+    }
+   },
+   "attackCount": 7,
+   "districtCount": 3,
+   "districtsDestroyed": 2,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 3,
+     "destructionPercent": 82,
+     "stars": 1,
+     "attackCount": 1,
+     "totalLooted": 2770,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#RPLJ2VQ9J",
+        "name": "Ambooos91"
+       },
+       "destructionPercent": 82,
+       "stars": 1
+      }
+     ]
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 4312,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#RPLJ2VQ9J",
+        "name": "Ambooos91"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#RPLJ2VQ9J",
+        "name": "Ambooos91"
+       },
+       "destructionPercent": 75,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 50,
+       "stars": 2
+      }
+     ]
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 3733,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#RPLJ2VQ9J",
+        "name": "Ambooos91"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#RPLJ2VQ9J",
+        "name": "Ambooos91"
+       },
+       "destructionPercent": 79,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#RPLJ2VQ9J",
+        "name": "Ambooos91"
+       },
+       "destructionPercent": 49,
+       "stars": 0
       }
      ]
     }
