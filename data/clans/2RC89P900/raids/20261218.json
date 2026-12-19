@@ -2,10 +2,10 @@
  "state": "ongoing",
  "startTime": "20261218T070000.000Z",
  "endTime": "20261221T070000.000Z",
- "capitalTotalLoot": 69396,
- "raidsCompleted": 5,
- "totalAttacks": 58,
- "enemyDistrictsDestroyed": 16,
+ "capitalTotalLoot": 78647,
+ "raidsCompleted": 6,
+ "totalAttacks": 66,
+ "enemyDistrictsDestroyed": 18,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
@@ -66,6 +66,14 @@
    "capitalResourcesLooted": 6868
   },
   {
+   "tag": "#RLYUUR8VQ",
+   "name": "AlKi",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 7176
+  },
+  {
    "tag": "#RPVY9RCRV",
    "name": "Rootstar",
    "attacks": 6,
@@ -80,6 +88,14 @@
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 9488
+  },
+  {
+   "tag": "#RYCJ9QCC9",
+   "name": "DonJaw",
+   "attacks": 2,
+   "attackLimit": 5,
+   "bonusAttackLimit": 0,
+   "capitalResourcesLooted": 2075
   },
   {
    "tag": "#GUQ2UYRGY",
@@ -776,28 +792,62 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/fiwStXgWweB_n35Wsq51LV-01BKx7Vgmd58jN1okO4Y.png"
     }
    },
-   "attackCount": 5,
+   "attackCount": 9,
    "districtCount": 3,
-   "districtsDestroyed": 1,
+   "districtsDestroyed": 3,
    "districts": [
     {
      "id": 70000000,
      "name": "Capital Peak",
      "districtHallLevel": 3,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 4621,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#RLYUUR8VQ",
+        "name": "AlKi"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#RLYUUR8VQ",
+        "name": "AlKi"
+       },
+       "destructionPercent": 91,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#RLYUUR8VQ",
+        "name": "AlKi"
+       },
+       "destructionPercent": 40,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000001,
      "name": "Barbarian Camp",
      "districtHallLevel": 2,
-     "destructionPercent": 98,
-     "stars": 2,
-     "attackCount": 2,
-     "totalLooted": 4050,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 4385,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#RLYUUR8VQ",
+        "name": "AlKi"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
       {
        "attacker": {
         "tag": "#C0J8QL0R",
@@ -848,6 +898,86 @@
        },
        "destructionPercent": 54,
        "stars": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#2LVQGGJ00",
+    "name": "THETRAP",
+    "level": 3,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/-PtVLehMsnHzPr--mceVoDVhwe7Nfc7nDlrn4FVQR9U.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/-PtVLehMsnHzPr--mceVoDVhwe7Nfc7nDlrn4FVQR9U.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/-PtVLehMsnHzPr--mceVoDVhwe7Nfc7nDlrn4FVQR9U.png"
+    }
+   },
+   "attackCount": 4,
+   "districtCount": 3,
+   "districtsDestroyed": 0,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 3,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 2,
+     "destructionPercent": 53,
+     "stars": 1,
+     "attackCount": 2,
+     "totalLooted": 2075,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 53,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 42,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 1,
+     "destructionPercent": 66,
+     "stars": 2,
+     "attackCount": 2,
+     "totalLooted": 2220,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#RLYUUR8VQ",
+        "name": "AlKi"
+       },
+       "destructionPercent": 66,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#RLYUUR8VQ",
+        "name": "AlKi"
+       },
+       "destructionPercent": 44,
+       "stars": 1
       }
      ]
     }
