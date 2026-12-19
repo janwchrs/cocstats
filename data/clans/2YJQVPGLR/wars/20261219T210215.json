@@ -1,0 +1,179 @@
+{
+ "state": "preparation",
+ "teamSize": 10,
+ "attacksPerMember": 2,
+ "battleModifier": "none",
+ "preparationStartTime": "20261219T210215.000Z",
+ "startTime": "20261220T200215.000Z",
+ "endTime": "20261221T200215.000Z",
+ "clan": {
+  "tag": "#2YJQVPGLR",
+  "name": "Gesundheit",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png"
+  },
+  "clanLevel": 19,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0.0,
+  "members": [
+   {
+    "tag": "#89VRV2PP",
+    "name": "Nudeler",
+    "townhallLevel": 19,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R2CGJJLJ",
+    "name": "Iris",
+    "townhallLevel": 18,
+    "mapPosition": 3,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#L9PVP880Y",
+    "name": "Nemo",
+    "townhallLevel": 18,
+    "mapPosition": 5,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#YUR0LVGV",
+    "name": "OHG",
+    "townhallLevel": 19,
+    "mapPosition": 4,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GYJ0LULJP",
+    "name": "Emilie",
+    "townhallLevel": 16,
+    "mapPosition": 9,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#Q8Y90JLRP",
+    "name": "ANUBIS",
+    "townhallLevel": 16,
+    "mapPosition": 8,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0LG9JRGL",
+    "name": "TSCHASDIN",
+    "townhallLevel": 19,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#Q9PGY90L8",
+    "name": "Louis",
+    "townhallLevel": 18,
+    "mapPosition": 6,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GQRJVGRQY",
+    "name": "Pizza-Bär",
+    "townhallLevel": 14,
+    "mapPosition": 10,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#YRRJ08PLR",
+    "name": "Shadow",
+    "townhallLevel": 16,
+    "mapPosition": 7,
+    "opponentAttacks": 0
+   }
+  ]
+ },
+ "opponent": {
+  "tag": "#2PPUCPL9",
+  "name": "ASM",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/EgaLaYmgT7-x7ist4LQiyRNN7WZBV9SBvQ5k4J_KT3Q.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/EgaLaYmgT7-x7ist4LQiyRNN7WZBV9SBvQ5k4J_KT3Q.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/EgaLaYmgT7-x7ist4LQiyRNN7WZBV9SBvQ5k4J_KT3Q.png"
+  },
+  "clanLevel": 23,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0.0,
+  "members": [
+   {
+    "tag": "#22GU9UU09",
+    "name": "bobo308",
+    "townhallLevel": 18,
+    "mapPosition": 4,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2Q8UC2RPJ",
+    "name": "SparklingLights",
+    "townhallLevel": 19,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2U2CCLP88",
+    "name": "junior71",
+    "townhallLevel": 18,
+    "mapPosition": 5,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#8JCUYCGGG",
+    "name": "₩ 007.5 ₩",
+    "townhallLevel": 16,
+    "mapPosition": 7,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2022P90JJ",
+    "name": "Burton",
+    "townhallLevel": 19,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QQYL0JRL",
+    "name": "Savage-C",
+    "townhallLevel": 16,
+    "mapPosition": 9,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GCP9RL8U8",
+    "name": "EmperaTor",
+    "townhallLevel": 16,
+    "mapPosition": 8,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#G9CVCRPC",
+    "name": "Tamie",
+    "townhallLevel": 18,
+    "mapPosition": 3,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#LUQCC8CYV",
+    "name": "MOUHAMED DZ",
+    "townhallLevel": 12,
+    "mapPosition": 10,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#LP9V02PQJ",
+    "name": "Ashit Paul",
+    "townhallLevel": 19,
+    "mapPosition": 6,
+    "opponentAttacks": 0
+   }
+  ]
+ }
+}

@@ -17,7 +17,7 @@
  },
  "clanLevel": 3,
  "clanPoints": 18700,
- "clanBuilderBasePoints": 18810,
+ "clanBuilderBasePoints": 18803,
  "clanCapitalPoints": 747,
  "capitalLeague": {
   "id": 85000003,
@@ -164,7 +164,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/yS8XBv_a_SNtCpcofsWMFaojRNwO504Py7HyDCBCjYU.png"
     }
    },
-   "trophies": 233,
+   "trophies": 256,
    "builderBaseTrophies": 3194,
    "clanRank": 3,
    "previousClanRank": 3,
@@ -463,7 +463,7 @@
     }
    },
    "trophies": 193,
-   "builderBaseTrophies": 2638,
+   "builderBaseTrophies": 2633,
    "clanRank": 9,
    "previousClanRank": 9,
    "donations": 182,
@@ -781,7 +781,7 @@
     }
    },
    "trophies": 202,
-   "builderBaseTrophies": 2045,
+   "builderBaseTrophies": 1986,
    "clanRank": 15,
    "previousClanRank": 15,
    "donations": 53,
@@ -807,8 +807,8 @@
     ]
    },
    "builderBaseLeague": {
-    "id": 44000020,
-    "name": "Brass League III"
+    "id": 44000019,
+    "name": "Copper League I"
    }
   },
   {
@@ -1094,7 +1094,7 @@
    "name": "annE",
    "role": "member",
    "townHallLevel": 7,
-   "expLevel": 33,
+   "expLevel": 34,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1253,7 +1253,7 @@
    "name": "Cadfael",
    "role": "member",
    "townHallLevel": 7,
-   "expLevel": 31,
+   "expLevel": 32,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1271,14 +1271,14 @@
     }
    },
    "trophies": 150,
-   "builderBaseTrophies": 761,
+   "builderBaseTrophies": 856,
    "clanRank": 25,
    "previousClanRank": 26,
    "donations": 86,
    "donationsReceived": 45,
    "builderBaseLeague": {
-    "id": 44000007,
-    "name": "Clay League III"
+    "id": 44000008,
+    "name": "Clay League II"
    }
   },
   {
@@ -1748,7 +1748,7 @@
    "tag": "#GR0UQRRRQ",
    "name": "LuKyLuKe290305",
    "role": "member",
-   "townHallLevel": 11,
+   "townHallLevel": 12,
    "expLevel": 96,
    "league": {
     "id": 29000000,

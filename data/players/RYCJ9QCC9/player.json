@@ -9,7 +9,7 @@
  "attackWins": 0,
  "defenseWins": 0,
  "builderHallLevel": 7,
- "builderBaseTrophies": 2045,
+ "builderBaseTrophies": 1986,
  "bestBuilderBaseTrophies": 2089,
  "role": "member",
  "warPreference": "in",
@@ -35,8 +35,8 @@
   }
  },
  "builderBaseLeague": {
-  "id": 44000020,
-  "name": "Brass League III"
+  "id": 44000019,
+  "name": "Copper League I"
  },
  "currentLeagueGroupTag": "#9PQ8CGJ",
  "currentLeagueSeasonId": 1797224400,
@@ -289,10 +289,10 @@
   {
    "name": "Un-Build It",
    "stars": 2,
-   "value": 158,
+   "value": 161,
    "target": 2000,
    "info": "Destroy 2000 Builder Halls in Builder Battles",
-   "completionInfo": "Total Builder Halls destroyed: 158",
+   "completionInfo": "Total Builder Halls destroyed: 161",
    "village": "builderBase"
   },
   {
@@ -847,7 +847,7 @@
   },
   {
    "name": "Archer Queen",
-   "level": 11,
+   "level": 12,
    "maxLevel": 115,
    "equipment": [
     {

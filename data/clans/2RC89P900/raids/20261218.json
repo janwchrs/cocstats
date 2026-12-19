@@ -2,9 +2,9 @@
  "state": "ongoing",
  "startTime": "20261218T070000.000Z",
  "endTime": "20261221T070000.000Z",
- "capitalTotalLoot": 97949,
+ "capitalTotalLoot": 98799,
  "raidsCompleted": 7,
- "totalAttacks": 82,
+ "totalAttacks": 83,
  "enemyDistrictsDestroyed": 23,
  "offensiveReward": 0,
  "defensiveReward": 0,
@@ -12,10 +12,10 @@
   {
    "tag": "#C0J8QL0R",
    "name": "nuja",
-   "attacks": 5,
+   "attacks": 6,
    "attackLimit": 5,
    "bonusAttackLimit": 1,
-   "capitalResourcesLooted": 7762
+   "capitalResourcesLooted": 8612
   },
   {
    "tag": "#PYLVC9J8",
@@ -1084,7 +1084,7 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/MLP4gAx8y6otnrDvM_YUPgg8fJ0oUx7WBKvjwhQjegg.png"
     }
    },
-   "attackCount": 7,
+   "attackCount": 8,
    "districtCount": 3,
    "districtsDestroyed": 2,
    "districts": [
@@ -1092,11 +1092,19 @@
      "id": 70000000,
      "name": "Capital Peak",
      "districtHallLevel": 3,
-     "destructionPercent": 82,
-     "stars": 1,
-     "attackCount": 1,
-     "totalLooted": 2770,
+     "destructionPercent": 91,
+     "stars": 2,
+     "attackCount": 2,
+     "totalLooted": 3620,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#C0J8QL0R",
+        "name": "nuja"
+       },
+       "destructionPercent": 91,
+       "stars": 2
+      },
       {
        "attacker": {
         "tag": "#RPLJ2VQ9J",
