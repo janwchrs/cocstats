@@ -17,7 +17,7 @@
  },
  "clanLevel": 3,
  "clanPoints": 18700,
- "clanBuilderBasePoints": 18828,
+ "clanBuilderBasePoints": 18854,
  "clanCapitalPoints": 747,
  "capitalLeague": {
   "id": 85000003,
@@ -271,7 +271,7 @@
     }
    },
    "trophies": 356,
-   "builderBaseTrophies": 2324,
+   "builderBaseTrophies": 2306,
    "clanRank": 5,
    "previousClanRank": 5,
    "donations": 203,
@@ -410,7 +410,7 @@
     }
    },
    "trophies": 229,
-   "builderBaseTrophies": 2346,
+   "builderBaseTrophies": 2401,
    "clanRank": 8,
    "previousClanRank": 8,
    "donations": 128,
@@ -436,8 +436,8 @@
     ]
    },
    "builderBaseLeague": {
-    "id": 44000021,
-    "name": "Brass League II"
+    "id": 44000022,
+    "name": "Brass League I"
    }
   },
   {
@@ -621,7 +621,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/pQHVG1p0IboE8Ggp0U1YR7U8dWhVn4YSS1zSPH61F0I.png"
     }
    },
-   "trophies": 214,
+   "trophies": 243,
    "builderBaseTrophies": 1797,
    "clanRank": 12,
    "previousClanRank": 12,
@@ -675,7 +675,7 @@
     }
    },
    "trophies": 90,
-   "builderBaseTrophies": 1520,
+   "builderBaseTrophies": 1575,
    "clanRank": 13,
    "previousClanRank": 13,
    "donations": 0,
@@ -781,7 +781,7 @@
     }
    },
    "trophies": 202,
-   "builderBaseTrophies": 1948,
+   "builderBaseTrophies": 1915,
    "clanRank": 15,
    "previousClanRank": 15,
    "donations": 53,
@@ -887,7 +887,7 @@
     }
    },
    "trophies": 339,
-   "builderBaseTrophies": 1498,
+   "builderBaseTrophies": 1475,
    "clanRank": 17,
    "previousClanRank": 17,
    "donations": 35,
@@ -1132,7 +1132,7 @@
     }
    },
    "trophies": 266,
-   "builderBaseTrophies": 658,
+   "builderBaseTrophies": 734,
    "clanRank": 22,
    "previousClanRank": 22,
    "donations": 22,
@@ -1158,8 +1158,8 @@
     ]
    },
    "builderBaseLeague": {
-    "id": 44000006,
-    "name": "Clay League IV"
+    "id": 44000007,
+    "name": "Clay League III"
    }
   },
   {
@@ -1855,7 +1855,7 @@
    "name": "Niklas",
    "role": "member",
    "townHallLevel": 5,
-   "expLevel": 21,
+   "expLevel": 22,
    "league": {
     "id": 29000000,
     "name": "Unranked",

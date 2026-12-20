@@ -1258,9 +1258,9 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/eVlXlfZ-j2wsYyPSC8oxyXbhXMuiOs9WmMNDYRR_M_8.png"
     }
    },
-   "attackCount": 10,
+   "attackCount": 21,
    "districtCount": 9,
-   "districtsDestroyed": 3,
+   "districtsDestroyed": 7,
    "districts": [
     {
      "id": 70000000,
@@ -1275,19 +1275,71 @@
      "id": 70000001,
      "name": "Barbarian Camp",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11319,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#2L9R200CC",
+        "name": "RZ-LEOEIEI"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#2L9R200CC",
+        "name": "RZ-LEOEIEI"
+       },
+       "destructionPercent": 69,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#2L9R200CC",
+        "name": "RZ-LEOEIEI"
+       },
+       "destructionPercent": 37,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000002,
      "name": "Wizard Valley",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 10712,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#PGUPUGP8Q",
+        "name": "RZ-golffi-M-K⚓️"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#PGUPUGP8Q",
+        "name": "RZ-golffi-M-K⚓️"
+       },
+       "destructionPercent": 87,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#PGUPUGP8Q",
+        "name": "RZ-golffi-M-K⚓️"
+       },
+       "destructionPercent": 56,
+       "stars": 1
+      }
+     ]
     },
     {
      "id": 70000003,
@@ -1347,10 +1399,36 @@
      "id": 70000005,
      "name": "Dragon Cliffs",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11546,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#PGUPUGP8Q",
+        "name": "RZ-golffi-M-K⚓️"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#PGUPUGP8Q",
+        "name": "RZ-golffi-M-K⚓️"
+       },
+       "destructionPercent": 77,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#PGUPUGP8Q",
+        "name": "RZ-golffi-M-K⚓️"
+       },
+       "destructionPercent": 26,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000006,
@@ -1426,10 +1504,28 @@
      "id": 70000008,
      "name": "Goblin Mines",
      "districtHallLevel": 4,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 11686,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#2L9R200CC",
+        "name": "RZ-LEOEIEI"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#2L9R200CC",
+        "name": "RZ-LEOEIEI"
+       },
+       "destructionPercent": 59,
+       "stars": 2
+      }
+     ]
     }
    ]
   }
