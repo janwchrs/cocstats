@@ -2,10 +2,10 @@
  "state": "ongoing",
  "startTime": "20261218T070000.000Z",
  "endTime": "20261221T070000.000Z",
- "capitalTotalLoot": 98799,
- "raidsCompleted": 7,
- "totalAttacks": 83,
- "enemyDistrictsDestroyed": 23,
+ "capitalTotalLoot": 104700,
+ "raidsCompleted": 8,
+ "totalAttacks": 89,
+ "enemyDistrictsDestroyed": 25,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
@@ -16,6 +16,14 @@
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 8612
+  },
+  {
+   "tag": "#CYRJUYL8",
+   "name": "Deal With It",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 5901
   },
   {
    "tag": "#PYLVC9J8",
@@ -1084,19 +1092,27 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/MLP4gAx8y6otnrDvM_YUPgg8fJ0oUx7WBKvjwhQjegg.png"
     }
    },
-   "attackCount": 8,
+   "attackCount": 9,
    "districtCount": 3,
-   "districtsDestroyed": 2,
+   "districtsDestroyed": 3,
    "districts": [
     {
      "id": 70000000,
      "name": "Capital Peak",
      "districtHallLevel": 3,
-     "destructionPercent": 91,
-     "stars": 2,
-     "attackCount": 2,
-     "totalLooted": 3620,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 4573,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#CYRJUYL8",
+        "name": "Deal With It"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
       {
        "attacker": {
         "tag": "#C0J8QL0R",
@@ -1181,6 +1197,94 @@
         "name": "Ambooos91"
        },
        "destructionPercent": 49,
+       "stars": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#2QUJPVUPY",
+    "name": "مهاباد وار",
+    "level": 5,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/OMzS7aLQ5Jyy__UFQOS9b4zEcxbSZc7hHW1_K1oJckE.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/OMzS7aLQ5Jyy__UFQOS9b4zEcxbSZc7hHW1_K1oJckE.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/OMzS7aLQ5Jyy__UFQOS9b4zEcxbSZc7hHW1_K1oJckE.png"
+    }
+   },
+   "attackCount": 5,
+   "districtCount": 3,
+   "districtsDestroyed": 1,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 3,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 2,
+     "destructionPercent": 28,
+     "stars": 0,
+     "attackCount": 1,
+     "totalLooted": 1185,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#CYRJUYL8",
+        "name": "Deal With It"
+       },
+       "destructionPercent": 28,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 3763,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#CYRJUYL8",
+        "name": "Deal With It"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#CYRJUYL8",
+        "name": "Deal With It"
+       },
+       "destructionPercent": 88,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#CYRJUYL8",
+        "name": "Deal With It"
+       },
+       "destructionPercent": 59,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#CYRJUYL8",
+        "name": "Deal With It"
+       },
+       "destructionPercent": 20,
        "stars": 0
       }
      ]

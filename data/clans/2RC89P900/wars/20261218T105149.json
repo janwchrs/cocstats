@@ -1,5 +1,5 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "attacksPerMember": 2,
  "battleModifier": "none",
@@ -15,7 +15,7 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/0XQiFJM9Cr45I0e_JVHY8LUa8VaMoFLDi2ZwpaR8TbM.png"
   },
   "clanLevel": 3,
-  "attacks": 18,
+  "attacks": 20,
   "stars": 44,
   "destructionPercentage": 98.53333,
   "members": [
@@ -140,7 +140,15 @@
       "duration": 99
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#R0CLVCPJY",
+     "defenderTag": "#LV28RJLPP",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 30,
+     "duration": 148
+    }
    },
    {
     "tag": "#QVJQC2PRU",
@@ -220,7 +228,7 @@
       "duration": 166
      }
     ],
-    "opponentAttacks": 1,
+    "opponentAttacks": 2,
     "bestOpponentAttack": {
      "attackerTag": "#GRR2UQY8Y",
      "defenderTag": "#QGGQRVVP9",
@@ -268,6 +276,24 @@
     "name": "Rootstar",
     "townhallLevel": 11,
     "mapPosition": 6,
+    "attacks": [
+     {
+      "attackerTag": "#RPVY9RCRV",
+      "defenderTag": "#R9L228UC9",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 31,
+      "duration": 112
+     },
+     {
+      "attackerTag": "#RPVY9RCRV",
+      "defenderTag": "#R2J8GG2J8",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 32,
+      "duration": 116
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -381,9 +407,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/4lRFYJLMh5RUyJOF6wT0Wcux6RUrmOeZsUVYYnUh07c.png"
   },
   "clanLevel": 18,
-  "attacks": 11,
-  "stars": 29,
-  "destructionPercentage": 65.066666,
+  "attacks": 13,
+  "stars": 32,
+  "destructionPercentage": 71.73333,
   "members": [
    {
     "tag": "#YJ899QCPQ",
@@ -574,7 +600,7 @@
       "duration": 60
      }
     ],
-    "opponentAttacks": 1,
+    "opponentAttacks": 2,
     "bestOpponentAttack": {
      "attackerTag": "#LV28RJLPP",
      "defenderTag": "#R9L228UC9",
@@ -589,6 +615,16 @@
     "name": "Zimling",
     "townhallLevel": 11,
     "mapPosition": 9,
+    "attacks": [
+     {
+      "attackerTag": "#GPUCLYQPY",
+      "defenderTag": "#QGGQRVVP9",
+      "stars": 2,
+      "destructionPercentage": 73,
+      "order": 33,
+      "duration": 164
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#LV28RJLPP",
@@ -652,7 +688,7 @@
       "duration": 84
      }
     ],
-    "opponentAttacks": 1,
+    "opponentAttacks": 2,
     "bestOpponentAttack": {
      "attackerTag": "#GUQ2UYRGY",
      "defenderTag": "#R2J8GG2J8",
@@ -667,6 +703,16 @@
     "name": "SchnupfDose",
     "townhallLevel": 12,
     "mapPosition": 6,
+    "attacks": [
+     {
+      "attackerTag": "#R0CLVCPJY",
+      "defenderTag": "#LV28RJLPP",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 30,
+      "duration": 148
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#PYLVC9J8",

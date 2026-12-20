@@ -17,7 +17,7 @@
  },
  "clanLevel": 3,
  "clanPoints": 18700,
- "clanBuilderBasePoints": 18782,
+ "clanBuilderBasePoints": 18828,
  "clanCapitalPoints": 747,
  "capitalLeague": {
   "id": 85000003,
@@ -25,8 +25,8 @@
  },
  "requiredTrophies": 0,
  "warFrequency": "always",
- "warWinStreak": 0,
- "warWins": 7,
+ "warWinStreak": 1,
+ "warWins": 8,
  "warTies": 1,
  "warLosses": 7,
  "isWarLogPublic": true,
@@ -111,7 +111,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/yS8XBv_a_SNtCpcofsWMFaojRNwO504Py7HyDCBCjYU.png"
     }
    },
-   "trophies": 621,
+   "trophies": 648,
    "builderBaseTrophies": 2953,
    "clanRank": 2,
    "previousClanRank": 2,
@@ -200,7 +200,7 @@
    "name": "Niklas_GER",
    "role": "member",
    "townHallLevel": 14,
-   "expLevel": 184,
+   "expLevel": 185,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -217,11 +217,11 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/a3zg3PSqri2WrWD8tGzKs0hJ5OrND1Rx1SJ45f5O0gE.png"
     }
    },
-   "trophies": 471,
+   "trophies": 492,
    "builderBaseTrophies": 3089,
    "clanRank": 4,
    "previousClanRank": 4,
-   "donations": 1,
+   "donations": 68,
    "donationsReceived": 0,
    "playerHouse": {
     "elements": [
@@ -270,7 +270,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/a3zg3PSqri2WrWD8tGzKs0hJ5OrND1Rx1SJ45f5O0gE.png"
     }
    },
-   "trophies": 345,
+   "trophies": 356,
    "builderBaseTrophies": 2324,
    "clanRank": 5,
    "previousClanRank": 5,
@@ -376,7 +376,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/ieEdz9Mqbo7g9iJfXwTnIh7Iwz-37aPEmWma1ENEwXE.png"
     }
    },
-   "trophies": 277,
+   "trophies": 293,
    "builderBaseTrophies": 829,
    "clanRank": 7,
    "previousClanRank": 7,
@@ -410,7 +410,7 @@
     }
    },
    "trophies": 229,
-   "builderBaseTrophies": 2334,
+   "builderBaseTrophies": 2346,
    "clanRank": 8,
    "previousClanRank": 8,
    "donations": 128,
@@ -462,7 +462,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/lzneKpnJ_ADL1Xb1rceH7-svqRN1UaLnI7ldd8BbyxI.png"
     }
    },
-   "trophies": 193,
+   "trophies": 222,
    "builderBaseTrophies": 2633,
    "clanRank": 9,
    "previousClanRank": 9,
@@ -710,7 +710,7 @@
    "name": "princessa",
    "role": "admin",
    "townHallLevel": 11,
-   "expLevel": 98,
+   "expLevel": 99,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -869,7 +869,7 @@
    "name": "AlKi",
    "role": "member",
    "townHallLevel": 9,
-   "expLevel": 55,
+   "expLevel": 56,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -887,11 +887,31 @@
     }
    },
    "trophies": 339,
-   "builderBaseTrophies": 1463,
+   "builderBaseTrophies": 1498,
    "clanRank": 17,
    "previousClanRank": 17,
    "donations": 35,
    "donationsReceived": 70,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000000
+     },
+     {
+      "type": "walls",
+      "id": 82000048
+     },
+     {
+      "type": "roof",
+      "id": 82000011
+     },
+     {
+      "type": "decoration",
+      "id": 82000060
+     }
+    ]
+   },
    "builderBaseLeague": {
     "id": 44000014,
     "name": "Stone League I"
@@ -988,7 +1008,7 @@
    "name": "Gene",
    "role": "member",
    "townHallLevel": 7,
-   "expLevel": 32,
+   "expLevel": 33,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1008,7 +1028,7 @@
    "trophies": 320,
    "builderBaseTrophies": 841,
    "clanRank": 20,
-   "previousClanRank": 25,
+   "previousClanRank": 21,
    "donations": 21,
    "donationsReceived": 30,
    "playerHouse": {
@@ -1041,7 +1061,7 @@
    "name": "Bömuslus",
    "role": "member",
    "townHallLevel": 7,
-   "expLevel": 29,
+   "expLevel": 30,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1112,9 +1132,9 @@
     }
    },
    "trophies": 266,
-   "builderBaseTrophies": 583,
+   "builderBaseTrophies": 658,
    "clanRank": 22,
-   "previousClanRank": 21,
+   "previousClanRank": 22,
    "donations": 22,
    "donationsReceived": 30,
    "playerHouse": {
@@ -1138,8 +1158,8 @@
     ]
    },
    "builderBaseLeague": {
-    "id": 44000005,
-    "name": "Clay League V"
+    "id": 44000006,
+    "name": "Clay League IV"
    }
   },
   {
@@ -1167,7 +1187,7 @@
    "trophies": 260,
    "builderBaseTrophies": 1055,
    "clanRank": 23,
-   "previousClanRank": 22,
+   "previousClanRank": 23,
    "donations": 41,
    "donationsReceived": 117,
    "playerHouse": {
@@ -1220,7 +1240,7 @@
    "trophies": 244,
    "builderBaseTrophies": 787,
    "clanRank": 24,
-   "previousClanRank": 23,
+   "previousClanRank": 24,
    "donations": 6,
    "donationsReceived": 55,
    "playerHouse": {
@@ -1270,15 +1290,15 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/CiSJYHyhMuloCpIIJ3n5-xCnRWrEd9vcq_zu6Ahkl3o.png"
     }
    },
-   "trophies": 150,
-   "builderBaseTrophies": 856,
+   "trophies": 216,
+   "builderBaseTrophies": 947,
    "clanRank": 25,
-   "previousClanRank": 26,
+   "previousClanRank": 25,
    "donations": 86,
    "donationsReceived": 45,
    "builderBaseLeague": {
-    "id": 44000008,
-    "name": "Clay League II"
+    "id": 44000009,
+    "name": "Clay League I"
    }
   },
   {
@@ -1306,7 +1326,7 @@
    "trophies": 69,
    "builderBaseTrophies": 40,
    "clanRank": 26,
-   "previousClanRank": 24,
+   "previousClanRank": 26,
    "donations": 0,
    "donationsReceived": 40,
    "builderBaseLeague": {
@@ -1319,7 +1339,7 @@
    "name": "kühlschrank0333",
    "role": "member",
    "townHallLevel": 5,
-   "expLevel": 16,
+   "expLevel": 17,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1643,7 +1663,7 @@
    "name": "smittz",
    "role": "member",
    "townHallLevel": 11,
-   "expLevel": 81,
+   "expLevel": 82,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1661,11 +1681,11 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 2297,
+   "builderBaseTrophies": 2319,
    "clanRank": 35,
    "previousClanRank": 35,
    "donations": 49,
-   "donationsReceived": 67,
+   "donationsReceived": 134,
    "playerHouse": {
     "elements": [
      {

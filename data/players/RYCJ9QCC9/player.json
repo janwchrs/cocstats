@@ -73,10 +73,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 2,
-   "value": 335,
+   "value": 336,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 335",
+   "completionInfo": "Total obstacles removed: 336",
    "village": "home"
   },
   {
@@ -91,19 +91,19 @@
   {
    "name": "Gold Grab",
    "stars": 2,
-   "value": 66286096,
+   "value": 68021897,
    "target": 100000000,
    "info": "Steal 100000000 Gold",
-   "completionInfo": "Total Gold looted: 66286096",
+   "completionInfo": "Total Gold looted: 68021897",
    "village": "home"
   },
   {
    "name": "Elixir Escapade",
    "stars": 2,
-   "value": 63971922,
+   "value": 65639290,
    "target": 100000000,
    "info": "Steal 100000000 elixir",
-   "completionInfo": "Total Elixir looted: 63971922",
+   "completionInfo": "Total Elixir looted: 65639290",
    "village": "home"
   },
   {
@@ -127,37 +127,37 @@
   {
    "name": "Wall Buster",
    "stars": 2,
-   "value": 455,
+   "value": 496,
    "target": 2000,
    "info": "Destroy 2000 Walls in Multiplayer battles",
-   "completionInfo": "Total Walls destroyed: 455",
+   "completionInfo": "Total Walls destroyed: 496",
    "village": "home"
   },
   {
    "name": "Humiliator",
    "stars": 2,
-   "value": 152,
+   "value": 154,
    "target": 2000,
    "info": "Destroy 2000 Town Halls in Multiplayer battles",
-   "completionInfo": "Total Town Halls destroyed: 152",
+   "completionInfo": "Total Town Halls destroyed: 154",
    "village": "home"
   },
   {
    "name": "Union Buster",
    "stars": 2,
-   "value": 453,
+   "value": 461,
    "target": 2500,
    "info": "Destroy 2500 Builder's Huts in Multiplayer battles",
-   "completionInfo": "Total Builder's Huts destroyed: 453",
+   "completionInfo": "Total Builder's Huts destroyed: 461",
    "village": "home"
   },
   {
    "name": "Conqueror",
    "stars": 1,
-   "value": 166,
+   "value": 168,
    "target": 250,
    "info": "Win 250 Multiplayer battles",
-   "completionInfo": "Total multiplayer battles won: 166",
+   "completionInfo": "Total multiplayer battles won: 168",
    "village": "home"
   },
   {
@@ -181,19 +181,19 @@
   {
    "name": "Mortar Mauler",
    "stars": 1,
-   "value": 441,
+   "value": 449,
    "target": 500,
    "info": "Destroy 500 Mortars in Multiplayer battles",
-   "completionInfo": "Total Mortars destroyed: 441",
+   "completionInfo": "Total Mortars destroyed: 449",
    "village": "home"
   },
   {
    "name": "Heroic Heist",
    "stars": 2,
-   "value": 259079,
+   "value": 270432,
    "target": 1000000,
    "info": "Steal 1000000 Dark Elixir",
-   "completionInfo": "Total Dark Elixir looted: 259079",
+   "completionInfo": "Total Dark Elixir looted: 270432",
    "village": "home"
   },
   {
@@ -361,10 +361,10 @@
   {
    "name": "Well Seasoned",
    "stars": 1,
-   "value": 13210,
+   "value": 13300,
    "target": 15000,
    "info": "Earn 15000 points in Season Challenges",
-   "completionInfo": "Total Season Challenges points: 13210",
+   "completionInfo": "Total Season Challenges points: 13300",
    "village": "home"
   },
   {
@@ -576,6 +576,68 @@
    }
   }
  ],
+ "heroEquipment": [
+  {
+   "name": "Giant Gauntlet",
+   "level": 8,
+   "maxLevel": 27,
+   "village": "home"
+  },
+  {
+   "name": "Blizzard Axe",
+   "level": 9,
+   "maxLevel": 33,
+   "village": "home"
+  },
+  {
+   "name": "Archer Puppet",
+   "level": 2,
+   "maxLevel": 18,
+   "village": "home"
+  },
+  {
+   "name": "Invisibility Vial",
+   "level": 9,
+   "maxLevel": 18,
+   "village": "home"
+  },
+  {
+   "name": "Earthquake Boots",
+   "level": 9,
+   "maxLevel": 18,
+   "village": "home"
+  },
+  {
+   "name": "Henchmen Puppet",
+   "level": 4,
+   "maxLevel": 18,
+   "village": "home"
+  },
+  {
+   "name": "Dark Orb",
+   "level": 8,
+   "maxLevel": 18,
+   "village": "home"
+  },
+  {
+   "name": "Barbarian Puppet",
+   "level": 1,
+   "maxLevel": 18,
+   "village": "home"
+  },
+  {
+   "name": "Rage Vial",
+   "level": 1,
+   "maxLevel": 18,
+   "village": "home"
+  },
+  {
+   "name": "Giant Arrow",
+   "level": 1,
+   "maxLevel": 18,
+   "village": "home"
+  }
+ ],
  "troops": [
   {
    "name": "Barbarian",
@@ -657,7 +719,7 @@
   },
   {
    "name": "Golem",
-   "level": 2,
+   "level": 3,
    "maxLevel": 16,
    "village": "home"
   },
@@ -889,68 +951,6 @@
      "village": "home"
     }
    ],
-   "village": "home"
-  }
- ],
- "heroEquipment": [
-  {
-   "name": "Giant Gauntlet",
-   "level": 8,
-   "maxLevel": 27,
-   "village": "home"
-  },
-  {
-   "name": "Blizzard Axe",
-   "level": 9,
-   "maxLevel": 33,
-   "village": "home"
-  },
-  {
-   "name": "Archer Puppet",
-   "level": 2,
-   "maxLevel": 18,
-   "village": "home"
-  },
-  {
-   "name": "Invisibility Vial",
-   "level": 9,
-   "maxLevel": 18,
-   "village": "home"
-  },
-  {
-   "name": "Earthquake Boots",
-   "level": 9,
-   "maxLevel": 18,
-   "village": "home"
-  },
-  {
-   "name": "Henchmen Puppet",
-   "level": 4,
-   "maxLevel": 18,
-   "village": "home"
-  },
-  {
-   "name": "Dark Orb",
-   "level": 8,
-   "maxLevel": 18,
-   "village": "home"
-  },
-  {
-   "name": "Barbarian Puppet",
-   "level": 1,
-   "maxLevel": 18,
-   "village": "home"
-  },
-  {
-   "name": "Rage Vial",
-   "level": 1,
-   "maxLevel": 18,
-   "village": "home"
-  },
-  {
-   "name": "Giant Arrow",
-   "level": 1,
-   "maxLevel": 18,
    "village": "home"
   }
  ],
