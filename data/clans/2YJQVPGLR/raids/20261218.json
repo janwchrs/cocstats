@@ -2,10 +2,10 @@
  "state": "ongoing",
  "startTime": "20261218T070000.000Z",
  "endTime": "20261221T070000.000Z",
- "capitalTotalLoot": 249621,
+ "capitalTotalLoot": 267660,
  "raidsCompleted": 3,
- "totalAttacks": 64,
- "enemyDistrictsDestroyed": 22,
+ "totalAttacks": 70,
+ "enemyDistrictsDestroyed": 23,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
@@ -24,6 +24,14 @@
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 33351
+  },
+  {
+   "tag": "#GYJ0LULJP",
+   "name": "Emilie",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 18039
   },
   {
    "tag": "#98VUCPJ9V",
@@ -702,9 +710,9 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/xwHVb_ebloxRK2qA2VAbzzsTR90WMRKJuMUfLwrbMos.png"
     }
    },
-   "attackCount": 19,
+   "attackCount": 25,
    "districtCount": 9,
-   "districtsDestroyed": 4,
+   "districtsDestroyed": 5,
    "districts": [
     {
      "id": 70000000,
@@ -762,10 +770,28 @@
      "id": 70000002,
      "name": "Wizard Valley",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 56,
+     "stars": 1,
+     "attackCount": 2,
+     "totalLooted": 4985,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#GYJ0LULJP",
+        "name": "Emilie"
+       },
+       "destructionPercent": 56,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#GYJ0LULJP",
+        "name": "Emilie"
+       },
+       "destructionPercent": 14,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000003,
@@ -806,10 +832,36 @@
      "id": 70000004,
      "name": "Builder's Workshop",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 90,
+     "stars": 2,
+     "attackCount": 3,
+     "totalLooted": 10325,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#GYJ0LULJP",
+        "name": "Emilie"
+       },
+       "destructionPercent": 90,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#GYJ0LULJP",
+        "name": "Emilie"
+       },
+       "destructionPercent": 65,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#GYJ0LULJP",
+        "name": "Emilie"
+       },
+       "destructionPercent": 26,
+       "stars": 1
+      }
+     ]
     },
     {
      "id": 70000005,
@@ -928,11 +980,19 @@
      "id": 70000008,
      "name": "Goblin Mines",
      "districtHallLevel": 4,
-     "destructionPercent": 80,
-     "stars": 1,
-     "attackCount": 2,
-     "totalLooted": 9280,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 12009,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#GYJ0LULJP",
+        "name": "Emilie"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
       {
        "attacker": {
         "tag": "#GY80CUJPP",

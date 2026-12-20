@@ -17,7 +17,7 @@
  },
  "clanLevel": 3,
  "clanPoints": 18700,
- "clanBuilderBasePoints": 18854,
+ "clanBuilderBasePoints": 18864,
  "clanCapitalPoints": 747,
  "capitalLeague": {
   "id": 85000003,
@@ -675,7 +675,7 @@
     }
    },
    "trophies": 90,
-   "builderBaseTrophies": 1575,
+   "builderBaseTrophies": 1607,
    "clanRank": 13,
    "previousClanRank": 13,
    "donations": 0,
@@ -701,8 +701,8 @@
     ]
    },
    "builderBaseLeague": {
-    "id": 44000015,
-    "name": "Copper League V"
+    "id": 44000016,
+    "name": "Copper League IV"
    }
   },
   {
@@ -887,7 +887,7 @@
     }
    },
    "trophies": 339,
-   "builderBaseTrophies": 1475,
+   "builderBaseTrophies": 1481,
    "clanRank": 17,
    "previousClanRank": 17,
    "donations": 35,
@@ -1008,7 +1008,7 @@
    "name": "Gene",
    "role": "member",
    "townHallLevel": 7,
-   "expLevel": 33,
+   "expLevel": 34,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1028,7 +1028,7 @@
    "trophies": 320,
    "builderBaseTrophies": 841,
    "clanRank": 20,
-   "previousClanRank": 21,
+   "previousClanRank": 20,
    "donations": 21,
    "donationsReceived": 30,
    "playerHouse": {
@@ -1081,7 +1081,7 @@
    "trophies": 320,
    "builderBaseTrophies": 403,
    "clanRank": 21,
-   "previousClanRank": 20,
+   "previousClanRank": 21,
    "donations": 10,
    "donationsReceived": 10,
    "playerHouse": {
@@ -1273,7 +1273,7 @@
    "name": "Cadfael",
    "role": "member",
    "townHallLevel": 7,
-   "expLevel": 32,
+   "expLevel": 33,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1544,7 +1544,7 @@
    "name": "4tgt-16",
    "role": "member",
    "townHallLevel": 6,
-   "expLevel": 28,
+   "expLevel": 29,
    "league": {
     "id": 29000000,
     "name": "Unranked",
