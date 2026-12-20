@@ -17,7 +17,7 @@
  },
  "clanLevel": 3,
  "clanPoints": 18700,
- "clanBuilderBasePoints": 18803,
+ "clanBuilderBasePoints": 18782,
  "clanCapitalPoints": 747,
  "capitalLeague": {
   "id": 85000003,
@@ -164,8 +164,8 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/yS8XBv_a_SNtCpcofsWMFaojRNwO504Py7HyDCBCjYU.png"
     }
    },
-   "trophies": 256,
-   "builderBaseTrophies": 3194,
+   "trophies": 366,
+   "builderBaseTrophies": 3171,
    "clanRank": 3,
    "previousClanRank": 3,
    "donations": 1146,
@@ -674,7 +674,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/pQHVG1p0IboE8Ggp0U1YR7U8dWhVn4YSS1zSPH61F0I.png"
     }
    },
-   "trophies": 68,
+   "trophies": 90,
    "builderBaseTrophies": 1520,
    "clanRank": 13,
    "previousClanRank": 13,
@@ -781,7 +781,7 @@
     }
    },
    "trophies": 202,
-   "builderBaseTrophies": 1986,
+   "builderBaseTrophies": 1948,
    "clanRank": 15,
    "previousClanRank": 15,
    "donations": 53,
@@ -902,7 +902,7 @@
    "name": "Milka",
    "role": "member",
    "townHallLevel": 9,
-   "expLevel": 40,
+   "expLevel": 41,
    "league": {
     "id": 29000000,
     "name": "Unranked",
