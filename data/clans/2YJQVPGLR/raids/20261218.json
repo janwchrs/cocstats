@@ -3,7 +3,7 @@
  "startTime": "20261218T070000.000Z",
  "endTime": "20261221T070000.000Z",
  "capitalTotalLoot": 267660,
- "raidsCompleted": 3,
+ "raidsCompleted": 4,
  "totalAttacks": 70,
  "enemyDistrictsDestroyed": 23,
  "offensiveReward": 0,
@@ -1318,18 +1318,52 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/eVlXlfZ-j2wsYyPSC8oxyXbhXMuiOs9WmMNDYRR_M_8.png"
     }
    },
-   "attackCount": 21,
+   "attackCount": 26,
    "districtCount": 9,
-   "districtsDestroyed": 7,
+   "districtsDestroyed": 9,
    "districts": [
     {
      "id": 70000000,
      "name": "Capital Peak",
      "districtHallLevel": 10,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 13661,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#YYR0CGQJ2",
+        "name": "RZ-GstinG❄️"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#YYR0CGQJ2",
+        "name": "RZ-GstinG❄️"
+       },
+       "destructionPercent": 83,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#YYR0CGQJ2",
+        "name": "RZ-GstinG❄️"
+       },
+       "destructionPercent": 63,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#98PVPJ0R0",
+        "name": "•’€~⚡️☄️KING"
+       },
+       "destructionPercent": 55,
+       "stars": 1
+      }
+     ]
     },
     {
      "id": 70000001,
@@ -1405,11 +1439,19 @@
      "id": 70000003,
      "name": "Balloon Lagoon",
      "districtHallLevel": 5,
-     "destructionPercent": 98,
-     "stars": 2,
-     "attackCount": 2,
-     "totalLooted": 10130,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11484,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#98PVPJ0R0",
+        "name": "•’€~⚡️☄️KING"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
       {
        "attacker": {
         "tag": "#LG889YYLU",

@@ -2,10 +2,10 @@
  "state": "ongoing",
  "startTime": "20261218T070000.000Z",
  "endTime": "20261221T070000.000Z",
- "capitalTotalLoot": 104700,
+ "capitalTotalLoot": 110305,
  "raidsCompleted": 8,
- "totalAttacks": 89,
- "enemyDistrictsDestroyed": 25,
+ "totalAttacks": 95,
+ "enemyDistrictsDestroyed": 26,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
@@ -128,6 +128,14 @@
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 8217
+  },
+  {
+   "tag": "#R8PG8YVCV",
+   "name": "Niklas",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 5605
   }
  ],
  "attackLog": [
@@ -1214,28 +1222,78 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/OMzS7aLQ5Jyy__UFQOS9b4zEcxbSZc7hHW1_K1oJckE.png"
     }
    },
-   "attackCount": 5,
+   "attackCount": 11,
    "districtCount": 3,
-   "districtsDestroyed": 1,
+   "districtsDestroyed": 2,
    "districts": [
     {
      "id": 70000000,
      "name": "Capital Peak",
      "districtHallLevel": 3,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 53,
+     "stars": 2,
+     "attackCount": 2,
+     "totalLooted": 2340,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#R8PG8YVCV",
+        "name": "Niklas"
+       },
+       "destructionPercent": 53,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#R8PG8YVCV",
+        "name": "Niklas"
+       },
+       "destructionPercent": 39,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000001,
      "name": "Barbarian Camp",
      "districtHallLevel": 2,
-     "destructionPercent": 28,
-     "stars": 0,
-     "attackCount": 1,
-     "totalLooted": 1185,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 5,
+     "totalLooted": 4450,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#R8PG8YVCV",
+        "name": "Niklas"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#R8PG8YVCV",
+        "name": "Niklas"
+       },
+       "destructionPercent": 98,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#R8PG8YVCV",
+        "name": "Niklas"
+       },
+       "destructionPercent": 63,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#R8PG8YVCV",
+        "name": "Niklas"
+       },
+       "destructionPercent": 50,
+       "stars": 1
+      },
       {
        "attacker": {
         "tag": "#CYRJUYL8",

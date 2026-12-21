@@ -91,19 +91,19 @@
   {
    "name": "Gold Grab",
    "stars": 2,
-   "value": 68021897,
+   "value": 68981997,
    "target": 100000000,
    "info": "Steal 100000000 Gold",
-   "completionInfo": "Total Gold looted: 68021897",
+   "completionInfo": "Total Gold looted: 68981997",
    "village": "home"
   },
   {
    "name": "Elixir Escapade",
    "stars": 2,
-   "value": 65639290,
+   "value": 66496281,
    "target": 100000000,
    "info": "Steal 100000000 elixir",
-   "completionInfo": "Total Elixir looted: 65639290",
+   "completionInfo": "Total Elixir looted: 66496281",
    "village": "home"
   },
   {
@@ -136,28 +136,28 @@
   {
    "name": "Humiliator",
    "stars": 2,
-   "value": 154,
+   "value": 156,
    "target": 2000,
    "info": "Destroy 2000 Town Halls in Multiplayer battles",
-   "completionInfo": "Total Town Halls destroyed: 154",
+   "completionInfo": "Total Town Halls destroyed: 156",
    "village": "home"
   },
   {
    "name": "Union Buster",
    "stars": 2,
-   "value": 461,
+   "value": 466,
    "target": 2500,
    "info": "Destroy 2500 Builder's Huts in Multiplayer battles",
-   "completionInfo": "Total Builder's Huts destroyed: 461",
+   "completionInfo": "Total Builder's Huts destroyed: 466",
    "village": "home"
   },
   {
    "name": "Conqueror",
    "stars": 1,
-   "value": 168,
+   "value": 170,
    "target": 250,
    "info": "Win 250 Multiplayer battles",
-   "completionInfo": "Total multiplayer battles won: 168",
+   "completionInfo": "Total multiplayer battles won: 170",
    "village": "home"
   },
   {
@@ -181,19 +181,19 @@
   {
    "name": "Mortar Mauler",
    "stars": 1,
-   "value": 449,
+   "value": 456,
    "target": 500,
    "info": "Destroy 500 Mortars in Multiplayer battles",
-   "completionInfo": "Total Mortars destroyed: 449",
+   "completionInfo": "Total Mortars destroyed: 456",
    "village": "home"
   },
   {
    "name": "Heroic Heist",
    "stars": 2,
-   "value": 270432,
+   "value": 275621,
    "target": 1000000,
    "info": "Steal 1000000 Dark Elixir",
-   "completionInfo": "Total Dark Elixir looted: 270432",
+   "completionInfo": "Total Dark Elixir looted: 275621",
    "village": "home"
   },
   {
@@ -873,7 +873,7 @@
   },
   {
    "name": "Minion Prince",
-   "level": 3,
+   "level": 4,
    "maxLevel": 100,
    "equipment": [
     {
