@@ -1,13 +1,13 @@
 {
- "state": "ongoing",
+ "state": "ended",
  "startTime": "20261218T070000.000Z",
  "endTime": "20261221T070000.000Z",
  "capitalTotalLoot": 276922,
  "raidsCompleted": 4,
  "totalAttacks": 74,
  "enemyDistrictsDestroyed": 26,
- "offensiveReward": 0,
- "defensiveReward": 0,
+ "offensiveReward": 181,
+ "defensiveReward": 189,
  "members": [
   {
    "tag": "#89VRV2PP",

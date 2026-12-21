@@ -2,7 +2,7 @@
  "tag": "#RYCJ9QCC9",
  "name": "DonJaw",
  "townHallLevel": 9,
- "expLevel": 56,
+ "expLevel": 57,
  "trophies": 0,
  "bestTrophies": 303,
  "warStars": 3,
@@ -73,10 +73,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 2,
-   "value": 337,
+   "value": 338,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 337",
+   "completionInfo": "Total obstacles removed: 338",
    "village": "home"
   },
   {
@@ -361,10 +361,10 @@
   {
    "name": "Well Seasoned",
    "stars": 1,
-   "value": 13300,
+   "value": 13320,
    "target": 15000,
    "info": "Earn 15000 points in Season Challenges",
-   "completionInfo": "Total Season Challenges points: 13300",
+   "completionInfo": "Total Season Challenges points: 13320",
    "village": "home"
   },
   {
@@ -523,7 +523,7 @@
   {
    "name": "League Master",
    "stars": 0,
-   "value": 4,
+   "value": 5,
    "target": 32,
    "info": "Reach League Electro 32",
    "completionInfo": null,
@@ -935,7 +935,7 @@
   },
   {
    "name": "Minion Prince",
-   "level": 4,
+   "level": 5,
    "maxLevel": 100,
    "equipment": [
     {

@@ -15,22 +15,48 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png"
   },
   "clanLevel": 19,
-  "attacks": 1,
-  "stars": 3,
-  "destructionPercentage": 10.0,
+  "attacks": 11,
+  "stars": 30,
+  "destructionPercentage": 100.0,
   "members": [
    {
     "tag": "#89VRV2PP",
     "name": "Nudeler",
     "townhallLevel": 19,
     "mapPosition": 1,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#2022P90JJ",
+     "defenderTag": "#89VRV2PP",
+     "stars": 2,
+     "destructionPercentage": 56,
+     "order": 17,
+     "duration": 154
+    }
    },
    {
     "tag": "#R2CGJJLJ",
     "name": "Iris",
     "townhallLevel": 18,
     "mapPosition": 3,
+    "attacks": [
+     {
+      "attackerTag": "#R2CGJJLJ",
+      "defenderTag": "#22GU9UU09",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 7,
+      "duration": 125
+     },
+     {
+      "attackerTag": "#R2CGJJLJ",
+      "defenderTag": "#G9CVCRPC",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 15,
+      "duration": 117
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#G9CVCRPC",
@@ -46,6 +72,24 @@
     "name": "Nemo",
     "townhallLevel": 18,
     "mapPosition": 5,
+    "attacks": [
+     {
+      "attackerTag": "#L9PVP880Y",
+      "defenderTag": "#2U2CCLP88",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 4,
+      "duration": 107
+     },
+     {
+      "attackerTag": "#L9PVP880Y",
+      "defenderTag": "#LP9V02PQJ",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 5,
+      "duration": 148
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#2U2CCLP88",
@@ -68,20 +112,64 @@
     "name": "Emilie",
     "townhallLevel": 16,
     "mapPosition": 9,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#LUQCC8CYV",
+     "defenderTag": "#GYJ0LULJP",
+     "stars": 2,
+     "destructionPercentage": 55,
+     "order": 13,
+     "duration": 180
+    }
    },
    {
     "tag": "#Q8Y90JLRP",
     "name": "ANUBIS",
     "townhallLevel": 16,
     "mapPosition": 8,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#Q8Y90JLRP",
+      "defenderTag": "#QQYL0JRL",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 6,
+      "duration": 86
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#8JCUYCGGG",
+     "defenderTag": "#Q8Y90JLRP",
+     "stars": 1,
+     "destructionPercentage": 65,
+     "order": 11,
+     "duration": 152
+    }
    },
    {
     "tag": "#P0LG9JRGL",
     "name": "TSCHASDIN",
     "townhallLevel": 19,
     "mapPosition": 2,
+    "attacks": [
+     {
+      "attackerTag": "#P0LG9JRGL",
+      "defenderTag": "#2Q8UC2RPJ",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 8,
+      "duration": 127
+     },
+     {
+      "attackerTag": "#P0LG9JRGL",
+      "defenderTag": "#2022P90JJ",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 9,
+      "duration": 162
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -89,6 +177,24 @@
     "name": "Louis",
     "townhallLevel": 18,
     "mapPosition": 6,
+    "attacks": [
+     {
+      "attackerTag": "#Q9PGY90L8",
+      "defenderTag": "#GCP9RL8U8",
+      "stars": 1,
+      "destructionPercentage": 86,
+      "order": 14,
+      "duration": 180
+     },
+     {
+      "attackerTag": "#Q9PGY90L8",
+      "defenderTag": "#LUQCC8CYV",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 16,
+      "duration": 77
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -96,7 +202,15 @@
     "name": "Pizza-Bär",
     "townhallLevel": 14,
     "mapPosition": 10,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#LUQCC8CYV",
+     "defenderTag": "#GQRJVGRQY",
+     "stars": 2,
+     "destructionPercentage": 50,
+     "order": 12,
+     "duration": 162
+    }
    },
    {
     "tag": "#YRRJ08PLR",
@@ -111,9 +225,25 @@
       "destructionPercentage": 100,
       "order": 1,
       "duration": 86
+     },
+     {
+      "attackerTag": "#YRRJ08PLR",
+      "defenderTag": "#GCP9RL8U8",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 18,
+      "duration": 78
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#8JCUYCGGG",
+     "defenderTag": "#YRRJ08PLR",
+     "stars": 2,
+     "destructionPercentage": 83,
+     "order": 10,
+     "duration": 180
+    }
    }
   ]
  },
@@ -126,23 +256,39 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/EgaLaYmgT7-x7ist4LQiyRNN7WZBV9SBvQ5k4J_KT3Q.png"
   },
   "clanLevel": 23,
-  "attacks": 2,
-  "stars": 3,
-  "destructionPercentage": 12.5,
+  "attacks": 7,
+  "stars": 12,
+  "destructionPercentage": 43.4,
   "members": [
    {
     "tag": "#22GU9UU09",
     "name": "bobo308",
     "townhallLevel": 18,
     "mapPosition": 4,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#R2CGJJLJ",
+     "defenderTag": "#22GU9UU09",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 7,
+     "duration": 125
+    }
    },
    {
     "tag": "#2Q8UC2RPJ",
     "name": "SparklingLights",
     "townhallLevel": 19,
     "mapPosition": 2,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0LG9JRGL",
+     "defenderTag": "#2Q8UC2RPJ",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 8,
+     "duration": 127
+    }
    },
    {
     "tag": "#2U2CCLP88",
@@ -159,13 +305,39 @@
       "duration": 89
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#L9PVP880Y",
+     "defenderTag": "#2U2CCLP88",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 4,
+     "duration": 107
+    }
    },
    {
     "tag": "#8JCUYCGGG",
     "name": "₩ 007.5 ₩",
     "townhallLevel": 16,
     "mapPosition": 7,
+    "attacks": [
+     {
+      "attackerTag": "#8JCUYCGGG",
+      "defenderTag": "#YRRJ08PLR",
+      "stars": 2,
+      "destructionPercentage": 83,
+      "order": 10,
+      "duration": 180
+     },
+     {
+      "attackerTag": "#8JCUYCGGG",
+      "defenderTag": "#Q8Y90JLRP",
+      "stars": 1,
+      "destructionPercentage": 65,
+      "order": 11,
+      "duration": 152
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#YRRJ08PLR",
@@ -181,21 +353,55 @@
     "name": "Burton",
     "townhallLevel": 19,
     "mapPosition": 1,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#2022P90JJ",
+      "defenderTag": "#89VRV2PP",
+      "stars": 2,
+      "destructionPercentage": 56,
+      "order": 17,
+      "duration": 154
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0LG9JRGL",
+     "defenderTag": "#2022P90JJ",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 9,
+     "duration": 162
+    }
    },
    {
     "tag": "#QQYL0JRL",
     "name": "Savage-C",
     "townhallLevel": 16,
     "mapPosition": 9,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#Q8Y90JLRP",
+     "defenderTag": "#QQYL0JRL",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 6,
+     "duration": 86
+    }
    },
    {
     "tag": "#GCP9RL8U8",
     "name": "EmperaTor",
     "townhallLevel": 16,
     "mapPosition": 8,
-    "opponentAttacks": 0
+    "opponentAttacks": 2,
+    "bestOpponentAttack": {
+     "attackerTag": "#YRRJ08PLR",
+     "defenderTag": "#GCP9RL8U8",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 18,
+     "duration": 78
+    }
    },
    {
     "tag": "#G9CVCRPC",
@@ -212,21 +418,63 @@
       "duration": 61
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#R2CGJJLJ",
+     "defenderTag": "#G9CVCRPC",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 15,
+     "duration": 117
+    }
    },
    {
     "tag": "#LUQCC8CYV",
     "name": "MOUHAMED DZ",
     "townhallLevel": 12,
     "mapPosition": 10,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#LUQCC8CYV",
+      "defenderTag": "#GQRJVGRQY",
+      "stars": 2,
+      "destructionPercentage": 50,
+      "order": 12,
+      "duration": 162
+     },
+     {
+      "attackerTag": "#LUQCC8CYV",
+      "defenderTag": "#GYJ0LULJP",
+      "stars": 2,
+      "destructionPercentage": 55,
+      "order": 13,
+      "duration": 180
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#Q9PGY90L8",
+     "defenderTag": "#LUQCC8CYV",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 16,
+     "duration": 77
+    }
    },
    {
     "tag": "#LP9V02PQJ",
     "name": "Ashit Paul",
     "townhallLevel": 19,
     "mapPosition": 6,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#L9PVP880Y",
+     "defenderTag": "#LP9V02PQJ",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 5,
+     "duration": 148
+    }
    }
   ]
  }

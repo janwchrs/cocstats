@@ -1,0 +1,249 @@
+{
+ "state": "preparation",
+ "teamSize": 15,
+ "attacksPerMember": 2,
+ "battleModifier": "none",
+ "preparationStartTime": "20261221T154011.000Z",
+ "startTime": "20261222T144011.000Z",
+ "endTime": "20261223T144011.000Z",
+ "clan": {
+  "tag": "#2RC89P900",
+  "name": "Neo Sunrise",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/0XQiFJM9Cr45I0e_JVHY8LUa8VaMoFLDi2ZwpaR8TbM.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/0XQiFJM9Cr45I0e_JVHY8LUa8VaMoFLDi2ZwpaR8TbM.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/0XQiFJM9Cr45I0e_JVHY8LUa8VaMoFLDi2ZwpaR8TbM.png"
+  },
+  "clanLevel": 3,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0.0,
+  "members": [
+   {
+    "tag": "#C0J8QL0R",
+    "name": "nuja",
+    "townhallLevel": 11,
+    "mapPosition": 8,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#PYLVC9J8",
+    "name": "Marco",
+    "townhallLevel": 14,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#LV28RJLPP",
+    "name": "Werner",
+    "townhallLevel": 11,
+    "mapPosition": 9,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R9U2Y0YJC",
+    "name": "Cadfael",
+    "townhallLevel": 7,
+    "mapPosition": 14,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R9GQGUJVP",
+    "name": "CreePahYT",
+    "townhallLevel": 6,
+    "mapPosition": 15,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#L0YYCPLQ8",
+    "name": "HOMEFRONT",
+    "townhallLevel": 15,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R9URP9VG8",
+    "name": "Gene",
+    "townhallLevel": 7,
+    "mapPosition": 13,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#RP299VJ8L",
+    "name": "annE",
+    "townhallLevel": 7,
+    "mapPosition": 12,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QGGQRVVP9",
+    "name": "Dark_Snowy",
+    "townhallLevel": 11,
+    "mapPosition": 7,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#RPLJ2VQ9J",
+    "name": "Ambooos91",
+    "townhallLevel": 9,
+    "mapPosition": 10,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#RPVY9RCRV",
+    "name": "Rootstar",
+    "townhallLevel": 11,
+    "mapPosition": 6,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#90CU9LC2Q",
+    "name": "Niklas_GER",
+    "townhallLevel": 14,
+    "mapPosition": 3,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#LRRV88QP2",
+    "name": "It With Deal",
+    "townhallLevel": 12,
+    "mapPosition": 5,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#YV82Y2VGP",
+    "name": "timmy200lp",
+    "townhallLevel": 12,
+    "mapPosition": 4,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GUQ2UYRGY",
+    "name": "Milka",
+    "townhallLevel": 9,
+    "mapPosition": 11,
+    "opponentAttacks": 0
+   }
+  ]
+ },
+ "opponent": {
+  "tag": "#2ULPV89JQ",
+  "name": "Jt Bethak",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/gPqvSL2BfVov6Ylu5-C_mIN_zIaU6vHdJ3sQqTOmhew.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/gPqvSL2BfVov6Ylu5-C_mIN_zIaU6vHdJ3sQqTOmhew.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/gPqvSL2BfVov6Ylu5-C_mIN_zIaU6vHdJ3sQqTOmhew.png"
+  },
+  "clanLevel": 3,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0.0,
+  "members": [
+   {
+    "tag": "#GCU2LYL2G",
+    "name": "Dhruvil",
+    "townhallLevel": 3,
+    "mapPosition": 15,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R2VYL00JL",
+    "name": "priyesh",
+    "townhallLevel": 11,
+    "mapPosition": 8,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P2PRRJ8GR",
+    "name": "ArYaNJoDD",
+    "townhallLevel": 14,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R8G0C0RJP",
+    "name": "tushar",
+    "townhallLevel": 7,
+    "mapPosition": 12,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R9LLYRV90",
+    "name": "prince",
+    "townhallLevel": 9,
+    "mapPosition": 11,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GQQJC8R92",
+    "name": "jalkesh",
+    "townhallLevel": 12,
+    "mapPosition": 5,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R922CR988",
+    "name": "Dj",
+    "townhallLevel": 12,
+    "mapPosition": 6,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#8Q2QGQ8PU",
+    "name": "Dharmik",
+    "townhallLevel": 14,
+    "mapPosition": 3,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R2PY9QP29",
+    "name": "aakash",
+    "townhallLevel": 11,
+    "mapPosition": 7,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#RL9YY2P0L",
+    "name": "uday",
+    "townhallLevel": 5,
+    "mapPosition": 14,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#LCYJLU0VU",
+    "name": "Jaineel is King",
+    "townhallLevel": 13,
+    "mapPosition": 4,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GUPG88PCC",
+    "name": "hb",
+    "townhallLevel": 10,
+    "mapPosition": 10,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#YVQ0V2UYJ",
+    "name": "abhishek",
+    "townhallLevel": 17,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#RYC2UVR98",
+    "name": "saurya",
+    "townhallLevel": 7,
+    "mapPosition": 13,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GYJY9G00L",
+    "name": "mayush 25",
+    "townhallLevel": 11,
+    "mapPosition": 9,
+    "opponentAttacks": 0
+   }
+  ]
+ }
+}
