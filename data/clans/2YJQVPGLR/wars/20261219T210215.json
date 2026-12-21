@@ -31,14 +31,30 @@
     "name": "Iris",
     "townhallLevel": 18,
     "mapPosition": 3,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#G9CVCRPC",
+     "defenderTag": "#R2CGJJLJ",
+     "stars": 1,
+     "destructionPercentage": 65,
+     "order": 3,
+     "duration": 61
+    }
    },
    {
     "tag": "#L9PVP880Y",
     "name": "Nemo",
     "townhallLevel": 18,
     "mapPosition": 5,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#2U2CCLP88",
+     "defenderTag": "#L9PVP880Y",
+     "stars": 2,
+     "destructionPercentage": 60,
+     "order": 2,
+     "duration": 89
+    }
    },
    {
     "tag": "#YUR0LVGV",
@@ -110,9 +126,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/EgaLaYmgT7-x7ist4LQiyRNN7WZBV9SBvQ5k4J_KT3Q.png"
   },
   "clanLevel": 23,
-  "attacks": 0,
-  "stars": 0,
-  "destructionPercentage": 0.0,
+  "attacks": 2,
+  "stars": 3,
+  "destructionPercentage": 12.5,
   "members": [
    {
     "tag": "#22GU9UU09",
@@ -133,6 +149,16 @@
     "name": "junior71",
     "townhallLevel": 18,
     "mapPosition": 5,
+    "attacks": [
+     {
+      "attackerTag": "#2U2CCLP88",
+      "defenderTag": "#L9PVP880Y",
+      "stars": 2,
+      "destructionPercentage": 60,
+      "order": 2,
+      "duration": 89
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -176,6 +202,16 @@
     "name": "Tamie",
     "townhallLevel": 18,
     "mapPosition": 3,
+    "attacks": [
+     {
+      "attackerTag": "#G9CVCRPC",
+      "defenderTag": "#R2CGJJLJ",
+      "stars": 1,
+      "destructionPercentage": 65,
+      "order": 3,
+      "duration": 61
+     }
+    ],
     "opponentAttacks": 0
    },
    {

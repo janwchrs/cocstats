@@ -3,7 +3,7 @@
  "name": "DonJaw",
  "townHallLevel": 9,
  "expLevel": 56,
- "trophies": 202,
+ "trophies": 0,
  "bestTrophies": 303,
  "warStars": 3,
  "attackWins": 0,
@@ -27,21 +27,21 @@
   }
  },
  "leagueTier": {
-  "id": 105000004,
-  "name": "Barbarian League 4",
+  "id": 105000005,
+  "name": "Barbarian League 5",
   "iconUrls": {
-   "small": "https://api-assets.clashofclans.com/leaguetiers/125/CoTrW7nhyiNIDCI4WHUK-0BuhOxibwd_tfASdtmMWFE.png",
-   "large": "https://api-assets.clashofclans.com/leaguetiers/326/CoTrW7nhyiNIDCI4WHUK-0BuhOxibwd_tfASdtmMWFE.png"
+   "small": "https://api-assets.clashofclans.com/leaguetiers/125/7Alm6gwA1lYoRn5m8vrXAfbTKIK2fFU7OxfYhYwWJYM.png",
+   "large": "https://api-assets.clashofclans.com/leaguetiers/326/7Alm6gwA1lYoRn5m8vrXAfbTKIK2fFU7OxfYhYwWJYM.png"
   }
  },
  "builderBaseLeague": {
   "id": 44000019,
   "name": "Copper League I"
  },
- "currentLeagueGroupTag": "#9PQ8CGJ",
- "currentLeagueSeasonId": 1797224400,
- "previousLeagueGroupTag": "#9PY9PYL",
- "previousLeagueSeasonId": 1796619600,
+ "currentLeagueGroupTag": "#9PVC2JP",
+ "currentLeagueSeasonId": 1797829200,
+ "previousLeagueGroupTag": "#9PQ8CGJ",
+ "previousLeagueSeasonId": 1797224400,
  "achievements": [
   {
    "name": "Bigger Coffers",
@@ -576,6 +576,68 @@
    }
   }
  ],
+ "heroEquipment": [
+  {
+   "name": "Giant Gauntlet",
+   "level": 8,
+   "maxLevel": 27,
+   "village": "home"
+  },
+  {
+   "name": "Blizzard Axe",
+   "level": 9,
+   "maxLevel": 33,
+   "village": "home"
+  },
+  {
+   "name": "Archer Puppet",
+   "level": 2,
+   "maxLevel": 18,
+   "village": "home"
+  },
+  {
+   "name": "Invisibility Vial",
+   "level": 9,
+   "maxLevel": 18,
+   "village": "home"
+  },
+  {
+   "name": "Earthquake Boots",
+   "level": 9,
+   "maxLevel": 18,
+   "village": "home"
+  },
+  {
+   "name": "Henchmen Puppet",
+   "level": 4,
+   "maxLevel": 18,
+   "village": "home"
+  },
+  {
+   "name": "Dark Orb",
+   "level": 8,
+   "maxLevel": 18,
+   "village": "home"
+  },
+  {
+   "name": "Barbarian Puppet",
+   "level": 1,
+   "maxLevel": 18,
+   "village": "home"
+  },
+  {
+   "name": "Rage Vial",
+   "level": 1,
+   "maxLevel": 18,
+   "village": "home"
+  },
+  {
+   "name": "Giant Arrow",
+   "level": 1,
+   "maxLevel": 18,
+   "village": "home"
+  }
+ ],
  "troops": [
   {
    "name": "Barbarian",
@@ -889,68 +951,6 @@
      "village": "home"
     }
    ],
-   "village": "home"
-  }
- ],
- "heroEquipment": [
-  {
-   "name": "Giant Gauntlet",
-   "level": 8,
-   "maxLevel": 27,
-   "village": "home"
-  },
-  {
-   "name": "Blizzard Axe",
-   "level": 9,
-   "maxLevel": 33,
-   "village": "home"
-  },
-  {
-   "name": "Archer Puppet",
-   "level": 2,
-   "maxLevel": 18,
-   "village": "home"
-  },
-  {
-   "name": "Invisibility Vial",
-   "level": 9,
-   "maxLevel": 18,
-   "village": "home"
-  },
-  {
-   "name": "Earthquake Boots",
-   "level": 9,
-   "maxLevel": 18,
-   "village": "home"
-  },
-  {
-   "name": "Henchmen Puppet",
-   "level": 4,
-   "maxLevel": 18,
-   "village": "home"
-  },
-  {
-   "name": "Dark Orb",
-   "level": 8,
-   "maxLevel": 18,
-   "village": "home"
-  },
-  {
-   "name": "Barbarian Puppet",
-   "level": 1,
-   "maxLevel": 18,
-   "village": "home"
-  },
-  {
-   "name": "Rage Vial",
-   "level": 1,
-   "maxLevel": 18,
-   "village": "home"
-  },
-  {
-   "name": "Giant Arrow",
-   "level": 1,
-   "maxLevel": 18,
    "village": "home"
   }
  ],

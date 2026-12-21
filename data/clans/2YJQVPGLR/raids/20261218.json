@@ -2,10 +2,10 @@
  "state": "ongoing",
  "startTime": "20261218T070000.000Z",
  "endTime": "20261221T070000.000Z",
- "capitalTotalLoot": 267660,
+ "capitalTotalLoot": 276922,
  "raidsCompleted": 4,
- "totalAttacks": 70,
- "enemyDistrictsDestroyed": 23,
+ "totalAttacks": 74,
+ "enemyDistrictsDestroyed": 26,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
@@ -48,6 +48,14 @@
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 16055
+  },
+  {
+   "tag": "#GJPY9CYC",
+   "name": "jv2703",
+   "attacks": 4,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 9262
   },
   {
    "tag": "#G22P88JVG",
@@ -710,9 +718,9 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/xwHVb_ebloxRK2qA2VAbzzsTR90WMRKJuMUfLwrbMos.png"
     }
    },
-   "attackCount": 25,
+   "attackCount": 29,
    "districtCount": 9,
-   "districtsDestroyed": 5,
+   "districtsDestroyed": 8,
    "districts": [
     {
      "id": 70000000,
@@ -727,11 +735,19 @@
      "id": 70000001,
      "name": "Barbarian Camp",
      "districtHallLevel": 5,
-     "destructionPercent": 90,
-     "stars": 2,
-     "attackCount": 4,
-     "totalLooted": 9950,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 5,
+     "totalLooted": 11820,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#GJPY9CYC",
+        "name": "jv2703"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
       {
        "attacker": {
         "tag": "#GY80CUJPP",
@@ -770,11 +786,27 @@
      "id": 70000002,
      "name": "Wizard Valley",
      "districtHallLevel": 5,
-     "destructionPercent": 56,
-     "stars": 1,
-     "attackCount": 2,
-     "totalLooted": 4985,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 10490,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#GJPY9CYC",
+        "name": "jv2703"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#GJPY9CYC",
+        "name": "jv2703"
+       },
+       "destructionPercent": 75,
+       "stars": 1
+      },
       {
        "attacker": {
         "tag": "#GYJ0LULJP",
@@ -832,11 +864,19 @@
      "id": 70000004,
      "name": "Builder's Workshop",
      "districtHallLevel": 5,
-     "destructionPercent": 90,
-     "stars": 2,
-     "attackCount": 3,
-     "totalLooted": 10325,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 12212,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#GJPY9CYC",
+        "name": "jv2703"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
       {
        "attacker": {
         "tag": "#GYJ0LULJP",
