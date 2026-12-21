@@ -1,5 +1,38 @@
 [
  {
+  "result": "win",
+  "endTime": "20261221T200217.000Z",
+  "teamSize": 10,
+  "attacksPerMember": 2,
+  "battleModifier": "none",
+  "clan": {
+   "tag": "#2YJQVPGLR",
+   "name": "Gesundheit",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png"
+   },
+   "clanLevel": 19,
+   "attacks": 12,
+   "stars": 30,
+   "destructionPercentage": 100.0,
+   "expEarned": 226
+  },
+  "opponent": {
+   "tag": "#2PPUCPL9",
+   "name": "ASM",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/EgaLaYmgT7-x7ist4LQiyRNN7WZBV9SBvQ5k4J_KT3Q.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/EgaLaYmgT7-x7ist4LQiyRNN7WZBV9SBvQ5k4J_KT3Q.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/EgaLaYmgT7-x7ist4LQiyRNN7WZBV9SBvQ5k4J_KT3Q.png"
+   },
+   "clanLevel": 23,
+   "stars": 17,
+   "destructionPercentage": 56.1
+  }
+ },
+ {
   "result": "lose",
   "endTime": "20261217T102524.000Z",
   "teamSize": 10,

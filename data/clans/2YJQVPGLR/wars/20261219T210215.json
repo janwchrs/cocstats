@@ -1,5 +1,5 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 10,
  "attacksPerMember": 2,
  "battleModifier": "none",
@@ -15,7 +15,7 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png"
   },
   "clanLevel": 19,
-  "attacks": 11,
+  "attacks": 12,
   "stars": 30,
   "destructionPercentage": 100.0,
   "members": [
@@ -112,6 +112,16 @@
     "name": "Emilie",
     "townhallLevel": 16,
     "mapPosition": 9,
+    "attacks": [
+     {
+      "attackerTag": "#GYJ0LULJP",
+      "defenderTag": "#LUQCC8CYV",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 22,
+      "duration": 80
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#LUQCC8CYV",
@@ -137,14 +147,14 @@
       "duration": 86
      }
     ],
-    "opponentAttacks": 1,
+    "opponentAttacks": 2,
     "bestOpponentAttack": {
-     "attackerTag": "#8JCUYCGGG",
+     "attackerTag": "#GCP9RL8U8",
      "defenderTag": "#Q8Y90JLRP",
-     "stars": 1,
-     "destructionPercentage": 65,
-     "order": 11,
-     "duration": 152
+     "stars": 2,
+     "destructionPercentage": 75,
+     "order": 19,
+     "duration": 91
     }
    },
    {
@@ -170,7 +180,15 @@
       "duration": 162
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#2022P90JJ",
+     "defenderTag": "#P0LG9JRGL",
+     "stars": 2,
+     "destructionPercentage": 64,
+     "order": 21,
+     "duration": 122
+    }
    },
    {
     "tag": "#Q9PGY90L8",
@@ -195,7 +213,15 @@
       "duration": 77
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#GCP9RL8U8",
+     "defenderTag": "#Q9PGY90L8",
+     "stars": 2,
+     "destructionPercentage": 53,
+     "order": 20,
+     "duration": 94
+    }
    },
    {
     "tag": "#GQRJVGRQY",
@@ -256,9 +282,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/EgaLaYmgT7-x7ist4LQiyRNN7WZBV9SBvQ5k4J_KT3Q.png"
   },
   "clanLevel": 23,
-  "attacks": 7,
-  "stars": 12,
-  "destructionPercentage": 43.4,
+  "attacks": 10,
+  "stars": 17,
+  "destructionPercentage": 56.1,
   "members": [
    {
     "tag": "#22GU9UU09",
@@ -361,6 +387,14 @@
       "destructionPercentage": 56,
       "order": 17,
       "duration": 154
+     },
+     {
+      "attackerTag": "#2022P90JJ",
+      "defenderTag": "#P0LG9JRGL",
+      "stars": 2,
+      "destructionPercentage": 64,
+      "order": 21,
+      "duration": 122
      }
     ],
     "opponentAttacks": 1,
@@ -393,6 +427,24 @@
     "name": "EmperaTor",
     "townhallLevel": 16,
     "mapPosition": 8,
+    "attacks": [
+     {
+      "attackerTag": "#GCP9RL8U8",
+      "defenderTag": "#Q8Y90JLRP",
+      "stars": 2,
+      "destructionPercentage": 75,
+      "order": 19,
+      "duration": 91
+     },
+     {
+      "attackerTag": "#GCP9RL8U8",
+      "defenderTag": "#Q9PGY90L8",
+      "stars": 2,
+      "destructionPercentage": 53,
+      "order": 20,
+      "duration": 94
+     }
+    ],
     "opponentAttacks": 2,
     "bestOpponentAttack": {
      "attackerTag": "#YRRJ08PLR",
@@ -451,7 +503,7 @@
       "duration": 180
      }
     ],
-    "opponentAttacks": 1,
+    "opponentAttacks": 2,
     "bestOpponentAttack": {
      "attackerTag": "#Q9PGY90L8",
      "defenderTag": "#LUQCC8CYV",
