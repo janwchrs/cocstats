@@ -17,7 +17,7 @@
  },
  "clanLevel": 19,
  "clanPoints": 76500,
- "clanBuilderBasePoints": 33349,
+ "clanBuilderBasePoints": 33340,
  "clanCapitalPoints": 2448,
  "capitalLeague": {
   "id": 85000012,
@@ -59,7 +59,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
     }
    },
-   "trophies": 309,
+   "trophies": 350,
    "builderBaseTrophies": 3782,
    "clanRank": 1,
    "previousClanRank": 1,
@@ -166,7 +166,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
     }
    },
-   "trophies": 63,
+   "trophies": 74,
    "builderBaseTrophies": 3730,
    "clanRank": 3,
    "previousClanRank": 3,
@@ -272,7 +272,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png"
     }
    },
-   "trophies": 59,
+   "trophies": 75,
    "builderBaseTrophies": 3082,
    "clanRank": 5,
    "previousClanRank": 4,
@@ -484,7 +484,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png"
     }
    },
-   "trophies": 52,
+   "trophies": 63,
    "builderBaseTrophies": 3435,
    "clanRank": 9,
    "previousClanRank": 10,
@@ -537,7 +537,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
     }
    },
-   "trophies": 151,
+   "trophies": 171,
    "builderBaseTrophies": 3331,
    "clanRank": 10,
    "previousClanRank": 14,
@@ -1792,7 +1792,7 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 4195,
+   "builderBaseTrophies": 4168,
    "clanRank": 34,
    "previousClanRank": 35,
    "donations": 220,
@@ -2111,7 +2111,7 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 2416,
+   "builderBaseTrophies": 2456,
    "clanRank": 40,
    "previousClanRank": 41,
    "donations": 203,

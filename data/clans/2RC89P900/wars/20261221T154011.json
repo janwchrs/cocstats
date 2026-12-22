@@ -15,9 +15,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/0XQiFJM9Cr45I0e_JVHY8LUa8VaMoFLDi2ZwpaR8TbM.png"
   },
   "clanLevel": 3,
-  "attacks": 16,
-  "stars": 39,
-  "destructionPercentage": 89.2,
+  "attacks": 23,
+  "stars": 44,
+  "destructionPercentage": 97.86667,
   "members": [
    {
     "tag": "#C0J8QL0R",
@@ -49,6 +49,24 @@
     "name": "Marco",
     "townhallLevel": 14,
     "mapPosition": 2,
+    "attacks": [
+     {
+      "attackerTag": "#PYLVC9J8",
+      "defenderTag": "#8Q2QGQ8PU",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 38,
+      "duration": 87
+     },
+     {
+      "attackerTag": "#PYLVC9J8",
+      "defenderTag": "#GQQJC8R92",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 39,
+      "duration": 66
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#YVQ0V2UYJ",
@@ -178,14 +196,32 @@
     "name": "Gene",
     "townhallLevel": 7,
     "mapPosition": 13,
-    "opponentAttacks": 1,
+    "attacks": [
+     {
+      "attackerTag": "#R9URP9VG8",
+      "defenderTag": "#GQQJC8R92",
+      "stars": 0,
+      "destructionPercentage": 20,
+      "order": 37,
+      "duration": 41
+     },
+     {
+      "attackerTag": "#R9URP9VG8",
+      "defenderTag": "#R8G0C0RJP",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 43,
+      "duration": 81
+     }
+    ],
+    "opponentAttacks": 2,
     "bestOpponentAttack": {
-     "attackerTag": "#R8G0C0RJP",
+     "attackerTag": "#GUPG88PCC",
      "defenderTag": "#R9URP9VG8",
-     "stars": 2,
-     "destructionPercentage": 87,
-     "order": 11,
-     "duration": 124
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 36,
+     "duration": 84
     }
    },
    {
@@ -211,7 +247,15 @@
       "duration": 34
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#GUPG88PCC",
+     "defenderTag": "#RP299VJ8L",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 35,
+     "duration": 75
+    }
    },
    {
     "tag": "#QGGQRVVP9",
@@ -274,6 +318,14 @@
       "destructionPercentage": 100,
       "order": 29,
       "duration": 107
+     },
+     {
+      "attackerTag": "#RPVY9RCRV",
+      "defenderTag": "#R922CR988",
+      "stars": 1,
+      "destructionPercentage": 93,
+      "order": 42,
+      "duration": 173
      }
     ],
     "opponentAttacks": 1,
@@ -324,6 +376,24 @@
     "name": "It With Deal",
     "townhallLevel": 12,
     "mapPosition": 5,
+    "attacks": [
+     {
+      "attackerTag": "#LRRV88QP2",
+      "defenderTag": "#YVQ0V2UYJ",
+      "stars": 0,
+      "destructionPercentage": 42,
+      "order": 40,
+      "duration": 91
+     },
+     {
+      "attackerTag": "#LRRV88QP2",
+      "defenderTag": "#P2PRRJ8GR",
+      "stars": 2,
+      "destructionPercentage": 57,
+      "order": 41,
+      "duration": 92
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#LCYJLU0VU",
@@ -393,9 +463,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/gPqvSL2BfVov6Ylu5-C_mIN_zIaU6vHdJ3sQqTOmhew.png"
   },
   "clanLevel": 3,
-  "attacks": 18,
-  "stars": 37,
-  "destructionPercentage": 90.333336,
+  "attacks": 20,
+  "stars": 41,
+  "destructionPercentage": 97.86667,
   "members": [
    {
     "tag": "#GCU2LYL2G",
@@ -468,7 +538,7 @@
       "duration": 81
      }
     ],
-    "opponentAttacks": 1,
+    "opponentAttacks": 2,
     "bestOpponentAttack": {
      "attackerTag": "#L0YYCPLQ8",
      "defenderTag": "#P2PRRJ8GR",
@@ -493,7 +563,7 @@
       "duration": 124
      }
     ],
-    "opponentAttacks": 1,
+    "opponentAttacks": 2,
     "bestOpponentAttack": {
      "attackerTag": "#RP299VJ8L",
      "defenderTag": "#R8G0C0RJP",
@@ -541,7 +611,15 @@
     "name": "jalkesh",
     "townhallLevel": 12,
     "mapPosition": 5,
-    "opponentAttacks": 0
+    "opponentAttacks": 2,
+    "bestOpponentAttack": {
+     "attackerTag": "#PYLVC9J8",
+     "defenderTag": "#GQQJC8R92",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 39,
+     "duration": 66
+    }
    },
    {
     "tag": "#R922CR988",
@@ -566,7 +644,7 @@
       "duration": 139
      }
     ],
-    "opponentAttacks": 1,
+    "opponentAttacks": 2,
     "bestOpponentAttack": {
      "attackerTag": "#QGGQRVVP9",
      "defenderTag": "#R922CR988",
@@ -581,14 +659,14 @@
     "name": "Dharmik",
     "townhallLevel": 14,
     "mapPosition": 3,
-    "opponentAttacks": 1,
+    "opponentAttacks": 2,
     "bestOpponentAttack": {
-     "attackerTag": "#90CU9LC2Q",
+     "attackerTag": "#PYLVC9J8",
      "defenderTag": "#8Q2QGQ8PU",
-     "stars": 1,
-     "destructionPercentage": 70,
-     "order": 6,
-     "duration": 180
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 38,
+     "duration": 87
     }
    },
    {
@@ -687,6 +765,24 @@
     "name": "hb",
     "townhallLevel": 10,
     "mapPosition": 10,
+    "attacks": [
+     {
+      "attackerTag": "#GUPG88PCC",
+      "defenderTag": "#RP299VJ8L",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 35,
+      "duration": 75
+     },
+     {
+      "attackerTag": "#GUPG88PCC",
+      "defenderTag": "#R9URP9VG8",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 36,
+      "duration": 84
+     }
+    ],
     "opponentAttacks": 2,
     "bestOpponentAttack": {
      "attackerTag": "#RPVY9RCRV",
@@ -720,7 +816,7 @@
       "duration": 79
      }
     ],
-    "opponentAttacks": 1,
+    "opponentAttacks": 2,
     "bestOpponentAttack": {
      "attackerTag": "#L0YYCPLQ8",
      "defenderTag": "#YVQ0V2UYJ",
