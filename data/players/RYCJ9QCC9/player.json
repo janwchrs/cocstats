@@ -9,7 +9,7 @@
  "attackWins": 0,
  "defenseWins": 0,
  "builderHallLevel": 7,
- "builderBaseTrophies": 1899,
+ "builderBaseTrophies": 1858,
  "bestBuilderBaseTrophies": 2089,
  "role": "member",
  "warPreference": "in",
@@ -289,10 +289,10 @@
   {
    "name": "Un-Build It",
    "stars": 2,
-   "value": 172,
+   "value": 173,
    "target": 2000,
    "info": "Destroy 2000 Builder Halls in Builder Battles",
-   "completionInfo": "Total Builder Halls destroyed: 172",
+   "completionInfo": "Total Builder Halls destroyed: 173",
    "village": "builderBase"
   },
   {

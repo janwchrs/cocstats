@@ -222,7 +222,7 @@
    "trophies": 21,
    "builderBaseTrophies": 3029,
    "clanRank": 4,
-   "previousClanRank": 5,
+   "previousClanRank": 6,
    "donations": 556,
    "donationsReceived": 0,
    "playerHouse": {
@@ -275,7 +275,7 @@
    "trophies": 0,
    "builderBaseTrophies": 2828,
    "clanRank": 5,
-   "previousClanRank": 6,
+   "previousClanRank": 4,
    "donations": 438,
    "donationsReceived": 354,
    "playerHouse": {
@@ -328,7 +328,7 @@
    "trophies": 0,
    "builderBaseTrophies": 2943,
    "clanRank": 6,
-   "previousClanRank": 4,
+   "previousClanRank": 5,
    "donations": 53,
    "donationsReceived": 0,
    "playerHouse": {
@@ -434,7 +434,7 @@
    "trophies": 0,
    "builderBaseTrophies": 2856,
    "clanRank": 8,
-   "previousClanRank": 9,
+   "previousClanRank": 8,
    "donations": 3,
    "donationsReceived": 0,
    "playerHouse": {
@@ -487,7 +487,7 @@
    "trophies": 0,
    "builderBaseTrophies": 2906,
    "clanRank": 9,
-   "previousClanRank": 8,
+   "previousClanRank": 9,
    "donations": 34,
    "donationsReceived": 83,
    "playerHouse": {
@@ -569,6 +569,59 @@
    }
   },
   {
+   "tag": "#YUR0LVGV",
+   "name": "OHG",
+   "role": "admin",
+   "townHallLevel": 19,
+   "expLevel": 210,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000027,
+    "name": "Titan League 27",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
+    }
+   },
+   "trophies": 29,
+   "builderBaseTrophies": 2854,
+   "clanRank": 11,
+   "previousClanRank": 12,
+   "donations": 56,
+   "donationsReceived": 0,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000004
+     },
+     {
+      "type": "walls",
+      "id": 82000049
+     },
+     {
+      "type": "roof",
+      "id": 82000136
+     },
+     {
+      "type": "decoration",
+      "id": 82000135
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000024,
+    "name": "Iron League II"
+   }
+  },
+  {
    "tag": "#Q9PGY90L8",
    "name": "Louis",
    "role": "admin",
@@ -592,8 +645,8 @@
    },
    "trophies": 21,
    "builderBaseTrophies": 3113,
-   "clanRank": 11,
-   "previousClanRank": 12,
+   "clanRank": 12,
+   "previousClanRank": 16,
    "donations": 531,
    "donationsReceived": 59,
    "playerHouse": {
@@ -645,7 +698,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 2626,
-   "clanRank": 12,
+   "clanRank": 13,
    "previousClanRank": 11,
    "donations": 0,
    "donationsReceived": 0,
@@ -672,59 +725,6 @@
    "builderBaseLeague": {
     "id": 44000023,
     "name": "Iron League III"
-   }
-  },
-  {
-   "tag": "#YUR0LVGV",
-   "name": "OHG",
-   "role": "admin",
-   "townHallLevel": 19,
-   "expLevel": 210,
-   "league": {
-    "id": 29000000,
-    "name": "Unranked",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-    }
-   },
-   "leagueTier": {
-    "id": 105000027,
-    "name": "Titan League 27",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leaguetiers/125/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png",
-     "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
-    }
-   },
-   "trophies": 0,
-   "builderBaseTrophies": 2854,
-   "clanRank": 13,
-   "previousClanRank": 16,
-   "donations": 56,
-   "donationsReceived": 0,
-   "playerHouse": {
-    "elements": [
-     {
-      "type": "ground",
-      "id": 82000004
-     },
-     {
-      "type": "walls",
-      "id": 82000049
-     },
-     {
-      "type": "roof",
-      "id": 82000136
-     },
-     {
-      "type": "decoration",
-      "id": 82000135
-     }
-    ]
-   },
-   "builderBaseLeague": {
-    "id": 44000024,
-    "name": "Iron League II"
    }
   },
   {
@@ -1070,7 +1070,7 @@
    "trophies": 0,
    "builderBaseTrophies": 3252,
    "clanRank": 20,
-   "previousClanRank": 21,
+   "previousClanRank": 20,
    "donations": 0,
    "donationsReceived": 0,
    "playerHouse": {
@@ -1124,7 +1124,7 @@
    "trophies": 0,
    "builderBaseTrophies": 3051,
    "clanRank": 21,
-   "previousClanRank": 20,
+   "previousClanRank": 21,
    "donations": 91,
    "donationsReceived": 0,
    "playerHouse": {

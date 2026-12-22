@@ -17,7 +17,7 @@
  },
  "clanLevel": 3,
  "clanPoints": 20550,
- "clanBuilderBasePoints": 18898,
+ "clanBuilderBasePoints": 18890,
  "clanCapitalPoints": 824,
  "capitalLeague": {
   "id": 85000004,
@@ -217,7 +217,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/3mEMvpajLceJ3EKu7u_JIh_cOEsT7wyh701zum9hqCY.png"
     }
    },
-   "trophies": 311,
+   "trophies": 339,
    "builderBaseTrophies": 3089,
    "clanRank": 4,
    "previousClanRank": 4,
@@ -306,7 +306,7 @@
    "name": "Dark_Snowy",
    "role": "admin",
    "townHallLevel": 11,
-   "expLevel": 87,
+   "expLevel": 88,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -323,7 +323,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/3kJYaYpDwKF8AEkwRLkm-947_t2mAhpEQcZJYulPPIA.png"
     }
    },
-   "trophies": 155,
+   "trophies": 179,
    "builderBaseTrophies": 829,
    "clanRank": 6,
    "previousClanRank": 7,
@@ -781,7 +781,7 @@
     }
    },
    "trophies": 9,
-   "builderBaseTrophies": 1899,
+   "builderBaseTrophies": 1858,
    "clanRank": 15,
    "previousClanRank": 15,
    "donations": 53,
@@ -886,8 +886,8 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/CoTrW7nhyiNIDCI4WHUK-0BuhOxibwd_tfASdtmMWFE.png"
     }
    },
-   "trophies": 40,
-   "builderBaseTrophies": 114,
+   "trophies": 106,
+   "builderBaseTrophies": 132,
    "clanRank": 17,
    "previousClanRank": 18,
    "donations": 0,
@@ -1855,7 +1855,7 @@
    "name": "Niklas",
    "role": "member",
    "townHallLevel": 6,
-   "expLevel": 23,
+   "expLevel": 25,
    "league": {
     "id": 29000000,
     "name": "Unranked",
