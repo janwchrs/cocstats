@@ -361,10 +361,10 @@
   {
    "name": "Well Seasoned",
    "stars": 1,
-   "value": 13390,
+   "value": 13590,
    "target": 15000,
    "info": "Earn 15000 points in Season Challenges",
-   "completionInfo": "Total Season Challenges points: 13390",
+   "completionInfo": "Total Season Challenges points: 13590",
    "village": "home"
   },
   {
@@ -657,7 +657,7 @@
   },
   {
    "name": "Golem",
-   "level": 3,
+   "level": 4,
    "maxLevel": 16,
    "village": "home"
   },
