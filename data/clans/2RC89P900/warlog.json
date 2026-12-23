@@ -1,6 +1,39 @@
 [
  {
   "result": "win",
+  "endTime": "20261223T144011.000Z",
+  "teamSize": 15,
+  "attacksPerMember": 2,
+  "battleModifier": "none",
+  "clan": {
+   "tag": "#2RC89P900",
+   "name": "Neo Sunrise",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/0XQiFJM9Cr45I0e_JVHY8LUa8VaMoFLDi2ZwpaR8TbM.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/0XQiFJM9Cr45I0e_JVHY8LUa8VaMoFLDi2ZwpaR8TbM.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/0XQiFJM9Cr45I0e_JVHY8LUa8VaMoFLDi2ZwpaR8TbM.png"
+   },
+   "clanLevel": 3,
+   "attacks": 23,
+   "stars": 44,
+   "destructionPercentage": 97.86667,
+   "expEarned": 188
+  },
+  "opponent": {
+   "tag": "#2ULPV89JQ",
+   "name": "Jt Bethak",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/gPqvSL2BfVov6Ylu5-C_mIN_zIaU6vHdJ3sQqTOmhew.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/gPqvSL2BfVov6Ylu5-C_mIN_zIaU6vHdJ3sQqTOmhew.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/gPqvSL2BfVov6Ylu5-C_mIN_zIaU6vHdJ3sQqTOmhew.png"
+   },
+   "clanLevel": 3,
+   "stars": 41,
+   "destructionPercentage": 97.86667
+  }
+ },
+ {
+  "result": "win",
   "endTime": "20261220T095154.000Z",
   "teamSize": 15,
   "attacksPerMember": 2,

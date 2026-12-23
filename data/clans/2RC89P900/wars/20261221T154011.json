@@ -1,5 +1,5 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "attacksPerMember": 2,
  "battleModifier": "none",
@@ -280,7 +280,7 @@
       "duration": 104
      }
     ],
-    "opponentAttacks": 2,
+    "opponentAttacks": 3,
     "bestOpponentAttack": {
      "attackerTag": "#R2PY9QP29",
      "defenderTag": "#QGGQRVVP9",

@@ -17,7 +17,7 @@
  },
  "clanLevel": 19,
  "clanPoints": 76500,
- "clanBuilderBasePoints": 33340,
+ "clanBuilderBasePoints": 33349,
  "clanCapitalPoints": 2448,
  "capitalLeague": {
   "id": 85000012,
@@ -59,7 +59,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
     }
    },
-   "trophies": 368,
+   "trophies": 467,
    "builderBaseTrophies": 3782,
    "clanRank": 1,
    "previousClanRank": 1,
@@ -166,7 +166,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
     }
    },
-   "trophies": 74,
+   "trophies": 88,
    "builderBaseTrophies": 3730,
    "clanRank": 3,
    "previousClanRank": 3,
@@ -219,7 +219,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png"
     }
    },
-   "trophies": 586,
+   "trophies": 598,
    "builderBaseTrophies": 3020,
    "clanRank": 4,
    "previousClanRank": 4,
@@ -484,7 +484,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png"
     }
    },
-   "trophies": 63,
+   "trophies": 90,
    "builderBaseTrophies": 3435,
    "clanRank": 9,
    "previousClanRank": 9,
@@ -569,6 +569,59 @@
    }
   },
   {
+   "tag": "#Q9PGY90L8",
+   "name": "Louis",
+   "role": "admin",
+   "townHallLevel": 18,
+   "expLevel": 217,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000027,
+    "name": "Titan League 27",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
+    }
+   },
+   "trophies": 100,
+   "builderBaseTrophies": 3113,
+   "clanRank": 11,
+   "previousClanRank": 12,
+   "donations": 531,
+   "donationsReceived": 59,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000004
+     },
+     {
+      "type": "walls",
+      "id": 82000049
+     },
+     {
+      "type": "roof",
+      "id": 82000035
+     },
+     {
+      "type": "decoration",
+      "id": 82000066
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000025,
+    "name": "Iron League I"
+   }
+  },
+  {
    "tag": "#YUR0LVGV",
    "name": "OHG",
    "role": "admin",
@@ -592,7 +645,7 @@
    },
    "trophies": 82,
    "builderBaseTrophies": 2854,
-   "clanRank": 11,
+   "clanRank": 12,
    "previousClanRank": 11,
    "donations": 56,
    "donationsReceived": 0,
@@ -622,59 +675,6 @@
    }
   },
   {
-   "tag": "#Q9PGY90L8",
-   "name": "Louis",
-   "role": "admin",
-   "townHallLevel": 18,
-   "expLevel": 217,
-   "league": {
-    "id": 29000000,
-    "name": "Unranked",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-    }
-   },
-   "leagueTier": {
-    "id": 105000027,
-    "name": "Titan League 27",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leaguetiers/125/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png",
-     "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
-    }
-   },
-   "trophies": 72,
-   "builderBaseTrophies": 3113,
-   "clanRank": 12,
-   "previousClanRank": 13,
-   "donations": 531,
-   "donationsReceived": 59,
-   "playerHouse": {
-    "elements": [
-     {
-      "type": "ground",
-      "id": 82000004
-     },
-     {
-      "type": "walls",
-      "id": 82000049
-     },
-     {
-      "type": "roof",
-      "id": 82000035
-     },
-     {
-      "type": "decoration",
-      "id": 82000066
-     }
-    ]
-   },
-   "builderBaseLeague": {
-    "id": 44000025,
-    "name": "Iron League I"
-   }
-  },
-  {
    "tag": "#LPUL0CQJQ",
    "name": "[4k]Notuto",
    "role": "member",
@@ -699,7 +699,7 @@
    "trophies": 40,
    "builderBaseTrophies": 2626,
    "clanRank": 13,
-   "previousClanRank": 12,
+   "previousClanRank": 13,
    "donations": 0,
    "donationsReceived": 0,
    "playerHouse": {
@@ -855,7 +855,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/yIfqSgrhiYRcuMbAPCoeCj1FTmfylCLxnrAljEZc8K0.png"
     }
    },
-   "trophies": 126,
+   "trophies": 142,
    "builderBaseTrophies": 4674,
    "clanRank": 16,
    "previousClanRank": 16,
@@ -911,7 +911,7 @@
    "trophies": 40,
    "builderBaseTrophies": 3252,
    "clanRank": 17,
-   "previousClanRank": 19,
+   "previousClanRank": 18,
    "donations": 0,
    "donationsReceived": 0,
    "playerHouse": {
@@ -964,7 +964,7 @@
    "trophies": 0,
    "builderBaseTrophies": 3345,
    "clanRank": 18,
-   "previousClanRank": 18,
+   "previousClanRank": 17,
    "donations": 0,
    "donationsReceived": 0,
    "playerHouse": {
@@ -1018,7 +1018,7 @@
    "trophies": 0,
    "builderBaseTrophies": 3051,
    "clanRank": 19,
-   "previousClanRank": 20,
+   "previousClanRank": 19,
    "donations": 91,
    "donationsReceived": 0,
    "playerHouse": {
@@ -1071,7 +1071,7 @@
    "trophies": 156,
    "builderBaseTrophies": 1734,
    "clanRank": 20,
-   "previousClanRank": 21,
+   "previousClanRank": 20,
    "donations": 0,
    "donationsReceived": 328,
    "playerHouse": {
@@ -1124,7 +1124,7 @@
    "trophies": 0,
    "builderBaseTrophies": 2314,
    "clanRank": 21,
-   "previousClanRank": 22,
+   "previousClanRank": 21,
    "donations": 0,
    "donationsReceived": 0,
    "playerHouse": {
@@ -1177,7 +1177,7 @@
    "trophies": 0,
    "builderBaseTrophies": 3506,
    "clanRank": 22,
-   "previousClanRank": 23,
+   "previousClanRank": 22,
    "donations": 36,
    "donationsReceived": 0,
    "playerHouse": {
@@ -1230,7 +1230,7 @@
    "trophies": 0,
    "builderBaseTrophies": 2866,
    "clanRank": 23,
-   "previousClanRank": 24,
+   "previousClanRank": 23,
    "donations": 4,
    "donationsReceived": 0,
    "playerHouse": {
@@ -1283,7 +1283,7 @@
    "trophies": 0,
    "builderBaseTrophies": 2772,
    "clanRank": 24,
-   "previousClanRank": 25,
+   "previousClanRank": 24,
    "donations": 0,
    "donationsReceived": 0,
    "playerHouse": {
@@ -1336,7 +1336,7 @@
    "trophies": 0,
    "builderBaseTrophies": 2814,
    "clanRank": 25,
-   "previousClanRank": 26,
+   "previousClanRank": 25,
    "donations": 100,
    "donationsReceived": 0,
    "playerHouse": {
@@ -1389,7 +1389,7 @@
    "trophies": 12,
    "builderBaseTrophies": 1650,
    "clanRank": 26,
-   "previousClanRank": 27,
+   "previousClanRank": 26,
    "donations": 0,
    "donationsReceived": 0,
    "builderBaseLeague": {
@@ -1422,7 +1422,7 @@
    "trophies": 0,
    "builderBaseTrophies": 1896,
    "clanRank": 27,
-   "previousClanRank": 28,
+   "previousClanRank": 27,
    "donations": 0,
    "donationsReceived": 0,
    "playerHouse": {
@@ -1475,7 +1475,7 @@
    "trophies": 0,
    "builderBaseTrophies": 2335,
    "clanRank": 28,
-   "previousClanRank": 29,
+   "previousClanRank": 28,
    "donations": 0,
    "donationsReceived": 0,
    "playerHouse": {
@@ -1528,7 +1528,7 @@
    "trophies": 0,
    "builderBaseTrophies": 2582,
    "clanRank": 29,
-   "previousClanRank": 30,
+   "previousClanRank": 29,
    "donations": 59,
    "donationsReceived": 248,
    "playerHouse": {
@@ -1581,7 +1581,7 @@
    "trophies": 0,
    "builderBaseTrophies": 4764,
    "clanRank": 30,
-   "previousClanRank": 17,
+   "previousClanRank": 30,
    "donations": 121,
    "donationsReceived": 440,
    "playerHouse": {
@@ -2093,7 +2093,7 @@
    "name": "PizzaMine1134",
    "role": "member",
    "townHallLevel": 16,
-   "expLevel": 129,
+   "expLevel": 130,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -2111,7 +2111,7 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 2456,
+   "builderBaseTrophies": 2544,
    "clanRank": 40,
    "previousClanRank": 40,
    "donations": 203,
