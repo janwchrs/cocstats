@@ -17,7 +17,7 @@
  },
  "clanLevel": 3,
  "clanPoints": 20650,
- "clanBuilderBasePoints": 19175,
+ "clanBuilderBasePoints": 19191,
  "clanCapitalPoints": 824,
  "capitalLeague": {
   "id": 85000004,
@@ -94,7 +94,7 @@
    "name": "HOMEFRONT",
    "role": "coLeader",
    "townHallLevel": 15,
-   "expLevel": 168,
+   "expLevel": 169,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -112,7 +112,7 @@
     }
    },
    "trophies": 530,
-   "builderBaseTrophies": 3073,
+   "builderBaseTrophies": 3060,
    "clanRank": 2,
    "previousClanRank": 2,
    "donations": 1002,
@@ -200,7 +200,7 @@
    "name": "Niklas_GER",
    "role": "member",
    "townHallLevel": 14,
-   "expLevel": 185,
+   "expLevel": 186,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -324,14 +324,14 @@
     }
    },
    "trophies": 228,
-   "builderBaseTrophies": 829,
+   "builderBaseTrophies": 912,
    "clanRank": 6,
    "previousClanRank": 6,
    "donations": 78,
    "donationsReceived": 65,
    "builderBaseLeague": {
-    "id": 44000008,
-    "name": "Clay League II"
+    "id": 44000009,
+    "name": "Clay League I"
    }
   },
   {
@@ -781,7 +781,7 @@
     }
    },
    "trophies": 49,
-   "builderBaseTrophies": 1841,
+   "builderBaseTrophies": 1816,
    "clanRank": 15,
    "previousClanRank": 15,
    "donations": 53,
@@ -837,7 +837,7 @@
    "builderBaseTrophies": 1584,
    "clanRank": 16,
    "previousClanRank": 16,
-   "donations": 35,
+   "donations": 55,
    "donationsReceived": 70,
    "playerHouse": {
     "elements": [
@@ -1030,7 +1030,7 @@
    "clanRank": 20,
    "previousClanRank": 20,
    "donations": 21,
-   "donationsReceived": 70,
+   "donationsReceived": 90,
    "playerHouse": {
     "elements": [
      {
@@ -1220,7 +1220,7 @@
    "name": "Cadfael",
    "role": "member",
    "townHallLevel": 7,
-   "expLevel": 36,
+   "expLevel": 37,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1238,7 +1238,7 @@
     }
    },
    "trophies": 15,
-   "builderBaseTrophies": 1207,
+   "builderBaseTrophies": 1257,
    "clanRank": 24,
    "previousClanRank": 24,
    "donations": 86,
@@ -1663,7 +1663,7 @@
    "name": "smittz",
    "role": "member",
    "townHallLevel": 11,
-   "expLevel": 82,
+   "expLevel": 83,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1681,7 +1681,7 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 2279,
+   "builderBaseTrophies": 2288,
    "clanRank": 35,
    "previousClanRank": 35,
    "donations": 49,
