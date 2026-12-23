@@ -214,7 +214,7 @@
       "duration": 81
      }
     ],
-    "opponentAttacks": 2,
+    "opponentAttacks": 3,
     "bestOpponentAttack": {
      "attackerTag": "#GUPG88PCC",
      "defenderTag": "#R9URP9VG8",
@@ -463,7 +463,7 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/gPqvSL2BfVov6Ylu5-C_mIN_zIaU6vHdJ3sQqTOmhew.png"
   },
   "clanLevel": 3,
-  "attacks": 20,
+  "attacks": 21,
   "stars": 41,
   "destructionPercentage": 97.86667,
   "members": [
@@ -831,6 +831,16 @@
     "name": "saurya",
     "townhallLevel": 7,
     "mapPosition": 13,
+    "attacks": [
+     {
+      "attackerTag": "#RYC2UVR98",
+      "defenderTag": "#R9URP9VG8",
+      "stars": 0,
+      "destructionPercentage": 27,
+      "order": 44,
+      "duration": 44
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#R9U2Y0YJC",

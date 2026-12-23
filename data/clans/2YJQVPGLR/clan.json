@@ -64,7 +64,7 @@
    "clanRank": 1,
    "previousClanRank": 1,
    "donations": 1354,
-   "donationsReceived": 2097,
+   "donationsReceived": 2161,
    "playerHouse": {
     "elements": [
      {
@@ -170,7 +170,7 @@
    "builderBaseTrophies": 3730,
    "clanRank": 3,
    "previousClanRank": 3,
-   "donations": 123,
+   "donations": 129,
    "donationsReceived": 178,
    "playerHouse": {
     "elements": [
@@ -272,11 +272,11 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png"
     }
    },
-   "trophies": 75,
+   "trophies": 85,
    "builderBaseTrophies": 3082,
    "clanRank": 5,
    "previousClanRank": 5,
-   "donations": 611,
+   "donations": 668,
    "donationsReceived": 0,
    "playerHouse": {
     "elements": [
@@ -537,11 +537,11 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
     }
    },
-   "trophies": 171,
+   "trophies": 181,
    "builderBaseTrophies": 3331,
    "clanRank": 10,
    "previousClanRank": 10,
-   "donations": 651,
+   "donations": 652,
    "donationsReceived": 0,
    "playerHouse": {
     "elements": [
@@ -590,7 +590,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
     }
    },
-   "trophies": 59,
+   "trophies": 82,
    "builderBaseTrophies": 2854,
    "clanRank": 11,
    "previousClanRank": 11,
@@ -643,7 +643,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
     }
    },
-   "trophies": 44,
+   "trophies": 72,
    "builderBaseTrophies": 3113,
    "clanRank": 12,
    "previousClanRank": 13,
@@ -887,6 +887,59 @@
    }
   },
   {
+   "tag": "#G02QLCUYY",
+   "name": "lara",
+   "role": "member",
+   "townHallLevel": 16,
+   "expLevel": 162,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000021,
+    "name": "Golem League 21",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/WkqDvnK0CXI-Nc0TNTKG_fSuzRYoLRC54HFOdMCxVTI.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/WkqDvnK0CXI-Nc0TNTKG_fSuzRYoLRC54HFOdMCxVTI.png"
+    }
+   },
+   "trophies": 40,
+   "builderBaseTrophies": 3252,
+   "clanRank": 17,
+   "previousClanRank": 19,
+   "donations": 0,
+   "donationsReceived": 0,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000002
+     },
+     {
+      "type": "walls",
+      "id": 82000049
+     },
+     {
+      "type": "roof",
+      "id": 82000010
+     },
+     {
+      "type": "decoration",
+      "id": 82000058
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000026,
+    "name": "Steel League III"
+   }
+  },
+  {
    "tag": "#GYUQQGPP9",
    "name": "Wizzard¥",
    "role": "admin",
@@ -910,7 +963,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 3345,
-   "clanRank": 17,
+   "clanRank": 18,
    "previousClanRank": 18,
    "donations": 0,
    "donationsReceived": 0,
@@ -931,59 +984,6 @@
      {
       "type": "decoration",
       "id": 82000063
-     }
-    ]
-   },
-   "builderBaseLeague": {
-    "id": 44000026,
-    "name": "Steel League III"
-   }
-  },
-  {
-   "tag": "#G02QLCUYY",
-   "name": "lara",
-   "role": "member",
-   "townHallLevel": 16,
-   "expLevel": 162,
-   "league": {
-    "id": 29000000,
-    "name": "Unranked",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-    }
-   },
-   "leagueTier": {
-    "id": 105000021,
-    "name": "Golem League 21",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leaguetiers/125/WkqDvnK0CXI-Nc0TNTKG_fSuzRYoLRC54HFOdMCxVTI.png",
-     "large": "https://api-assets.clashofclans.com/leaguetiers/326/WkqDvnK0CXI-Nc0TNTKG_fSuzRYoLRC54HFOdMCxVTI.png"
-    }
-   },
-   "trophies": 0,
-   "builderBaseTrophies": 3252,
-   "clanRank": 18,
-   "previousClanRank": 19,
-   "donations": 0,
-   "donationsReceived": 0,
-   "playerHouse": {
-    "elements": [
-     {
-      "type": "ground",
-      "id": 82000002
-     },
-     {
-      "type": "walls",
-      "id": 82000049
-     },
-     {
-      "type": "roof",
-      "id": 82000010
-     },
-     {
-      "type": "decoration",
-      "id": 82000058
      }
     ]
    },
