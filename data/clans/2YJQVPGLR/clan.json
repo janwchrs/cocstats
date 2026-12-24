@@ -17,7 +17,7 @@
  },
  "clanLevel": 19,
  "clanPoints": 76500,
- "clanBuilderBasePoints": 33349,
+ "clanBuilderBasePoints": 33371,
  "clanCapitalPoints": 2448,
  "capitalLeague": {
   "id": 85000012,
@@ -59,12 +59,12 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
     }
    },
-   "trophies": 549,
+   "trophies": 591,
    "builderBaseTrophies": 3782,
    "clanRank": 1,
    "previousClanRank": 1,
    "donations": 1354,
-   "donationsReceived": 2290,
+   "donationsReceived": 2354,
    "playerHouse": {
     "elements": [
      {
@@ -117,7 +117,7 @@
    "builderBaseTrophies": 4267,
    "clanRank": 2,
    "previousClanRank": 2,
-   "donations": 1130,
+   "donations": 1194,
    "donationsReceived": 609,
    "playerHouse": {
     "elements": [
@@ -166,7 +166,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
     }
    },
-   "trophies": 88,
+   "trophies": 105,
    "builderBaseTrophies": 3730,
    "clanRank": 3,
    "previousClanRank": 3,
@@ -202,7 +202,7 @@
    "name": "Nemo",
    "role": "member",
    "townHallLevel": 18,
-   "expLevel": 196,
+   "expLevel": 197,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -219,8 +219,8 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png"
     }
    },
-   "trophies": 626,
-   "builderBaseTrophies": 3020,
+   "trophies": 636,
+   "builderBaseTrophies": 3133,
    "clanRank": 4,
    "previousClanRank": 4,
    "donations": 53,
@@ -272,7 +272,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png"
     }
    },
-   "trophies": 85,
+   "trophies": 99,
    "builderBaseTrophies": 3082,
    "clanRank": 5,
    "previousClanRank": 5,
@@ -537,7 +537,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
     }
    },
-   "trophies": 181,
+   "trophies": 201,
    "builderBaseTrophies": 3331,
    "clanRank": 10,
    "previousClanRank": 10,
@@ -593,7 +593,7 @@
    "trophies": 111,
    "builderBaseTrophies": 2854,
    "clanRank": 11,
-   "previousClanRank": 11,
+   "previousClanRank": 12,
    "donations": 56,
    "donationsReceived": 0,
    "playerHouse": {
@@ -646,7 +646,7 @@
    "trophies": 100,
    "builderBaseTrophies": 3113,
    "clanRank": 12,
-   "previousClanRank": 12,
+   "previousClanRank": 11,
    "donations": 531,
    "donationsReceived": 59,
    "playerHouse": {
@@ -911,7 +911,7 @@
    "trophies": 40,
    "builderBaseTrophies": 3252,
    "clanRank": 17,
-   "previousClanRank": 18,
+   "previousClanRank": 17,
    "donations": 0,
    "donationsReceived": 0,
    "playerHouse": {
@@ -964,7 +964,7 @@
    "trophies": 0,
    "builderBaseTrophies": 3345,
    "clanRank": 18,
-   "previousClanRank": 17,
+   "previousClanRank": 18,
    "donations": 0,
    "donationsReceived": 0,
    "playerHouse": {
@@ -1792,7 +1792,7 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 4168,
+   "builderBaseTrophies": 4156,
    "clanRank": 34,
    "previousClanRank": 34,
    "donations": 220,
