@@ -1,5 +1,5 @@
 {
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 5,
  "attacksPerMember": 2,
  "battleModifier": "none",
@@ -15,9 +15,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png"
   },
   "clanLevel": 19,
-  "attacks": 0,
-  "stars": 0,
-  "destructionPercentage": 0.0,
+  "attacks": 3,
+  "stars": 6,
+  "destructionPercentage": 39.8,
   "members": [
    {
     "tag": "#L9PVP880Y",
@@ -31,6 +31,24 @@
     "name": "Mr. T",
     "townhallLevel": 19,
     "mapPosition": 3,
+    "attacks": [
+     {
+      "attackerTag": "#98VUCPJ9V",
+      "defenderTag": "#Y998JPJ02",
+      "stars": 2,
+      "destructionPercentage": 88,
+      "order": 4,
+      "duration": 130
+     },
+     {
+      "attackerTag": "#98VUCPJ9V",
+      "defenderTag": "#9JLUP0QUU",
+      "stars": 2,
+      "destructionPercentage": 50,
+      "order": 5,
+      "duration": 81
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -38,20 +56,46 @@
     "name": "Jay",
     "townhallLevel": 19,
     "mapPosition": 1,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#Y9LP0J0Q2",
+     "defenderTag": "#G22P88JVG",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 1,
+     "duration": 153
+    }
    },
    {
     "tag": "#P0LG9JRGL",
     "name": "TSCHASDIN",
     "townhallLevel": 19,
     "mapPosition": 2,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#Y9LP0J0Q2",
+     "defenderTag": "#P0LG9JRGL",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 2,
+     "duration": 109
+    }
    },
    {
     "tag": "#Q9PGY90L8",
     "name": "Louis",
     "townhallLevel": 18,
     "mapPosition": 5,
+    "attacks": [
+     {
+      "attackerTag": "#Q9PGY90L8",
+      "defenderTag": "#2PQJLLJPV",
+      "stars": 2,
+      "destructionPercentage": 61,
+      "order": 3,
+      "duration": 105
+     }
+    ],
     "opponentAttacks": 0
    }
   ]
@@ -65,9 +109,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/_mgxINqEqZt84OKlDO4Tu_mcZgjseQhIMufmjc5hrQY.png"
   },
   "clanLevel": 31,
-  "attacks": 0,
-  "stars": 0,
-  "destructionPercentage": 0.0,
+  "attacks": 2,
+  "stars": 6,
+  "destructionPercentage": 40.0,
   "members": [
    {
     "tag": "#Y0GCJJRUC",
@@ -81,6 +125,24 @@
     "name": "serg",
     "townhallLevel": 19,
     "mapPosition": 1,
+    "attacks": [
+     {
+      "attackerTag": "#Y9LP0J0Q2",
+      "defenderTag": "#G22P88JVG",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 1,
+      "duration": 153
+     },
+     {
+      "attackerTag": "#Y9LP0J0Q2",
+      "defenderTag": "#P0LG9JRGL",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 2,
+      "duration": 109
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -88,21 +150,45 @@
     "name": "СашкО",
     "townhallLevel": 18,
     "mapPosition": 5,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#Q9PGY90L8",
+     "defenderTag": "#2PQJLLJPV",
+     "stars": 2,
+     "destructionPercentage": 61,
+     "order": 3,
+     "duration": 105
+    }
    },
    {
     "tag": "#Y998JPJ02",
     "name": "TWIN",
     "townhallLevel": 19,
     "mapPosition": 3,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#98VUCPJ9V",
+     "defenderTag": "#Y998JPJ02",
+     "stars": 2,
+     "destructionPercentage": 88,
+     "order": 4,
+     "duration": 130
+    }
    },
    {
     "tag": "#9JLUP0QUU",
     "name": "Сергей71",
     "townhallLevel": 19,
     "mapPosition": 2,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#98VUCPJ9V",
+     "defenderTag": "#9JLUP0QUU",
+     "stars": 2,
+     "destructionPercentage": 50,
+     "order": 5,
+     "duration": 81
+    }
    }
   ]
  }

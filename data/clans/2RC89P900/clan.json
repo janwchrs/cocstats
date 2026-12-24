@@ -17,7 +17,7 @@
  },
  "clanLevel": 3,
  "clanPoints": 20750,
- "clanBuilderBasePoints": 18995,
+ "clanBuilderBasePoints": 19057,
  "clanCapitalPoints": 824,
  "capitalLeague": {
   "id": 85000004,
@@ -62,7 +62,7 @@
    "builderBaseTrophies": 4207,
    "clanRank": 1,
    "previousClanRank": 1,
-   "donations": 0,
+   "donations": 37,
    "donationsReceived": 0,
    "playerHouse": {
     "elements": [
@@ -302,6 +302,39 @@
    }
   },
   {
+   "tag": "#QGGQRVVP9",
+   "name": "Dark_Snowy",
+   "role": "admin",
+   "townHallLevel": 11,
+   "expLevel": 88,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000010,
+    "name": "Wizard League 10",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/3kJYaYpDwKF8AEkwRLkm-947_t2mAhpEQcZJYulPPIA.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/3kJYaYpDwKF8AEkwRLkm-947_t2mAhpEQcZJYulPPIA.png"
+    }
+   },
+   "trophies": 248,
+   "builderBaseTrophies": 912,
+   "clanRank": 6,
+   "previousClanRank": 6,
+   "donations": 78,
+   "donationsReceived": 65,
+   "builderBaseLeague": {
+    "id": 44000009,
+    "name": "Clay League I"
+   }
+  },
+  {
    "tag": "#LV28RJLPP",
    "name": "Werner",
    "role": "member",
@@ -324,8 +357,8 @@
     }
    },
    "trophies": 231,
-   "builderBaseTrophies": 2685,
-   "clanRank": 6,
+   "builderBaseTrophies": 2719,
+   "clanRank": 7,
    "previousClanRank": 7,
    "donations": 148,
    "donationsReceived": 266,
@@ -352,39 +385,6 @@
    "builderBaseLeague": {
     "id": 44000023,
     "name": "Iron League III"
-   }
-  },
-  {
-   "tag": "#QGGQRVVP9",
-   "name": "Dark_Snowy",
-   "role": "admin",
-   "townHallLevel": 11,
-   "expLevel": 88,
-   "league": {
-    "id": 29000000,
-    "name": "Unranked",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-    }
-   },
-   "leagueTier": {
-    "id": 105000010,
-    "name": "Wizard League 10",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leaguetiers/125/3kJYaYpDwKF8AEkwRLkm-947_t2mAhpEQcZJYulPPIA.png",
-     "large": "https://api-assets.clashofclans.com/leaguetiers/326/3kJYaYpDwKF8AEkwRLkm-947_t2mAhpEQcZJYulPPIA.png"
-    }
-   },
-   "trophies": 228,
-   "builderBaseTrophies": 912,
-   "clanRank": 7,
-   "previousClanRank": 6,
-   "donations": 78,
-   "donationsReceived": 65,
-   "builderBaseLeague": {
-    "id": 44000009,
-    "name": "Clay League I"
    }
   },
   {
@@ -463,7 +463,7 @@
     }
    },
    "trophies": 97,
-   "builderBaseTrophies": 2764,
+   "builderBaseTrophies": 2826,
    "clanRank": 9,
    "previousClanRank": 9,
    "donations": 204,
@@ -489,8 +489,8 @@
     ]
    },
    "builderBaseLeague": {
-    "id": 44000023,
-    "name": "Iron League III"
+    "id": 44000024,
+    "name": "Iron League II"
    }
   },
   {
@@ -520,7 +520,7 @@
    "clanRank": 10,
    "previousClanRank": 10,
    "donations": 11,
-   "donationsReceived": 201,
+   "donationsReceived": 238,
    "playerHouse": {
     "elements": [
      {
@@ -834,7 +834,7 @@
     }
    },
    "trophies": 259,
-   "builderBaseTrophies": 1584,
+   "builderBaseTrophies": 1640,
    "clanRank": 16,
    "previousClanRank": 16,
    "donations": 55,
@@ -860,8 +860,8 @@
     ]
    },
    "builderBaseLeague": {
-    "id": 44000015,
-    "name": "Copper League V"
+    "id": 44000016,
+    "name": "Copper League IV"
    }
   },
   {
@@ -1061,7 +1061,7 @@
    "name": "annE",
    "role": "member",
    "townHallLevel": 8,
-   "expLevel": 38,
+   "expLevel": 39,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1425,7 +1425,7 @@
    "name": "kühlschrank0333",
    "role": "member",
    "townHallLevel": 5,
-   "expLevel": 19,
+   "expLevel": 20,
    "league": {
     "id": 29000000,
     "name": "Unranked",

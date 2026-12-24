@@ -17,7 +17,7 @@
  },
  "clanLevel": 19,
  "clanPoints": 76500,
- "clanBuilderBasePoints": 33383,
+ "clanBuilderBasePoints": 33386,
  "clanCapitalPoints": 2448,
  "capitalLeague": {
   "id": 85000012,
@@ -59,12 +59,12 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
     }
    },
-   "trophies": 606,
+   "trophies": 656,
    "builderBaseTrophies": 3782,
    "clanRank": 1,
    "previousClanRank": 1,
    "donations": 1354,
-   "donationsReceived": 2418,
+   "donationsReceived": 2482,
    "playerHouse": {
     "elements": [
      {
@@ -435,7 +435,7 @@
    "builderBaseTrophies": 2906,
    "clanRank": 8,
    "previousClanRank": 8,
-   "donations": 34,
+   "donations": 98,
    "donationsReceived": 83,
    "playerHouse": {
     "elements": [
@@ -1792,11 +1792,11 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 4156,
+   "builderBaseTrophies": 4163,
    "clanRank": 34,
    "previousClanRank": 34,
-   "donations": 220,
-   "donationsReceived": 0,
+   "donations": 284,
+   "donationsReceived": 64,
    "playerHouse": {
     "elements": [
      {
