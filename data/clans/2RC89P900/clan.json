@@ -17,7 +17,7 @@
  },
  "clanLevel": 3,
  "clanPoints": 20650,
- "clanBuilderBasePoints": 19191,
+ "clanBuilderBasePoints": 19209,
  "clanCapitalPoints": 824,
  "capitalLeague": {
   "id": 85000004,
@@ -164,7 +164,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/yS8XBv_a_SNtCpcofsWMFaojRNwO504Py7HyDCBCjYU.png"
     }
    },
-   "trophies": 372,
+   "trophies": 384,
    "builderBaseTrophies": 3103,
    "clanRank": 3,
    "previousClanRank": 3,
@@ -357,7 +357,7 @@
     }
    },
    "trophies": 166,
-   "builderBaseTrophies": 2584,
+   "builderBaseTrophies": 2621,
    "clanRank": 7,
    "previousClanRank": 7,
    "donations": 148,
@@ -383,8 +383,8 @@
     ]
    },
    "builderBaseLeague": {
-    "id": 44000022,
-    "name": "Brass League I"
+    "id": 44000023,
+    "name": "Iron League III"
    }
   },
   {
