@@ -1,5 +1,38 @@
 [
  {
+  "result": "lose",
+  "endTime": "20261225T201130.000Z",
+  "teamSize": 5,
+  "attacksPerMember": 2,
+  "battleModifier": "none",
+  "clan": {
+   "tag": "#2YJQVPGLR",
+   "name": "Gesundheit",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png"
+   },
+   "clanLevel": 19,
+   "attacks": 7,
+   "stars": 10,
+   "destructionPercentage": 83.2,
+   "expEarned": 110
+  },
+  "opponent": {
+   "tag": "#V8JYY0QY",
+   "name": "мир волка",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/_mgxINqEqZt84OKlDO4Tu_mcZgjseQhIMufmjc5hrQY.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/_mgxINqEqZt84OKlDO4Tu_mcZgjseQhIMufmjc5hrQY.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/_mgxINqEqZt84OKlDO4Tu_mcZgjseQhIMufmjc5hrQY.png"
+   },
+   "clanLevel": 31,
+   "stars": 15,
+   "destructionPercentage": 100.0
+  }
+ },
+ {
   "result": "win",
   "endTime": "20261221T200217.000Z",
   "teamSize": 10,

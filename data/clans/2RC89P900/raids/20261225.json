@@ -2,20 +2,20 @@
  "state": "ongoing",
  "startTime": "20261225T070000.000Z",
  "endTime": "20261228T070000.000Z",
- "capitalTotalLoot": 68865,
- "raidsCompleted": 4,
- "totalAttacks": 57,
- "enemyDistrictsDestroyed": 18,
+ "capitalTotalLoot": 100086,
+ "raidsCompleted": 6,
+ "totalAttacks": 82,
+ "enemyDistrictsDestroyed": 26,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
   {
    "tag": "#C0J8QL0R",
    "name": "nuja",
-   "attacks": 3,
+   "attacks": 4,
    "attackLimit": 5,
    "bonusAttackLimit": 1,
-   "capitalResourcesLooted": 4034
+   "capitalResourcesLooted": 4944
   },
   {
    "tag": "#PYLVC9J8",
@@ -50,6 +50,14 @@
    "capitalResourcesLooted": 6337
   },
   {
+   "tag": "#QGGQRVVP9",
+   "name": "Dark_Snowy",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 7723
+  },
+  {
    "tag": "#RPLJ2VQ9J",
    "name": "Ambooos91",
    "attacks": 6,
@@ -74,6 +82,14 @@
    "capitalResourcesLooted": 7515
   },
   {
+   "tag": "#90CU9LC2Q",
+   "name": "Niklas_GER",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 6215
+  },
+  {
    "tag": "#RYJL80R00",
    "name": "Bömuslus",
    "attacks": 6,
@@ -88,6 +104,22 @@
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 5046
+  },
+  {
+   "tag": "#GUQ2UYRGY",
+   "name": "Milka",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 8390
+  },
+  {
+   "tag": "#R8PG8YVCV",
+   "name": "Niklas",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 7983
   }
  ],
  "attackLog": [
@@ -746,27 +778,87 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/X4NKYIwzWtpctGgSNOQ5LSuDOmGPEWs3jqMpmxlePNU.png"
     }
    },
-   "attackCount": 7,
+   "attackCount": 14,
    "districtCount": 4,
-   "districtsDestroyed": 2,
+   "districtsDestroyed": 4,
    "districts": [
     {
      "id": 70000000,
      "name": "Capital Peak",
      "districtHallLevel": 4,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 4774,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#R8PG8YVCV",
+        "name": "Niklas"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#R8PG8YVCV",
+        "name": "Niklas"
+       },
+       "destructionPercent": 64,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#R8PG8YVCV",
+        "name": "Niklas"
+       },
+       "destructionPercent": 48,
+       "stars": 0
+      },
+      {
+       "attacker": {
+        "tag": "#R8PG8YVCV",
+        "name": "Niklas"
+       },
+       "destructionPercent": 39,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000001,
      "name": "Barbarian Camp",
      "districtHallLevel": 2,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 4119,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#R8PG8YVCV",
+        "name": "Niklas"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#R8PG8YVCV",
+        "name": "Niklas"
+       },
+       "destructionPercent": 38,
+       "stars": 0
+      },
+      {
+       "attacker": {
+        "tag": "#C0J8QL0R",
+        "name": "nuja"
+       },
+       "destructionPercent": 28,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000002,
@@ -842,6 +934,268 @@
         "name": "Cadfael"
        },
        "destructionPercent": 60,
+       "stars": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#2G2JR9PP2",
+    "name": "Toke Gyi",
+    "level": 4,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/X4NKYIwzWtpctGgSNOQ5LSuDOmGPEWs3jqMpmxlePNU.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/X4NKYIwzWtpctGgSNOQ5LSuDOmGPEWs3jqMpmxlePNU.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/X4NKYIwzWtpctGgSNOQ5LSuDOmGPEWs3jqMpmxlePNU.png"
+    }
+   },
+   "attackCount": 12,
+   "districtCount": 4,
+   "districtsDestroyed": 4,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 4,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 5002,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#QGGQRVVP9",
+        "name": "Dark_Snowy"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#QGGQRVVP9",
+        "name": "Dark_Snowy"
+       },
+       "destructionPercent": 68,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#QGGQRVVP9",
+        "name": "Dark_Snowy"
+       },
+       "destructionPercent": 46,
+       "stars": 0
+      },
+      {
+       "attacker": {
+        "tag": "#QGGQRVVP9",
+        "name": "Dark_Snowy"
+       },
+       "destructionPercent": 22,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 4246,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#QGGQRVVP9",
+        "name": "Dark_Snowy"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#QGGQRVVP9",
+        "name": "Dark_Snowy"
+       },
+       "destructionPercent": 96,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#GUQ2UYRGY",
+        "name": "Milka"
+       },
+       "destructionPercent": 50,
+       "stars": 1
+      }
+     ]
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 3794,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#GUQ2UYRGY",
+        "name": "Milka"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#GUQ2UYRGY",
+        "name": "Milka"
+       },
+       "destructionPercent": 69,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#GUQ2UYRGY",
+        "name": "Milka"
+       },
+       "destructionPercent": 41,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000003,
+     "name": "Balloon Lagoon",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 3071,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#GUQ2UYRGY",
+        "name": "Milka"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#GUQ2UYRGY",
+        "name": "Milka"
+       },
+       "destructionPercent": 81,
+       "stars": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#2QV0RUPPG",
+    "name": "Hog Traders",
+    "level": 4,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/H6oMVCKUKzhsjrkQFD14enl9xQmEuw1TlBtk5R5K82c.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/H6oMVCKUKzhsjrkQFD14enl9xQmEuw1TlBtk5R5K82c.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/H6oMVCKUKzhsjrkQFD14enl9xQmEuw1TlBtk5R5K82c.png"
+    }
+   },
+   "attackCount": 6,
+   "districtCount": 4,
+   "districtsDestroyed": 2,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 4,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 2,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 3691,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#90CU9LC2Q",
+        "name": "Niklas_GER"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#90CU9LC2Q",
+        "name": "Niklas_GER"
+       },
+       "destructionPercent": 76,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#90CU9LC2Q",
+        "name": "Niklas_GER"
+       },
+       "destructionPercent": 54,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#90CU9LC2Q",
+        "name": "Niklas_GER"
+       },
+       "destructionPercent": 40,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000003,
+     "name": "Balloon Lagoon",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 2524,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#90CU9LC2Q",
+        "name": "Niklas_GER"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#90CU9LC2Q",
+        "name": "Niklas_GER"
+       },
+       "destructionPercent": 71,
        "stars": 2
       }
      ]

@@ -1,5 +1,5 @@
 {
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 5,
  "attacksPerMember": 2,
  "battleModifier": "none",
@@ -100,7 +100,7 @@
       "duration": 151
      }
     ],
-    "opponentAttacks": 2,
+    "opponentAttacks": 4,
     "bestOpponentAttack": {
      "attackerTag": "#Y9LP0J0Q2",
      "defenderTag": "#G22P88JVG",
@@ -125,7 +125,7 @@
       "duration": 180
      }
     ],
-    "opponentAttacks": 1,
+    "opponentAttacks": 3,
     "bestOpponentAttack": {
      "attackerTag": "#Y9LP0J0Q2",
      "defenderTag": "#P0LG9JRGL",
@@ -171,7 +171,7 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/_mgxINqEqZt84OKlDO4Tu_mcZgjseQhIMufmjc5hrQY.png"
   },
   "clanLevel": 31,
-  "attacks": 6,
+  "attacks": 10,
   "stars": 15,
   "destructionPercentage": 100.0,
   "members": [
@@ -180,6 +180,24 @@
     "name": "серёга",
     "townhallLevel": 18,
     "mapPosition": 4,
+    "attacks": [
+     {
+      "attackerTag": "#Y0GCJJRUC",
+      "defenderTag": "#G22P88JVG",
+      "stars": 2,
+      "destructionPercentage": 91,
+      "order": 14,
+      "duration": 159
+     },
+     {
+      "attackerTag": "#Y0GCJJRUC",
+      "defenderTag": "#P0LG9JRGL",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 15,
+      "duration": 148
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#L9PVP880Y",
@@ -228,6 +246,24 @@
     "name": "СашкО",
     "townhallLevel": 18,
     "mapPosition": 5,
+    "attacks": [
+     {
+      "attackerTag": "#2PQJLLJPV",
+      "defenderTag": "#G22P88JVG",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 16,
+      "duration": 162
+     },
+     {
+      "attackerTag": "#2PQJLLJPV",
+      "defenderTag": "#P0LG9JRGL",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 17,
+      "duration": 131
+     }
+    ],
     "opponentAttacks": 2,
     "bestOpponentAttack": {
      "attackerTag": "#L9PVP880Y",

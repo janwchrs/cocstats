@@ -17,7 +17,7 @@
  },
  "clanLevel": 3,
  "clanPoints": 20750,
- "clanBuilderBasePoints": 19080,
+ "clanBuilderBasePoints": 19120,
  "clanCapitalPoints": 824,
  "capitalLeague": {
   "id": 85000004,
@@ -271,7 +271,7 @@
     }
    },
    "trophies": 437,
-   "builderBaseTrophies": 2341,
+   "builderBaseTrophies": 2370,
    "clanRank": 5,
    "previousClanRank": 5,
    "donations": 203,
@@ -302,6 +302,59 @@
    }
   },
   {
+   "tag": "#RPVY9RCRV",
+   "name": "Rootstar",
+   "role": "coLeader",
+   "townHallLevel": 12,
+   "expLevel": 87,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000010,
+    "name": "Wizard League 10",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/3kJYaYpDwKF8AEkwRLkm-947_t2mAhpEQcZJYulPPIA.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/3kJYaYpDwKF8AEkwRLkm-947_t2mAhpEQcZJYulPPIA.png"
+    }
+   },
+   "trophies": 291,
+   "builderBaseTrophies": 1971,
+   "clanRank": 6,
+   "previousClanRank": 8,
+   "donations": 158,
+   "donationsReceived": 322,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000001
+     },
+     {
+      "type": "walls",
+      "id": 82000049
+     },
+     {
+      "type": "roof",
+      "id": 82000017
+     },
+     {
+      "type": "decoration",
+      "id": 82000062
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000019,
+    "name": "Copper League I"
+   }
+  },
+  {
    "tag": "#QGGQRVVP9",
    "name": "Dark_Snowy",
    "role": "admin",
@@ -325,7 +378,7 @@
    },
    "trophies": 248,
    "builderBaseTrophies": 912,
-   "clanRank": 6,
+   "clanRank": 7,
    "previousClanRank": 6,
    "donations": 78,
    "donationsReceived": 65,
@@ -357,8 +410,8 @@
     }
    },
    "trophies": 231,
-   "builderBaseTrophies": 2719,
-   "clanRank": 7,
+   "builderBaseTrophies": 2753,
+   "clanRank": 8,
    "previousClanRank": 7,
    "donations": 148,
    "donationsReceived": 266,
@@ -388,59 +441,6 @@
    }
   },
   {
-   "tag": "#RPVY9RCRV",
-   "name": "Rootstar",
-   "role": "coLeader",
-   "townHallLevel": 11,
-   "expLevel": 87,
-   "league": {
-    "id": 29000000,
-    "name": "Unranked",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-    }
-   },
-   "leagueTier": {
-    "id": 105000010,
-    "name": "Wizard League 10",
-    "iconUrls": {
-     "small": "https://api-assets.clashofclans.com/leaguetiers/125/3kJYaYpDwKF8AEkwRLkm-947_t2mAhpEQcZJYulPPIA.png",
-     "large": "https://api-assets.clashofclans.com/leaguetiers/326/3kJYaYpDwKF8AEkwRLkm-947_t2mAhpEQcZJYulPPIA.png"
-    }
-   },
-   "trophies": 16,
-   "builderBaseTrophies": 1971,
-   "clanRank": 8,
-   "previousClanRank": 8,
-   "donations": 158,
-   "donationsReceived": 322,
-   "playerHouse": {
-    "elements": [
-     {
-      "type": "ground",
-      "id": 82000001
-     },
-     {
-      "type": "walls",
-      "id": 82000049
-     },
-     {
-      "type": "roof",
-      "id": 82000017
-     },
-     {
-      "type": "decoration",
-      "id": 82000062
-     }
-    ]
-   },
-   "builderBaseLeague": {
-    "id": 44000019,
-    "name": "Copper League I"
-   }
-  },
-  {
    "tag": "#C0J8QL0R",
    "name": "nuja",
    "role": "member",
@@ -463,7 +463,7 @@
     }
    },
    "trophies": 114,
-   "builderBaseTrophies": 2763,
+   "builderBaseTrophies": 2774,
    "clanRank": 9,
    "previousClanRank": 9,
    "donations": 204,
@@ -780,7 +780,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/7Alm6gwA1lYoRn5m8vrXAfbTKIK2fFU7OxfYhYwWJYM.png"
     }
    },
-   "trophies": 49,
+   "trophies": 150,
    "builderBaseTrophies": 1917,
    "clanRank": 15,
    "previousClanRank": 15,
@@ -816,7 +816,7 @@
    "name": "AlKi",
    "role": "member",
    "townHallLevel": 10,
-   "expLevel": 64,
+   "expLevel": 66,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1026,7 +1026,7 @@
     }
    },
    "trophies": 238,
-   "builderBaseTrophies": 1008,
+   "builderBaseTrophies": 1017,
    "clanRank": 20,
    "previousClanRank": 20,
    "donations": 21,
@@ -1425,7 +1425,7 @@
    "name": "kühlschrank0333",
    "role": "member",
    "townHallLevel": 5,
-   "expLevel": 20,
+   "expLevel": 21,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1890,7 +1890,7 @@
      },
      {
       "type": "roof",
-      "id": 82000011
+      "id": 82000010
      },
      {
       "type": "decoration",
@@ -1949,7 +1949,7 @@
    {
     "id": 70000002,
     "name": "Wizard Valley",
-    "districtHallLevel": 1
+    "districtHallLevel": 2
    },
    {
     "id": 70000003,
