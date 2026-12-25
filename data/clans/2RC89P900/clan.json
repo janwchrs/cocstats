@@ -17,7 +17,7 @@
  },
  "clanLevel": 3,
  "clanPoints": 20750,
- "clanBuilderBasePoints": 19061,
+ "clanBuilderBasePoints": 19080,
  "clanCapitalPoints": 824,
  "capitalLeague": {
   "id": 85000004,
@@ -164,7 +164,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/yS8XBv_a_SNtCpcofsWMFaojRNwO504Py7HyDCBCjYU.png"
     }
    },
-   "trophies": 384,
+   "trophies": 392,
    "builderBaseTrophies": 3103,
    "clanRank": 3,
    "previousClanRank": 3,
@@ -306,7 +306,7 @@
    "name": "Dark_Snowy",
    "role": "admin",
    "townHallLevel": 11,
-   "expLevel": 88,
+   "expLevel": 89,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -374,11 +374,11 @@
      },
      {
       "type": "roof",
-      "id": 82000014
+      "id": 82000015
      },
      {
       "type": "decoration",
-      "id": 82000061
+      "id": 82000062
      }
     ]
    },
@@ -657,7 +657,7 @@
    "name": "Kyra",
    "role": "admin",
    "townHallLevel": 11,
-   "expLevel": 82,
+   "expLevel": 83,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -675,7 +675,7 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 1610,
+   "builderBaseTrophies": 1659,
    "clanRank": 13,
    "previousClanRank": 13,
    "donations": 0,
@@ -869,7 +869,7 @@
    "name": "Milka",
    "role": "member",
    "townHallLevel": 9,
-   "expLevel": 42,
+   "expLevel": 43,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -920,7 +920,7 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 748,
+   "builderBaseTrophies": 780,
    "clanRank": 18,
    "previousClanRank": 18,
    "donations": 36,
@@ -1026,7 +1026,7 @@
     }
    },
    "trophies": 238,
-   "builderBaseTrophies": 946,
+   "builderBaseTrophies": 1008,
    "clanRank": 20,
    "previousClanRank": 20,
    "donations": 21,
@@ -1052,8 +1052,8 @@
     ]
    },
    "builderBaseLeague": {
-    "id": 44000009,
-    "name": "Clay League I"
+    "id": 44000010,
+    "name": "Stone League V"
    }
   },
   {
@@ -1167,7 +1167,7 @@
    "name": "Cadfael",
    "role": "member",
    "townHallLevel": 7,
-   "expLevel": 37,
+   "expLevel": 38,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1187,7 +1187,7 @@
    "trophies": 26,
    "builderBaseTrophies": 1282,
    "clanRank": 23,
-   "previousClanRank": 24,
+   "previousClanRank": 23,
    "donations": 86,
    "donationsReceived": 45,
    "builderBaseLeague": {
@@ -1220,7 +1220,7 @@
    "trophies": 24,
    "builderBaseTrophies": 787,
    "clanRank": 24,
-   "previousClanRank": 23,
+   "previousClanRank": 24,
    "donations": 6,
    "donationsReceived": 55,
    "playerHouse": {
@@ -1271,7 +1271,7 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 1055,
+   "builderBaseTrophies": 1022,
    "clanRank": 25,
    "previousClanRank": 25,
    "donations": 41,
@@ -1855,7 +1855,7 @@
    "name": "Niklas",
    "role": "member",
    "townHallLevel": 6,
-   "expLevel": 26,
+   "expLevel": 27,
    "league": {
     "id": 29000000,
     "name": "Unranked",

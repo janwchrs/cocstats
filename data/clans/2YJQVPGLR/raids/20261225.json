@@ -3,7 +3,7 @@
  "startTime": "20261225T070000.000Z",
  "endTime": "20261228T070000.000Z",
  "capitalTotalLoot": 0,
- "raidsCompleted": 0,
+ "raidsCompleted": 1,
  "totalAttacks": 0,
  "enemyDistrictsDestroyed": 0,
  "offensiveReward": 0,
@@ -22,37 +22,105 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/SLY2EHnhoaB2f54ElfiYcNpW2PvU5BbduKFrUXt4AVI.png"
     }
    },
-   "attackCount": 12,
+   "attackCount": 26,
    "districtCount": 9,
-   "districtsDestroyed": 3,
+   "districtsDestroyed": 9,
    "districts": [
     {
      "id": 70000000,
      "name": "Capital Peak",
      "districtHallLevel": 10,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 13679,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#R0GPYP92Y",
+        "name": "محمد"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#8YY20VYR9",
+        "name": "assassino"
+       },
+       "destructionPercent": 85,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#8YY20VYR9",
+        "name": "assassino"
+       },
+       "destructionPercent": 70,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#8YY20VYR9",
+        "name": "assassino"
+       },
+       "destructionPercent": 52,
+       "stars": 1
+      }
+     ]
     },
     {
      "id": 70000001,
      "name": "Barbarian Camp",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11670,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#2GUGYU0LG",
+        "name": "Emanuele"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#2GUGYU0LG",
+        "name": "Emanuele"
+       },
+       "destructionPercent": 70,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#2GUGYU0LG",
+        "name": "Emanuele"
+       },
+       "destructionPercent": 45,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000002,
      "name": "Wizard Valley",
      "districtHallLevel": 5,
-     "destructionPercent": 91,
-     "stars": 2,
-     "attackCount": 2,
-     "totalLooted": 8775,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 10703,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#LPQJCJCYP",
+        "name": "psychodark"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
       {
        "attacker": {
         "tag": "#L2GL99JY8",
@@ -75,11 +143,19 @@
      "id": 70000003,
      "name": "Balloon Lagoon",
      "districtHallLevel": 5,
-     "destructionPercent": 99,
-     "stars": 2,
-     "attackCount": 2,
-     "totalLooted": 10560,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11485,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#2GUGYU0LG",
+        "name": "Emanuele"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
       {
        "attacker": {
         "tag": "#88P82YJ8",
@@ -102,19 +178,63 @@
      "id": 70000004,
      "name": "Builder's Workshop",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 11140,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#2GUGYU0LG",
+        "name": "Emanuele"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#2GUGYU0LG",
+        "name": "Emanuele"
+       },
+       "destructionPercent": 52,
+       "stars": 1
+      }
+     ]
     },
     {
      "id": 70000005,
      "name": "Dragon Cliffs",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11825,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#8YY20VYR9",
+        "name": "assassino"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#8YY20VYR9",
+        "name": "assassino"
+       },
+       "destructionPercent": 96,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#8YY20VYR9",
+        "name": "assassino"
+       },
+       "destructionPercent": 60,
+       "stars": 2
+      }
+     ]
     },
     {
      "id": 70000006,

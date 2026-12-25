@@ -15,9 +15,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png"
   },
   "clanLevel": 19,
-  "attacks": 6,
+  "attacks": 7,
   "stars": 10,
-  "destructionPercentage": 76.8,
+  "destructionPercentage": 83.2,
   "members": [
    {
     "tag": "#L9PVP880Y",
@@ -100,7 +100,7 @@
       "duration": 151
      }
     ],
-    "opponentAttacks": 1,
+    "opponentAttacks": 2,
     "bestOpponentAttack": {
      "attackerTag": "#Y9LP0J0Q2",
      "defenderTag": "#G22P88JVG",
@@ -115,6 +115,16 @@
     "name": "TSCHASDIN",
     "townhallLevel": 19,
     "mapPosition": 2,
+    "attacks": [
+     {
+      "attackerTag": "#P0LG9JRGL",
+      "defenderTag": "#9JLUP0QUU",
+      "stars": 2,
+      "destructionPercentage": 82,
+      "order": 12,
+      "duration": 180
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#Y9LP0J0Q2",
@@ -161,7 +171,7 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/_mgxINqEqZt84OKlDO4Tu_mcZgjseQhIMufmjc5hrQY.png"
   },
   "clanLevel": 31,
-  "attacks": 5,
+  "attacks": 6,
   "stars": 15,
   "destructionPercentage": 100.0,
   "members": [
@@ -274,16 +284,24 @@
       "destructionPercentage": 100,
       "order": 7,
       "duration": 118
+     },
+     {
+      "attackerTag": "#9JLUP0QUU",
+      "defenderTag": "#G22P88JVG",
+      "stars": 2,
+      "destructionPercentage": 81,
+      "order": 13,
+      "duration": 179
      }
     ],
-    "opponentAttacks": 1,
+    "opponentAttacks": 2,
     "bestOpponentAttack": {
-     "attackerTag": "#98VUCPJ9V",
+     "attackerTag": "#P0LG9JRGL",
      "defenderTag": "#9JLUP0QUU",
      "stars": 2,
-     "destructionPercentage": 50,
-     "order": 5,
-     "duration": 81
+     "destructionPercentage": 82,
+     "order": 12,
+     "duration": 180
     }
    }
   ]

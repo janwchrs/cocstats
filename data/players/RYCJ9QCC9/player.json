@@ -73,10 +73,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 2,
-   "value": 350,
+   "value": 353,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 350",
+   "completionInfo": "Total obstacles removed: 353",
    "village": "home"
   },
   {
@@ -361,10 +361,10 @@
   {
    "name": "Well Seasoned",
    "stars": 1,
-   "value": 14740,
+   "value": 14840,
    "target": 15000,
    "info": "Earn 15000 points in Season Challenges",
-   "completionInfo": "Total Season Challenges points: 14740",
+   "completionInfo": "Total Season Challenges points: 14840",
    "village": "home"
   },
   {
@@ -827,7 +827,7 @@
  "heroes": [
   {
    "name": "Barbarian King",
-   "level": 23,
+   "level": 24,
    "maxLevel": 115,
    "equipment": [
     {
