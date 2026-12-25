@@ -1,0 +1,219 @@
+{
+ "state": "ongoing",
+ "startTime": "20261225T070000.000Z",
+ "endTime": "20261228T070000.000Z",
+ "capitalTotalLoot": 0,
+ "raidsCompleted": 0,
+ "totalAttacks": 0,
+ "enemyDistrictsDestroyed": 0,
+ "offensiveReward": 0,
+ "defensiveReward": 0,
+ "members": [],
+ "attackLog": [],
+ "defenseLog": [
+  {
+   "attacker": {
+    "tag": "#2RUC8RVJ8",
+    "name": "Nome clan:",
+    "level": 15,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/SLY2EHnhoaB2f54ElfiYcNpW2PvU5BbduKFrUXt4AVI.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/SLY2EHnhoaB2f54ElfiYcNpW2PvU5BbduKFrUXt4AVI.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/SLY2EHnhoaB2f54ElfiYcNpW2PvU5BbduKFrUXt4AVI.png"
+    }
+   },
+   "attackCount": 12,
+   "districtCount": 9,
+   "districtsDestroyed": 3,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 10,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 5,
+     "destructionPercent": 91,
+     "stars": 2,
+     "attackCount": 2,
+     "totalLooted": 8775,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#L2GL99JY8",
+        "name": "DIO GOBLIN"
+       },
+       "destructionPercent": 91,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#L2GL99JY8",
+        "name": "DIO GOBLIN"
+       },
+       "destructionPercent": 56,
+       "stars": 2
+      }
+     ]
+    },
+    {
+     "id": 70000003,
+     "name": "Balloon Lagoon",
+     "districtHallLevel": 5,
+     "destructionPercent": 99,
+     "stars": 2,
+     "attackCount": 2,
+     "totalLooted": 10560,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#88P82YJ8",
+        "name": "ROMAN EMPIRE"
+       },
+       "destructionPercent": 99,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#88P82YJ8",
+        "name": "ROMAN EMPIRE"
+       },
+       "destructionPercent": 50,
+       "stars": 1
+      }
+     ]
+    },
+    {
+     "id": 70000004,
+     "name": "Builder's Workshop",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000005,
+     "name": "Dragon Cliffs",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000006,
+     "name": "Golem Quarry",
+     "districtHallLevel": 5,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11343,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#L2GL99JY8",
+        "name": "DIO GOBLIN"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#L2GL99JY8",
+        "name": "DIO GOBLIN"
+       },
+       "destructionPercent": 90,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#L2GL99JY8",
+        "name": "DIO GOBLIN"
+       },
+       "destructionPercent": 55,
+       "stars": 2
+      }
+     ]
+    },
+    {
+     "id": 70000007,
+     "name": "Skeleton Park",
+     "districtHallLevel": 4,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11782,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#88P82YJ8",
+        "name": "ROMAN EMPIRE"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#88P82YJ8",
+        "name": "ROMAN EMPIRE"
+       },
+       "destructionPercent": 85,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#88P82YJ8",
+        "name": "ROMAN EMPIRE"
+       },
+       "destructionPercent": 40,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000008,
+     "name": "Goblin Mines",
+     "districtHallLevel": 4,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 11368,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#88P82YJ8",
+        "name": "ROMAN EMPIRE"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#L2GL99JY8",
+        "name": "DIO GOBLIN"
+       },
+       "destructionPercent": 51,
+       "stars": 1
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

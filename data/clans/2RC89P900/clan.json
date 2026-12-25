@@ -17,7 +17,7 @@
  },
  "clanLevel": 3,
  "clanPoints": 20750,
- "clanBuilderBasePoints": 19064,
+ "clanBuilderBasePoints": 19061,
  "clanCapitalPoints": 824,
  "capitalLeague": {
   "id": 85000004,
@@ -165,7 +165,7 @@
     }
    },
    "trophies": 384,
-   "builderBaseTrophies": 3119,
+   "builderBaseTrophies": 3103,
    "clanRank": 3,
    "previousClanRank": 3,
    "donations": 1310,
@@ -217,7 +217,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/3mEMvpajLceJ3EKu7u_JIh_cOEsT7wyh701zum9hqCY.png"
     }
    },
-   "trophies": 369,
+   "trophies": 409,
    "builderBaseTrophies": 3089,
    "clanRank": 4,
    "previousClanRank": 4,
@@ -339,7 +339,7 @@
    "name": "Werner",
    "role": "member",
    "townHallLevel": 11,
-   "expLevel": 103,
+   "expLevel": 104,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -463,7 +463,7 @@
     }
    },
    "trophies": 114,
-   "builderBaseTrophies": 2826,
+   "builderBaseTrophies": 2763,
    "clanRank": 9,
    "previousClanRank": 9,
    "donations": 204,
@@ -489,8 +489,8 @@
     ]
    },
    "builderBaseLeague": {
-    "id": 44000024,
-    "name": "Iron League II"
+    "id": 44000023,
+    "name": "Iron League III"
    }
   },
   {
@@ -816,7 +816,7 @@
    "name": "AlKi",
    "role": "member",
    "townHallLevel": 10,
-   "expLevel": 61,
+   "expLevel": 64,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -834,7 +834,7 @@
     }
    },
    "trophies": 259,
-   "builderBaseTrophies": 1640,
+   "builderBaseTrophies": 1766,
    "clanRank": 16,
    "previousClanRank": 16,
    "donations": 55,
@@ -860,8 +860,8 @@
     ]
    },
    "builderBaseLeague": {
-    "id": 44000016,
-    "name": "Copper League IV"
+    "id": 44000017,
+    "name": "Copper League III"
    }
   },
   {
@@ -902,7 +902,7 @@
    "name": "Ambooos91",
    "role": "admin",
    "townHallLevel": 9,
-   "expLevel": 49,
+   "expLevel": 50,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1008,7 +1008,7 @@
    "name": "Gene",
    "role": "member",
    "townHallLevel": 7,
-   "expLevel": 37,
+   "expLevel": 38,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1185,7 +1185,7 @@
     }
    },
    "trophies": 26,
-   "builderBaseTrophies": 1257,
+   "builderBaseTrophies": 1282,
    "clanRank": 23,
    "previousClanRank": 24,
    "donations": 86,

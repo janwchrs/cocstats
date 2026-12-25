@@ -15,16 +15,42 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png"
   },
   "clanLevel": 19,
-  "attacks": 4,
-  "stars": 8,
-  "destructionPercentage": 58.6,
+  "attacks": 6,
+  "stars": 10,
+  "destructionPercentage": 76.8,
   "members": [
    {
     "tag": "#L9PVP880Y",
     "name": "Nemo",
     "townhallLevel": 18,
     "mapPosition": 4,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#L9PVP880Y",
+      "defenderTag": "#Y0GCJJRUC",
+      "stars": 2,
+      "destructionPercentage": 70,
+      "order": 10,
+      "duration": 99
+     },
+     {
+      "attackerTag": "#L9PVP880Y",
+      "defenderTag": "#2PQJLLJPV",
+      "stars": 2,
+      "destructionPercentage": 82,
+      "order": 11,
+      "duration": 125
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#Y998JPJ02",
+     "defenderTag": "#L9PVP880Y",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 8,
+     "duration": 129
+    }
    },
    {
     "tag": "#98VUCPJ9V",
@@ -49,7 +75,15 @@
       "duration": 81
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#9JLUP0QUU",
+     "defenderTag": "#98VUCPJ9V",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 7,
+     "duration": 118
+    }
    },
    {
     "tag": "#G22P88JVG",
@@ -106,7 +140,15 @@
       "duration": 105
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#Y998JPJ02",
+     "defenderTag": "#Q9PGY90L8",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 9,
+     "duration": 155
+    }
    }
   ]
  },
@@ -119,16 +161,24 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/_mgxINqEqZt84OKlDO4Tu_mcZgjseQhIMufmjc5hrQY.png"
   },
   "clanLevel": 31,
-  "attacks": 2,
-  "stars": 6,
-  "destructionPercentage": 40.0,
+  "attacks": 5,
+  "stars": 15,
+  "destructionPercentage": 100.0,
   "members": [
    {
     "tag": "#Y0GCJJRUC",
     "name": "серёга",
     "townhallLevel": 18,
     "mapPosition": 4,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#L9PVP880Y",
+     "defenderTag": "#Y0GCJJRUC",
+     "stars": 2,
+     "destructionPercentage": 70,
+     "order": 10,
+     "duration": 99
+    }
    },
    {
     "tag": "#Y9LP0J0Q2",
@@ -168,14 +218,14 @@
     "name": "СашкО",
     "townhallLevel": 18,
     "mapPosition": 5,
-    "opponentAttacks": 1,
+    "opponentAttacks": 2,
     "bestOpponentAttack": {
-     "attackerTag": "#Q9PGY90L8",
+     "attackerTag": "#L9PVP880Y",
      "defenderTag": "#2PQJLLJPV",
      "stars": 2,
-     "destructionPercentage": 61,
-     "order": 3,
-     "duration": 105
+     "destructionPercentage": 82,
+     "order": 11,
+     "duration": 125
     }
    },
    {
@@ -183,6 +233,24 @@
     "name": "TWIN",
     "townhallLevel": 19,
     "mapPosition": 3,
+    "attacks": [
+     {
+      "attackerTag": "#Y998JPJ02",
+      "defenderTag": "#L9PVP880Y",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 8,
+      "duration": 129
+     },
+     {
+      "attackerTag": "#Y998JPJ02",
+      "defenderTag": "#Q9PGY90L8",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 9,
+      "duration": 155
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#98VUCPJ9V",
@@ -198,6 +266,16 @@
     "name": "Сергей71",
     "townhallLevel": 19,
     "mapPosition": 2,
+    "attacks": [
+     {
+      "attackerTag": "#9JLUP0QUU",
+      "defenderTag": "#98VUCPJ9V",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 7,
+      "duration": 118
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#98VUCPJ9V",

@@ -8,136 +8,6 @@
  "enemyDistrictsDestroyed": 26,
  "offensiveReward": 65,
  "defensiveReward": 0,
- "members": [
-  {
-   "tag": "#C0J8QL0R",
-   "name": "nuja",
-   "attacks": 6,
-   "attackLimit": 5,
-   "bonusAttackLimit": 1,
-   "capitalResourcesLooted": 8612
-  },
-  {
-   "tag": "#CYRJUYL8",
-   "name": "Deal With It",
-   "attacks": 6,
-   "attackLimit": 5,
-   "bonusAttackLimit": 1,
-   "capitalResourcesLooted": 5901
-  },
-  {
-   "tag": "#PYLVC9J8",
-   "name": "Marco",
-   "attacks": 6,
-   "attackLimit": 5,
-   "bonusAttackLimit": 1,
-   "capitalResourcesLooted": 7225
-  },
-  {
-   "tag": "#LV28RJLPP",
-   "name": "Werner",
-   "attacks": 6,
-   "attackLimit": 5,
-   "bonusAttackLimit": 1,
-   "capitalResourcesLooted": 6583
-  },
-  {
-   "tag": "#R9U2Y0YJC",
-   "name": "Cadfael",
-   "attacks": 6,
-   "attackLimit": 5,
-   "bonusAttackLimit": 1,
-   "capitalResourcesLooted": 7195
-  },
-  {
-   "tag": "#L0YYCPLQ8",
-   "name": "HOMEFRONT",
-   "attacks": 6,
-   "attackLimit": 5,
-   "bonusAttackLimit": 1,
-   "capitalResourcesLooted": 10106
-  },
-  {
-   "tag": "#R9URU0V2J",
-   "name": "guizo",
-   "attacks": 5,
-   "attackLimit": 5,
-   "bonusAttackLimit": 0,
-   "capitalResourcesLooted": 2775
-  },
-  {
-   "tag": "#R9URP9VG8",
-   "name": "Gene",
-   "attacks": 6,
-   "attackLimit": 5,
-   "bonusAttackLimit": 1,
-   "capitalResourcesLooted": 5247
-  },
-  {
-   "tag": "#QGGQRVVP9",
-   "name": "Dark_Snowy",
-   "attacks": 6,
-   "attackLimit": 5,
-   "bonusAttackLimit": 1,
-   "capitalResourcesLooted": 6868
-  },
-  {
-   "tag": "#RPLJ2VQ9J",
-   "name": "Ambooos91",
-   "attacks": 6,
-   "attackLimit": 5,
-   "bonusAttackLimit": 1,
-   "capitalResourcesLooted": 9160
-  },
-  {
-   "tag": "#RLYUUR8VQ",
-   "name": "AlKi",
-   "attacks": 6,
-   "attackLimit": 5,
-   "bonusAttackLimit": 1,
-   "capitalResourcesLooted": 7176
-  },
-  {
-   "tag": "#RPVY9RCRV",
-   "name": "Rootstar",
-   "attacks": 6,
-   "attackLimit": 5,
-   "bonusAttackLimit": 1,
-   "capitalResourcesLooted": 3177
-  },
-  {
-   "tag": "#90CU9LC2Q",
-   "name": "Niklas_GER",
-   "attacks": 6,
-   "attackLimit": 5,
-   "bonusAttackLimit": 1,
-   "capitalResourcesLooted": 9488
-  },
-  {
-   "tag": "#RYCJ9QCC9",
-   "name": "DonJaw",
-   "attacks": 6,
-   "attackLimit": 5,
-   "bonusAttackLimit": 1,
-   "capitalResourcesLooted": 6970
-  },
-  {
-   "tag": "#GUQ2UYRGY",
-   "name": "Milka",
-   "attacks": 6,
-   "attackLimit": 5,
-   "bonusAttackLimit": 1,
-   "capitalResourcesLooted": 8217
-  },
-  {
-   "tag": "#R8PG8YVCV",
-   "name": "Niklas",
-   "attacks": 6,
-   "attackLimit": 5,
-   "bonusAttackLimit": 1,
-   "capitalResourcesLooted": 5605
-  }
- ],
  "attackLog": [
   {
    "defender": {
@@ -161,57 +31,7 @@
      "destructionPercent": 100,
      "stars": 3,
      "attackCount": 6,
-     "totalLooted": 4507,
-     "attacks": [
-      {
-       "attacker": {
-        "tag": "#GUQ2UYRGY",
-        "name": "Milka"
-       },
-       "destructionPercent": 100,
-       "stars": 3
-      },
-      {
-       "attacker": {
-        "tag": "#R9URU0V2J",
-        "name": "guizo"
-       },
-       "destructionPercent": 82,
-       "stars": 1
-      },
-      {
-       "attacker": {
-        "tag": "#R9URU0V2J",
-        "name": "guizo"
-       },
-       "destructionPercent": 82,
-       "stars": 1
-      },
-      {
-       "attacker": {
-        "tag": "#GUQ2UYRGY",
-        "name": "Milka"
-       },
-       "destructionPercent": 75,
-       "stars": 1
-      },
-      {
-       "attacker": {
-        "tag": "#R9URU0V2J",
-        "name": "guizo"
-       },
-       "destructionPercent": 54,
-       "stars": 1
-      },
-      {
-       "attacker": {
-        "tag": "#R9URU0V2J",
-        "name": "guizo"
-       },
-       "destructionPercent": 47,
-       "stars": 0
-      }
-     ]
+     "totalLooted": 4507
     },
     {
      "id": 70000001,
@@ -220,41 +40,7 @@
      "destructionPercent": 100,
      "stars": 3,
      "attackCount": 4,
-     "totalLooted": 4357,
-     "attacks": [
-      {
-       "attacker": {
-        "tag": "#LV28RJLPP",
-        "name": "Werner"
-       },
-       "destructionPercent": 100,
-       "stars": 3
-      },
-      {
-       "attacker": {
-        "tag": "#LV28RJLPP",
-        "name": "Werner"
-       },
-       "destructionPercent": 88,
-       "stars": 2
-      },
-      {
-       "attacker": {
-        "tag": "#LV28RJLPP",
-        "name": "Werner"
-       },
-       "destructionPercent": 53,
-       "stars": 1
-      },
-      {
-       "attacker": {
-        "tag": "#LV28RJLPP",
-        "name": "Werner"
-       },
-       "destructionPercent": 28,
-       "stars": 0
-      }
-     ]
+     "totalLooted": 4357
     },
     {
      "id": 70000002,
@@ -263,25 +49,7 @@
      "destructionPercent": 100,
      "stars": 3,
      "attackCount": 2,
-     "totalLooted": 2226,
-     "attacks": [
-      {
-       "attacker": {
-        "tag": "#LV28RJLPP",
-        "name": "Werner"
-       },
-       "destructionPercent": 100,
-       "stars": 3
-      },
-      {
-       "attacker": {
-        "tag": "#LV28RJLPP",
-        "name": "Werner"
-       },
-       "destructionPercent": 61,
-       "stars": 2
-      }
-     ]
+     "totalLooted": 2226
     }
    ]
   },
@@ -307,33 +75,7 @@
      "destructionPercent": 100,
      "stars": 3,
      "attackCount": 3,
-     "totalLooted": 4552,
-     "attacks": [
-      {
-       "attacker": {
-        "tag": "#QGGQRVVP9",
-        "name": "Dark_Snowy"
-       },
-       "destructionPercent": 100,
-       "stars": 3
-      },
-      {
-       "attacker": {
-        "tag": "#QGGQRVVP9",
-        "name": "Dark_Snowy"
-       },
-       "destructionPercent": 67,
-       "stars": 2
-      },
-      {
-       "attacker": {
-        "tag": "#QGGQRVVP9",
-        "name": "Dark_Snowy"
-       },
-       "destructionPercent": 30,
-       "stars": 0
-      }
-     ]
+     "totalLooted": 4552
     },
     {
      "id": 70000001,
@@ -342,41 +84,7 @@
      "destructionPercent": 100,
      "stars": 3,
      "attackCount": 4,
-     "totalLooted": 4414,
-     "attacks": [
-      {
-       "attacker": {
-        "tag": "#QGGQRVVP9",
-        "name": "Dark_Snowy"
-       },
-       "destructionPercent": 100,
-       "stars": 3
-      },
-      {
-       "attacker": {
-        "tag": "#QGGQRVVP9",
-        "name": "Dark_Snowy"
-       },
-       "destructionPercent": 90,
-       "stars": 2
-      },
-      {
-       "attacker": {
-        "tag": "#GUQ2UYRGY",
-        "name": "Milka"
-       },
-       "destructionPercent": 63,
-       "stars": 2
-      },
-      {
-       "attacker": {
-        "tag": "#GUQ2UYRGY",
-        "name": "Milka"
-       },
-       "destructionPercent": 21,
-       "stars": 0
-      }
-     ]
+     "totalLooted": 4414
     },
     {
      "id": 70000002,
@@ -385,33 +93,7 @@
      "destructionPercent": 100,
      "stars": 3,
      "attackCount": 3,
-     "totalLooted": 3802,
-     "attacks": [
-      {
-       "attacker": {
-        "tag": "#QGGQRVVP9",
-        "name": "Dark_Snowy"
-       },
-       "destructionPercent": 100,
-       "stars": 3
-      },
-      {
-       "attacker": {
-        "tag": "#GUQ2UYRGY",
-        "name": "Milka"
-       },
-       "destructionPercent": 98,
-       "stars": 1
-      },
-      {
-       "attacker": {
-        "tag": "#GUQ2UYRGY",
-        "name": "Milka"
-       },
-       "destructionPercent": 54,
-       "stars": 1
-      }
-     ]
+     "totalLooted": 3802
     }
    ]
   },
@@ -437,33 +119,7 @@
      "destructionPercent": 100,
      "stars": 3,
      "attackCount": 3,
-     "totalLooted": 4681,
-     "attacks": [
-      {
-       "attacker": {
-        "tag": "#L0YYCPLQ8",
-        "name": "HOMEFRONT"
-       },
-       "destructionPercent": 100,
-       "stars": 3
-      },
-      {
-       "attacker": {
-        "tag": "#L0YYCPLQ8",
-        "name": "HOMEFRONT"
-       },
-       "destructionPercent": 91,
-       "stars": 2
-      },
-      {
-       "attacker": {
-        "tag": "#90CU9LC2Q",
-        "name": "Niklas_GER"
-       },
-       "destructionPercent": 26,
-       "stars": 0
-      }
-     ]
+     "totalLooted": 4681
     },
     {
      "id": 70000001,
@@ -472,33 +128,7 @@
      "destructionPercent": 100,
      "stars": 3,
      "attackCount": 3,
-     "totalLooted": 4361,
-     "attacks": [
-      {
-       "attacker": {
-        "tag": "#90CU9LC2Q",
-        "name": "Niklas_GER"
-       },
-       "destructionPercent": 100,
-       "stars": 3
-      },
-      {
-       "attacker": {
-        "tag": "#90CU9LC2Q",
-        "name": "Niklas_GER"
-       },
-       "destructionPercent": 90,
-       "stars": 2
-      },
-      {
-       "attacker": {
-        "tag": "#90CU9LC2Q",
-        "name": "Niklas_GER"
-       },
-       "destructionPercent": 59,
-       "stars": 2
-      }
-     ]
+     "totalLooted": 4361
     },
     {
      "id": 70000002,
@@ -507,25 +137,7 @@
      "destructionPercent": 100,
      "stars": 3,
      "attackCount": 2,
-     "totalLooted": 3667,
-     "attacks": [
-      {
-       "attacker": {
-        "tag": "#90CU9LC2Q",
-        "name": "Niklas_GER"
-       },
-       "destructionPercent": 100,
-       "stars": 3
-      },
-      {
-       "attacker": {
-        "tag": "#90CU9LC2Q",
-        "name": "Niklas_GER"
-       },
-       "destructionPercent": 40,
-       "stars": 0
-      }
-     ]
+     "totalLooted": 3667
     }
    ]
   },
@@ -551,57 +163,7 @@
      "destructionPercent": 100,
      "stars": 3,
      "attackCount": 6,
-     "totalLooted": 4537,
-     "attacks": [
-      {
-       "attacker": {
-        "tag": "#PYLVC9J8",
-        "name": "Marco"
-       },
-       "destructionPercent": 100,
-       "stars": 3
-      },
-      {
-       "attacker": {
-        "tag": "#PYLVC9J8",
-        "name": "Marco"
-       },
-       "destructionPercent": 74,
-       "stars": 2
-      },
-      {
-       "attacker": {
-        "tag": "#RPVY9RCRV",
-        "name": "Rootstar"
-       },
-       "destructionPercent": 57,
-       "stars": 1
-      },
-      {
-       "attacker": {
-        "tag": "#RPVY9RCRV",
-        "name": "Rootstar"
-       },
-       "destructionPercent": 50,
-       "stars": 1
-      },
-      {
-       "attacker": {
-        "tag": "#RPVY9RCRV",
-        "name": "Rootstar"
-       },
-       "destructionPercent": 39,
-       "stars": 0
-      },
-      {
-       "attacker": {
-        "tag": "#RPVY9RCRV",
-        "name": "Rootstar"
-       },
-       "destructionPercent": 33,
-       "stars": 0
-      }
-     ]
+     "totalLooted": 4537
     },
     {
      "id": 70000001,
@@ -610,33 +172,7 @@
      "destructionPercent": 100,
      "stars": 3,
      "attackCount": 3,
-     "totalLooted": 4354,
-     "attacks": [
-      {
-       "attacker": {
-        "tag": "#RPVY9RCRV",
-        "name": "Rootstar"
-       },
-       "destructionPercent": 100,
-       "stars": 3
-      },
-      {
-       "attacker": {
-        "tag": "#L0YYCPLQ8",
-        "name": "HOMEFRONT"
-       },
-       "destructionPercent": 96,
-       "stars": 2
-      },
-      {
-       "attacker": {
-        "tag": "#L0YYCPLQ8",
-        "name": "HOMEFRONT"
-       },
-       "destructionPercent": 36,
-       "stars": 0
-      }
-     ]
+     "totalLooted": 4354
     },
     {
      "id": 70000002,
@@ -645,33 +181,7 @@
      "destructionPercent": 100,
      "stars": 3,
      "attackCount": 3,
-     "totalLooted": 3808,
-     "attacks": [
-      {
-       "attacker": {
-        "tag": "#RPVY9RCRV",
-        "name": "Rootstar"
-       },
-       "destructionPercent": 100,
-       "stars": 3
-      },
-      {
-       "attacker": {
-        "tag": "#L0YYCPLQ8",
-        "name": "HOMEFRONT"
-       },
-       "destructionPercent": 88,
-       "stars": 1
-      },
-      {
-       "attacker": {
-        "tag": "#L0YYCPLQ8",
-        "name": "HOMEFRONT"
-       },
-       "destructionPercent": 42,
-       "stars": 0
-      }
-     ]
+     "totalLooted": 3808
     }
    ]
   },
@@ -697,41 +207,7 @@
      "destructionPercent": 100,
      "stars": 3,
      "attackCount": 4,
-     "totalLooted": 4459,
-     "attacks": [
-      {
-       "attacker": {
-        "tag": "#R9U2Y0YJC",
-        "name": "Cadfael"
-       },
-       "destructionPercent": 100,
-       "stars": 3
-      },
-      {
-       "attacker": {
-        "tag": "#R9U2Y0YJC",
-        "name": "Cadfael"
-       },
-       "destructionPercent": 65,
-       "stars": 1
-      },
-      {
-       "attacker": {
-        "tag": "#R9U2Y0YJC",
-        "name": "Cadfael"
-       },
-       "destructionPercent": 57,
-       "stars": 1
-      },
-      {
-       "attacker": {
-        "tag": "#R9U2Y0YJC",
-        "name": "Cadfael"
-       },
-       "destructionPercent": 26,
-       "stars": 0
-      }
-     ]
+     "totalLooted": 4459
     },
     {
      "id": 70000001,
@@ -740,41 +216,7 @@
      "destructionPercent": 100,
      "stars": 3,
      "attackCount": 4,
-     "totalLooted": 4116,
-     "attacks": [
-      {
-       "attacker": {
-        "tag": "#R9U2Y0YJC",
-        "name": "Cadfael"
-       },
-       "destructionPercent": 100,
-       "stars": 3
-      },
-      {
-       "attacker": {
-        "tag": "#R9U2Y0YJC",
-        "name": "Cadfael"
-       },
-       "destructionPercent": 69,
-       "stars": 1
-      },
-      {
-       "attacker": {
-        "tag": "#R9URU0V2J",
-        "name": "guizo"
-       },
-       "destructionPercent": 44,
-       "stars": 0
-      },
-      {
-       "attacker": {
-        "tag": "#PYLVC9J8",
-        "name": "Marco"
-       },
-       "destructionPercent": 28,
-       "stars": 0
-      }
-     ]
+     "totalLooted": 4116
     },
     {
      "id": 70000002,
@@ -783,33 +225,7 @@
      "destructionPercent": 100,
      "stars": 3,
      "attackCount": 3,
-     "totalLooted": 3793,
-     "attacks": [
-      {
-       "attacker": {
-        "tag": "#PYLVC9J8",
-        "name": "Marco"
-       },
-       "destructionPercent": 100,
-       "stars": 3
-      },
-      {
-       "attacker": {
-        "tag": "#PYLVC9J8",
-        "name": "Marco"
-       },
-       "destructionPercent": 71,
-       "stars": 2
-      },
-      {
-       "attacker": {
-        "tag": "#PYLVC9J8",
-        "name": "Marco"
-       },
-       "destructionPercent": 35,
-       "stars": 0
-      }
-     ]
+     "totalLooted": 3793
     }
    ]
   },
@@ -835,33 +251,7 @@
      "destructionPercent": 100,
      "stars": 3,
      "attackCount": 3,
-     "totalLooted": 4621,
-     "attacks": [
-      {
-       "attacker": {
-        "tag": "#RLYUUR8VQ",
-        "name": "AlKi"
-       },
-       "destructionPercent": 100,
-       "stars": 3
-      },
-      {
-       "attacker": {
-        "tag": "#RLYUUR8VQ",
-        "name": "AlKi"
-       },
-       "destructionPercent": 91,
-       "stars": 2
-      },
-      {
-       "attacker": {
-        "tag": "#RLYUUR8VQ",
-        "name": "AlKi"
-       },
-       "destructionPercent": 40,
-       "stars": 0
-      }
-     ]
+     "totalLooted": 4621
     },
     {
      "id": 70000001,
@@ -870,33 +260,7 @@
      "destructionPercent": 100,
      "stars": 3,
      "attackCount": 3,
-     "totalLooted": 4385,
-     "attacks": [
-      {
-       "attacker": {
-        "tag": "#RLYUUR8VQ",
-        "name": "AlKi"
-       },
-       "destructionPercent": 100,
-       "stars": 3
-      },
-      {
-       "attacker": {
-        "tag": "#C0J8QL0R",
-        "name": "nuja"
-       },
-       "destructionPercent": 98,
-       "stars": 2
-      },
-      {
-       "attacker": {
-        "tag": "#C0J8QL0R",
-        "name": "nuja"
-       },
-       "destructionPercent": 59,
-       "stars": 2
-      }
-     ]
+     "totalLooted": 4385
     },
     {
      "id": 70000002,
@@ -905,33 +269,7 @@
      "destructionPercent": 100,
      "stars": 3,
      "attackCount": 3,
-     "totalLooted": 3712,
-     "attacks": [
-      {
-       "attacker": {
-        "tag": "#C0J8QL0R",
-        "name": "nuja"
-       },
-       "destructionPercent": 100,
-       "stars": 3
-      },
-      {
-       "attacker": {
-        "tag": "#C0J8QL0R",
-        "name": "nuja"
-       },
-       "destructionPercent": 88,
-       "stars": 2
-      },
-      {
-       "attacker": {
-        "tag": "#C0J8QL0R",
-        "name": "nuja"
-       },
-       "destructionPercent": 54,
-       "stars": 2
-      }
-     ]
+     "totalLooted": 3712
     }
    ]
   },
@@ -957,49 +295,7 @@
      "destructionPercent": 100,
      "stars": 3,
      "attackCount": 5,
-     "totalLooted": 4660,
-     "attacks": [
-      {
-       "attacker": {
-        "tag": "#RYCJ9QCC9",
-        "name": "DonJaw"
-       },
-       "destructionPercent": 100,
-       "stars": 3
-      },
-      {
-       "attacker": {
-        "tag": "#RYCJ9QCC9",
-        "name": "DonJaw"
-       },
-       "destructionPercent": 82,
-       "stars": 2
-      },
-      {
-       "attacker": {
-        "tag": "#RYCJ9QCC9",
-        "name": "DonJaw"
-       },
-       "destructionPercent": 64,
-       "stars": 1
-      },
-      {
-       "attacker": {
-        "tag": "#R9URP9VG8",
-        "name": "Gene"
-       },
-       "destructionPercent": 53,
-       "stars": 1
-      },
-      {
-       "attacker": {
-        "tag": "#R9URP9VG8",
-        "name": "Gene"
-       },
-       "destructionPercent": 20,
-       "stars": 0
-      }
-     ]
+     "totalLooted": 4660
     },
     {
      "id": 70000001,
@@ -1008,41 +304,7 @@
      "destructionPercent": 100,
      "stars": 3,
      "attackCount": 4,
-     "totalLooted": 4314,
-     "attacks": [
-      {
-       "attacker": {
-        "tag": "#R9URP9VG8",
-        "name": "Gene"
-       },
-       "destructionPercent": 100,
-       "stars": 3
-      },
-      {
-       "attacker": {
-        "tag": "#R9URP9VG8",
-        "name": "Gene"
-       },
-       "destructionPercent": 78,
-       "stars": 1
-      },
-      {
-       "attacker": {
-        "tag": "#RYCJ9QCC9",
-        "name": "DonJaw"
-       },
-       "destructionPercent": 53,
-       "stars": 1
-      },
-      {
-       "attacker": {
-        "tag": "#RYCJ9QCC9",
-        "name": "DonJaw"
-       },
-       "destructionPercent": 42,
-       "stars": 0
-      }
-     ]
+     "totalLooted": 4314
     },
     {
      "id": 70000002,
@@ -1051,41 +313,7 @@
      "destructionPercent": 100,
      "stars": 3,
      "attackCount": 4,
-     "totalLooted": 3808,
-     "attacks": [
-      {
-       "attacker": {
-        "tag": "#R9URP9VG8",
-        "name": "Gene"
-       },
-       "destructionPercent": 100,
-       "stars": 3
-      },
-      {
-       "attacker": {
-        "tag": "#R9URP9VG8",
-        "name": "Gene"
-       },
-       "destructionPercent": 88,
-       "stars": 2
-      },
-      {
-       "attacker": {
-        "tag": "#RLYUUR8VQ",
-        "name": "AlKi"
-       },
-       "destructionPercent": 66,
-       "stars": 2
-      },
-      {
-       "attacker": {
-        "tag": "#RLYUUR8VQ",
-        "name": "AlKi"
-       },
-       "destructionPercent": 44,
-       "stars": 1
-      }
-     ]
+     "totalLooted": 3808
     }
    ]
   },
@@ -1111,33 +339,7 @@
      "destructionPercent": 100,
      "stars": 3,
      "attackCount": 3,
-     "totalLooted": 4573,
-     "attacks": [
-      {
-       "attacker": {
-        "tag": "#CYRJUYL8",
-        "name": "Deal With It"
-       },
-       "destructionPercent": 100,
-       "stars": 3
-      },
-      {
-       "attacker": {
-        "tag": "#C0J8QL0R",
-        "name": "nuja"
-       },
-       "destructionPercent": 91,
-       "stars": 2
-      },
-      {
-       "attacker": {
-        "tag": "#RPLJ2VQ9J",
-        "name": "Ambooos91"
-       },
-       "destructionPercent": 82,
-       "stars": 1
-      }
-     ]
+     "totalLooted": 4573
     },
     {
      "id": 70000001,
@@ -1146,33 +348,7 @@
      "destructionPercent": 100,
      "stars": 3,
      "attackCount": 3,
-     "totalLooted": 4312,
-     "attacks": [
-      {
-       "attacker": {
-        "tag": "#RPLJ2VQ9J",
-        "name": "Ambooos91"
-       },
-       "destructionPercent": 100,
-       "stars": 3
-      },
-      {
-       "attacker": {
-        "tag": "#RPLJ2VQ9J",
-        "name": "Ambooos91"
-       },
-       "destructionPercent": 75,
-       "stars": 2
-      },
-      {
-       "attacker": {
-        "tag": "#RYCJ9QCC9",
-        "name": "DonJaw"
-       },
-       "destructionPercent": 50,
-       "stars": 2
-      }
-     ]
+     "totalLooted": 4312
     },
     {
      "id": 70000002,
@@ -1181,33 +357,7 @@
      "destructionPercent": 100,
      "stars": 3,
      "attackCount": 3,
-     "totalLooted": 3733,
-     "attacks": [
-      {
-       "attacker": {
-        "tag": "#RPLJ2VQ9J",
-        "name": "Ambooos91"
-       },
-       "destructionPercent": 100,
-       "stars": 3
-      },
-      {
-       "attacker": {
-        "tag": "#RPLJ2VQ9J",
-        "name": "Ambooos91"
-       },
-       "destructionPercent": 79,
-       "stars": 1
-      },
-      {
-       "attacker": {
-        "tag": "#RPLJ2VQ9J",
-        "name": "Ambooos91"
-       },
-       "destructionPercent": 49,
-       "stars": 0
-      }
-     ]
+     "totalLooted": 3733
     }
    ]
   },
@@ -1233,25 +383,7 @@
      "destructionPercent": 53,
      "stars": 2,
      "attackCount": 2,
-     "totalLooted": 2340,
-     "attacks": [
-      {
-       "attacker": {
-        "tag": "#R8PG8YVCV",
-        "name": "Niklas"
-       },
-       "destructionPercent": 53,
-       "stars": 2
-      },
-      {
-       "attacker": {
-        "tag": "#R8PG8YVCV",
-        "name": "Niklas"
-       },
-       "destructionPercent": 39,
-       "stars": 0
-      }
-     ]
+     "totalLooted": 2340
     },
     {
      "id": 70000001,
@@ -1260,49 +392,7 @@
      "destructionPercent": 100,
      "stars": 3,
      "attackCount": 5,
-     "totalLooted": 4450,
-     "attacks": [
-      {
-       "attacker": {
-        "tag": "#R8PG8YVCV",
-        "name": "Niklas"
-       },
-       "destructionPercent": 100,
-       "stars": 3
-      },
-      {
-       "attacker": {
-        "tag": "#R8PG8YVCV",
-        "name": "Niklas"
-       },
-       "destructionPercent": 98,
-       "stars": 2
-      },
-      {
-       "attacker": {
-        "tag": "#R8PG8YVCV",
-        "name": "Niklas"
-       },
-       "destructionPercent": 63,
-       "stars": 1
-      },
-      {
-       "attacker": {
-        "tag": "#R8PG8YVCV",
-        "name": "Niklas"
-       },
-       "destructionPercent": 50,
-       "stars": 1
-      },
-      {
-       "attacker": {
-        "tag": "#CYRJUYL8",
-        "name": "Deal With It"
-       },
-       "destructionPercent": 28,
-       "stars": 0
-      }
-     ]
+     "totalLooted": 4450
     },
     {
      "id": 70000002,
@@ -1311,41 +401,7 @@
      "destructionPercent": 100,
      "stars": 3,
      "attackCount": 4,
-     "totalLooted": 3763,
-     "attacks": [
-      {
-       "attacker": {
-        "tag": "#CYRJUYL8",
-        "name": "Deal With It"
-       },
-       "destructionPercent": 100,
-       "stars": 3
-      },
-      {
-       "attacker": {
-        "tag": "#CYRJUYL8",
-        "name": "Deal With It"
-       },
-       "destructionPercent": 88,
-       "stars": 2
-      },
-      {
-       "attacker": {
-        "tag": "#CYRJUYL8",
-        "name": "Deal With It"
-       },
-       "destructionPercent": 59,
-       "stars": 2
-      },
-      {
-       "attacker": {
-        "tag": "#CYRJUYL8",
-        "name": "Deal With It"
-       },
-       "destructionPercent": 20,
-       "stars": 0
-      }
-     ]
+     "totalLooted": 3763
     }
    ]
   }
