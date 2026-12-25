@@ -15,9 +15,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/x74JCmNYjX8xFQI5ZYnEGDp3bTUUfHROqFS56Wx6YjE.png"
   },
   "clanLevel": 19,
-  "attacks": 3,
-  "stars": 6,
-  "destructionPercentage": 39.8,
+  "attacks": 4,
+  "stars": 8,
+  "destructionPercentage": 58.6,
   "members": [
    {
     "tag": "#L9PVP880Y",
@@ -56,6 +56,16 @@
     "name": "Jay",
     "townhallLevel": 19,
     "mapPosition": 1,
+    "attacks": [
+     {
+      "attackerTag": "#G22P88JVG",
+      "defenderTag": "#Y9LP0J0Q2",
+      "stars": 2,
+      "destructionPercentage": 94,
+      "order": 6,
+      "duration": 151
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#Y9LP0J0Q2",
@@ -143,7 +153,15 @@
       "duration": 109
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#G22P88JVG",
+     "defenderTag": "#Y9LP0J0Q2",
+     "stars": 2,
+     "destructionPercentage": 94,
+     "order": 6,
+     "duration": 151
+    }
    },
    {
     "tag": "#2PQJLLJPV",
