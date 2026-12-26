@@ -17,7 +17,7 @@
  },
  "clanLevel": 3,
  "clanPoints": 20750,
- "clanBuilderBasePoints": 19120,
+ "clanBuilderBasePoints": 19155,
  "clanCapitalPoints": 824,
  "capitalLeague": {
   "id": 85000004,
@@ -115,7 +115,7 @@
    "builderBaseTrophies": 2496,
    "clanRank": 2,
    "previousClanRank": 2,
-   "donations": 1002,
+   "donations": 1069,
    "donationsReceived": 134,
    "playerHouse": {
     "elements": [
@@ -887,7 +887,7 @@
     }
    },
    "trophies": 106,
-   "builderBaseTrophies": 132,
+   "builderBaseTrophies": 181,
    "clanRank": 17,
    "previousClanRank": 17,
    "donations": 0,
@@ -1271,7 +1271,7 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 1022,
+   "builderBaseTrophies": 1160,
    "clanRank": 25,
    "previousClanRank": 25,
    "donations": 41,
@@ -1297,8 +1297,8 @@
     ]
    },
    "builderBaseLeague": {
-    "id": 44000010,
-    "name": "Stone League V"
+    "id": 44000011,
+    "name": "Stone League IV"
    }
   },
   {
@@ -1681,11 +1681,11 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 2242,
+   "builderBaseTrophies": 2268,
    "clanRank": 35,
    "previousClanRank": 35,
    "donations": 49,
-   "donationsReceived": 268,
+   "donationsReceived": 335,
    "playerHouse": {
     "elements": [
      {

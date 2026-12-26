@@ -2,10 +2,10 @@
  "state": "ongoing",
  "startTime": "20261225T070000.000Z",
  "endTime": "20261228T070000.000Z",
- "capitalTotalLoot": 100086,
- "raidsCompleted": 6,
- "totalAttacks": 82,
- "enemyDistrictsDestroyed": 26,
+ "capitalTotalLoot": 109847,
+ "raidsCompleted": 7,
+ "totalAttacks": 92,
+ "enemyDistrictsDestroyed": 28,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
@@ -40,6 +40,14 @@
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 6195
+  },
+  {
+   "tag": "#L0YYCPLQ8",
+   "name": "HOMEFRONT",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 7308
   },
   {
    "tag": "#R9URP9VG8",
@@ -96,6 +104,14 @@
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 5828
+  },
+  {
+   "tag": "#RPUCRJY2Q",
+   "name": "smittz",
+   "attacks": 4,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 2453
   },
   {
    "tag": "#GR0UQRRRQ",
@@ -1108,27 +1124,95 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/H6oMVCKUKzhsjrkQFD14enl9xQmEuw1TlBtk5R5K82c.png"
     }
    },
-   "attackCount": 6,
+   "attackCount": 14,
    "districtCount": 4,
-   "districtsDestroyed": 2,
+   "districtsDestroyed": 4,
    "districts": [
     {
      "id": 70000000,
      "name": "Capital Peak",
      "districtHallLevel": 4,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 5403,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#RPUCRJY2Q",
+        "name": "smittz"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#RPUCRJY2Q",
+        "name": "smittz"
+       },
+       "destructionPercent": 99,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#L0YYCPLQ8",
+        "name": "HOMEFRONT"
+       },
+       "destructionPercent": 55,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#L0YYCPLQ8",
+        "name": "HOMEFRONT"
+       },
+       "destructionPercent": 34,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000001,
      "name": "Barbarian Camp",
      "districtHallLevel": 2,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 4358,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#L0YYCPLQ8",
+        "name": "HOMEFRONT"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#L0YYCPLQ8",
+        "name": "HOMEFRONT"
+       },
+       "destructionPercent": 71,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#L0YYCPLQ8",
+        "name": "HOMEFRONT"
+       },
+       "destructionPercent": 48,
+       "stars": 0
+      },
+      {
+       "attacker": {
+        "tag": "#L0YYCPLQ8",
+        "name": "HOMEFRONT"
+       },
+       "destructionPercent": 30,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000002,
@@ -1197,6 +1281,79 @@
        },
        "destructionPercent": 71,
        "stars": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#2G2C8PLC8",
+    "name": "De Gummers",
+    "level": 4,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/sJC0FVWPqFKYDZ6ihtGfTYqlR08xhXti6Cdp0NyS5UQ.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/sJC0FVWPqFKYDZ6ihtGfTYqlR08xhXti6Cdp0NyS5UQ.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/sJC0FVWPqFKYDZ6ihtGfTYqlR08xhXti6Cdp0NyS5UQ.png"
+    }
+   },
+   "attackCount": 2,
+   "districtCount": 4,
+   "districtsDestroyed": 0,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 4,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 2,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 1,
+     "totalLooted": 0,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#RPUCRJY2Q",
+        "name": "smittz"
+       },
+       "destructionPercent": 0,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 1,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000003,
+     "name": "Balloon Lagoon",
+     "districtHallLevel": 1,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 1,
+     "totalLooted": 0,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#RPUCRJY2Q",
+        "name": "smittz"
+       },
+       "destructionPercent": 0,
+       "stars": 0
       }
      ]
     }
