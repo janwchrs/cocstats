@@ -1,6 +1,39 @@
 [
  {
   "result": "win",
+  "endTime": "20261226T142742.000Z",
+  "teamSize": 10,
+  "attacksPerMember": 2,
+  "battleModifier": "none",
+  "clan": {
+   "tag": "#2RC89P900",
+   "name": "Neo Sunrise",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/0XQiFJM9Cr45I0e_JVHY8LUa8VaMoFLDi2ZwpaR8TbM.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/0XQiFJM9Cr45I0e_JVHY8LUa8VaMoFLDi2ZwpaR8TbM.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/0XQiFJM9Cr45I0e_JVHY8LUa8VaMoFLDi2ZwpaR8TbM.png"
+   },
+   "clanLevel": 3,
+   "attacks": 13,
+   "stars": 30,
+   "destructionPercentage": 100.0,
+   "expEarned": 150
+  },
+  "opponent": {
+   "tag": "#2UP2QU8UC",
+   "name": "De'Familia.",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/8ngIOq8XV7LlMWHaaEQ7kPLsVhdVBygkgkWv2C4EXl8.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/8ngIOq8XV7LlMWHaaEQ7kPLsVhdVBygkgkWv2C4EXl8.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/8ngIOq8XV7LlMWHaaEQ7kPLsVhdVBygkgkWv2C4EXl8.png"
+   },
+   "clanLevel": 3,
+   "stars": 27,
+   "destructionPercentage": 96.6
+  }
+ },
+ {
+  "result": "win",
   "endTime": "20261223T144011.000Z",
   "teamSize": 15,
   "attacksPerMember": 2,

@@ -17,7 +17,7 @@
  },
  "clanLevel": 19,
  "clanPoints": 78400,
- "clanBuilderBasePoints": 33717,
+ "clanBuilderBasePoints": 33732,
  "clanCapitalPoints": 2448,
  "capitalLeague": {
   "id": 85000012,
@@ -537,7 +537,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
     }
    },
-   "trophies": 223,
+   "trophies": 533,
    "builderBaseTrophies": 3331,
    "clanRank": 10,
    "previousClanRank": 10,
@@ -590,7 +590,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
     }
    },
-   "trophies": 162,
+   "trophies": 184,
    "builderBaseTrophies": 2854,
    "clanRank": 11,
    "previousClanRank": 12,
@@ -1068,7 +1068,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/uizNRh8glQZuAbLdCa-EQSf3oJnge3nqoXHjtQ6O8pw.png"
     }
    },
-   "trophies": 193,
+   "trophies": 213,
    "builderBaseTrophies": 1707,
    "clanRank": 20,
    "previousClanRank": 20,
@@ -1422,7 +1422,7 @@
    "name": "Nemo",
    "role": "member",
    "townHallLevel": 13,
-   "expLevel": 59,
+   "expLevel": 60,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1439,7 +1439,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/A_ZoGbh1g8wYRWygsQ_wMgbVz8GXvvfavKwlSx8C8PQ.png"
     }
    },
-   "trophies": 12,
+   "trophies": 123,
    "builderBaseTrophies": 1650,
    "clanRank": 27,
    "previousClanRank": 26,
@@ -1508,7 +1508,7 @@
    "name": "Luis",
    "role": "member",
    "townHallLevel": 16,
-   "expLevel": 73,
+   "expLevel": 74,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1526,7 +1526,7 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 2335,
+   "builderBaseTrophies": 2381,
    "clanRank": 29,
    "previousClanRank": 28,
    "donations": 0,
@@ -1845,7 +1845,7 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 4163,
+   "builderBaseTrophies": 4183,
    "clanRank": 35,
    "previousClanRank": 35,
    "donations": 284,
