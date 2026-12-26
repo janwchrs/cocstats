@@ -2,10 +2,10 @@
  "state": "ongoing",
  "startTime": "20261225T070000.000Z",
  "endTime": "20261228T070000.000Z",
- "capitalTotalLoot": 109847,
+ "capitalTotalLoot": 118598,
  "raidsCompleted": 7,
- "totalAttacks": 92,
- "enemyDistrictsDestroyed": 28,
+ "totalAttacks": 98,
+ "enemyDistrictsDestroyed": 30,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
@@ -56,6 +56,14 @@
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 6337
+  },
+  {
+   "tag": "#RP2URVC2V",
+   "name": "Mikelklops",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 8751
   },
   {
    "tag": "#QGGQRVVP9",
@@ -1297,9 +1305,9 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/sJC0FVWPqFKYDZ6ihtGfTYqlR08xhXti6Cdp0NyS5UQ.png"
     }
    },
-   "attackCount": 2,
+   "attackCount": 8,
    "districtCount": 4,
-   "districtsDestroyed": 0,
+   "districtsDestroyed": 2,
    "districts": [
     {
      "id": 70000000,
@@ -1314,11 +1322,19 @@
      "id": 70000001,
      "name": "Barbarian Camp",
      "districtHallLevel": 2,
-     "destructionPercent": 0,
+     "destructionPercent": 44,
      "stars": 0,
-     "attackCount": 1,
-     "totalLooted": 0,
+     "attackCount": 2,
+     "totalLooted": 1440,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#RP2URVC2V",
+        "name": "Mikelklops"
+       },
+       "destructionPercent": 44,
+       "stars": 0
+      },
       {
        "attacker": {
         "tag": "#RPUCRJY2Q",
@@ -1333,20 +1349,62 @@
      "id": 70000002,
      "name": "Wizard Valley",
      "districtHallLevel": 1,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 3838,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#RP2URVC2V",
+        "name": "Mikelklops"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#RP2URVC2V",
+        "name": "Mikelklops"
+       },
+       "destructionPercent": 76,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#RP2URVC2V",
+        "name": "Mikelklops"
+       },
+       "destructionPercent": 40,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000003,
      "name": "Balloon Lagoon",
      "districtHallLevel": 1,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 1,
-     "totalLooted": 0,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 3473,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#RP2URVC2V",
+        "name": "Mikelklops"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#RP2URVC2V",
+        "name": "Mikelklops"
+       },
+       "destructionPercent": 55,
+       "stars": 1
+      },
       {
        "attacker": {
         "tag": "#RPUCRJY2Q",

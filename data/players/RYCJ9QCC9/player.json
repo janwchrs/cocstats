@@ -73,10 +73,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 2,
-   "value": 355,
+   "value": 356,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 355",
+   "completionInfo": "Total obstacles removed: 356",
    "village": "home"
   },
   {

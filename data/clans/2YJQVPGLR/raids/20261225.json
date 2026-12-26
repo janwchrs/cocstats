@@ -2,10 +2,10 @@
  "state": "ongoing",
  "startTime": "20261225T070000.000Z",
  "endTime": "20261228T070000.000Z",
- "capitalTotalLoot": 152571,
- "raidsCompleted": 2,
- "totalAttacks": 40,
- "enemyDistrictsDestroyed": 13,
+ "capitalTotalLoot": 155730,
+ "raidsCompleted": 3,
+ "totalAttacks": 41,
+ "enemyDistrictsDestroyed": 14,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
@@ -60,10 +60,10 @@
   {
    "tag": "#G9VRCRULP",
    "name": "PizzaMine1134",
-   "attacks": 3,
+   "attacks": 4,
    "attackLimit": 5,
    "bonusAttackLimit": 1,
-   "capitalResourcesLooted": 9245
+   "capitalResourcesLooted": 12404
   },
   {
    "tag": "#QJLYV2R0Y",
@@ -386,9 +386,9 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/sq-MNQ7a1nzasoauQrRr2vXrBPr-4JrR4lTTdtzMQ4g.png"
     }
    },
-   "attackCount": 17,
+   "attackCount": 18,
    "districtCount": 9,
-   "districtsDestroyed": 4,
+   "districtsDestroyed": 5,
    "districts": [
     {
      "id": 70000000,
@@ -545,11 +545,19 @@
      "id": 70000007,
      "name": "Skeleton Park",
      "districtHallLevel": 4,
-     "destructionPercent": 79,
-     "stars": 2,
-     "attackCount": 3,
-     "totalLooted": 8975,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 12134,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#G9VRCRULP",
+        "name": "PizzaMine1134"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
       {
        "attacker": {
         "tag": "#L9PVP880Y",
@@ -958,28 +966,70 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/X97fT3PnT31SKg-Y-Q0BjFFClfTPML2PPxLzgIXRbs8.png"
     }
    },
-   "attackCount": 19,
+   "attackCount": 30,
    "districtCount": 9,
-   "districtsDestroyed": 1,
+   "districtsDestroyed": 9,
    "districts": [
     {
      "id": 70000000,
      "name": "Capital Peak",
      "districtHallLevel": 10,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 13898,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#9U8L0PVJR",
+        "name": "pro game"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#9U8L0PVJR",
+        "name": "pro game"
+       },
+       "destructionPercent": 91,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#GGU9PL228",
+        "name": "G.bao07"
+       },
+       "destructionPercent": 71,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#GGU9PL228",
+        "name": "G.bao07"
+       },
+       "destructionPercent": 58,
+       "stars": 1
+      }
+     ]
     },
     {
      "id": 70000001,
      "name": "Barbarian Camp",
      "districtHallLevel": 5,
-     "destructionPercent": 97,
-     "stars": 2,
-     "attackCount": 3,
-     "totalLooted": 10830,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 12000,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#R0Q0U0VV0",
+        "name": "G.bao09"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
       {
        "attacker": {
         "tag": "#GVURU80CL",
@@ -1010,11 +1060,19 @@
      "id": 70000002,
      "name": "Wizard Valley",
      "districtHallLevel": 5,
-     "destructionPercent": 73,
-     "stars": 2,
-     "attackCount": 2,
-     "totalLooted": 5985,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 10241,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#9UUVQ8UU9",
+        "name": "Shypox"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
       {
        "attacker": {
         "tag": "#GVURU80CL",
@@ -1037,11 +1095,19 @@
      "id": 70000003,
      "name": "Balloon Lagoon",
      "districtHallLevel": 5,
-     "destructionPercent": 67,
-     "stars": 2,
-     "attackCount": 2,
-     "totalLooted": 6990,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11068,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#9UUVQ8UU9",
+        "name": "Shypox"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
       {
        "attacker": {
         "tag": "#9RQQ9RV9C",
@@ -1064,11 +1130,19 @@
      "id": 70000004,
      "name": "Builder's Workshop",
      "districtHallLevel": 5,
-     "destructionPercent": 94,
-     "stars": 2,
-     "attackCount": 2,
-     "totalLooted": 10400,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11773,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#GGU9PL228",
+        "name": "G.bao07"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
       {
        "attacker": {
         "tag": "#9RQQ9RV9C",
@@ -1091,11 +1165,19 @@
      "id": 70000005,
      "name": "Dragon Cliffs",
      "districtHallLevel": 5,
-     "destructionPercent": 93,
-     "stars": 2,
-     "attackCount": 2,
-     "totalLooted": 10615,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11799,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#GGU9PL228",
+        "name": "G.bao07"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
       {
        "attacker": {
         "tag": "#9RQQ9RV9C",
@@ -1153,11 +1235,19 @@
      "id": 70000007,
      "name": "Skeleton Park",
      "districtHallLevel": 4,
-     "destructionPercent": 90,
-     "stars": 2,
-     "attackCount": 3,
-     "totalLooted": 9740,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 11758,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#GGU9PL228",
+        "name": "G.bao07"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
       {
        "attacker": {
         "tag": "#8QYQPUQ82",
@@ -1188,11 +1278,19 @@
      "id": 70000008,
      "name": "Goblin Mines",
      "districtHallLevel": 4,
-     "destructionPercent": 89,
-     "stars": 2,
-     "attackCount": 2,
-     "totalLooted": 9685,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11707,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#GGU9PL228",
+        "name": "G.bao07"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
       {
        "attacker": {
         "tag": "#9RQQ9RV9C",
