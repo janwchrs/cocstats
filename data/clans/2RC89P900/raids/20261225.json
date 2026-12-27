@@ -2,10 +2,10 @@
  "state": "ongoing",
  "startTime": "20261225T070000.000Z",
  "endTime": "20261228T070000.000Z",
- "capitalTotalLoot": 118598,
+ "capitalTotalLoot": 124327,
  "raidsCompleted": 7,
- "totalAttacks": 98,
- "enemyDistrictsDestroyed": 30,
+ "totalAttacks": 104,
+ "enemyDistrictsDestroyed": 31,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
@@ -40,6 +40,14 @@
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 6195
+  },
+  {
+   "tag": "#LU9QVUCQG",
+   "name": "Loni",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 5729
   },
   {
    "tag": "#L0YYCPLQ8",
@@ -1305,28 +1313,78 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/sJC0FVWPqFKYDZ6ihtGfTYqlR08xhXti6Cdp0NyS5UQ.png"
     }
    },
-   "attackCount": 8,
+   "attackCount": 14,
    "districtCount": 4,
-   "districtsDestroyed": 2,
+   "districtsDestroyed": 3,
    "districts": [
     {
      "id": 70000000,
      "name": "Capital Peak",
      "districtHallLevel": 4,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 68,
+     "stars": 1,
+     "attackCount": 4,
+     "totalLooted": 2930,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#LU9QVUCQG",
+        "name": "Loni"
+       },
+       "destructionPercent": 68,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#LU9QVUCQG",
+        "name": "Loni"
+       },
+       "destructionPercent": 67,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#LU9QVUCQG",
+        "name": "Loni"
+       },
+       "destructionPercent": 58,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#LU9QVUCQG",
+        "name": "Loni"
+       },
+       "destructionPercent": 46,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000001,
      "name": "Barbarian Camp",
      "districtHallLevel": 2,
-     "destructionPercent": 44,
-     "stars": 0,
-     "attackCount": 2,
-     "totalLooted": 1440,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 4239,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#LU9QVUCQG",
+        "name": "Loni"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#LU9QVUCQG",
+        "name": "Loni"
+       },
+       "destructionPercent": 69,
+       "stars": 1
+      },
       {
        "attacker": {
         "tag": "#RP2URVC2V",

@@ -17,7 +17,7 @@
  },
  "clanLevel": 3,
  "clanPoints": 20750,
- "clanBuilderBasePoints": 19326,
+ "clanBuilderBasePoints": 19339,
  "clanCapitalPoints": 824,
  "capitalLeague": {
   "id": 85000004,
@@ -62,7 +62,7 @@
    "builderBaseTrophies": 4207,
    "clanRank": 1,
    "previousClanRank": 1,
-   "donations": 104,
+   "donations": 171,
    "donationsReceived": 0,
    "playerHouse": {
     "elements": [
@@ -270,7 +270,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/a3zg3PSqri2WrWD8tGzKs0hJ5OrND1Rx1SJ45f5O0gE.png"
     }
    },
-   "trophies": 437,
+   "trophies": 458,
    "builderBaseTrophies": 2510,
    "clanRank": 5,
    "previousClanRank": 5,
@@ -377,7 +377,7 @@
     }
    },
    "trophies": 258,
-   "builderBaseTrophies": 2753,
+   "builderBaseTrophies": 2709,
    "clanRank": 7,
    "previousClanRank": 7,
    "donations": 148,
@@ -430,7 +430,7 @@
     }
    },
    "trophies": 248,
-   "builderBaseTrophies": 1029,
+   "builderBaseTrophies": 1014,
    "clanRank": 8,
    "previousClanRank": 8,
    "donations": 78,
@@ -515,12 +515,12 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/lzneKpnJ_ADL1Xb1rceH7-svqRN1UaLnI7ldd8BbyxI.png"
     }
    },
-   "trophies": 372,
+   "trophies": 412,
    "builderBaseTrophies": 1442,
    "clanRank": 10,
    "previousClanRank": 10,
    "donations": 11,
-   "donationsReceived": 305,
+   "donationsReceived": 372,
    "playerHouse": {
     "elements": [
      {
@@ -675,7 +675,7 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 1659,
+   "builderBaseTrophies": 1703,
    "clanRank": 13,
    "previousClanRank": 13,
    "donations": 0,
@@ -701,8 +701,8 @@
     ]
    },
    "builderBaseLeague": {
-    "id": 44000016,
-    "name": "Copper League IV"
+    "id": 44000017,
+    "name": "Copper League III"
    }
   },
   {
@@ -728,7 +728,7 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 1770,
+   "builderBaseTrophies": 1783,
    "clanRank": 14,
    "previousClanRank": 14,
    "donations": 20,
@@ -781,7 +781,7 @@
     }
    },
    "trophies": 239,
-   "builderBaseTrophies": 1981,
+   "builderBaseTrophies": 1991,
    "clanRank": 15,
    "previousClanRank": 15,
    "donations": 53,
@@ -816,7 +816,7 @@
    "name": "AlKi",
    "role": "member",
    "townHallLevel": 10,
-   "expLevel": 67,
+   "expLevel": 68,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -834,7 +834,7 @@
     }
    },
    "trophies": 259,
-   "builderBaseTrophies": 1905,
+   "builderBaseTrophies": 1963,
    "clanRank": 16,
    "previousClanRank": 16,
    "donations": 55,
@@ -902,7 +902,7 @@
    "name": "Ambooos91",
    "role": "admin",
    "townHallLevel": 9,
-   "expLevel": 50,
+   "expLevel": 51,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -920,7 +920,7 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 780,
+   "builderBaseTrophies": 834,
    "clanRank": 18,
    "previousClanRank": 18,
    "donations": 36,
@@ -946,8 +946,8 @@
     ]
    },
    "builderBaseLeague": {
-    "id": 44000007,
-    "name": "Clay League III"
+    "id": 44000008,
+    "name": "Clay League II"
    }
   },
   {
@@ -1217,7 +1217,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/CmM-Tihn6ojPGJstmTK_HC-QairrpYLyRhdKhQjkacQ.png"
     }
    },
-   "trophies": 24,
+   "trophies": 35,
    "builderBaseTrophies": 787,
    "clanRank": 24,
    "previousClanRank": 24,
@@ -1424,8 +1424,8 @@
    "tag": "#GU0YLVQJ9",
    "name": "kühlschrank0333",
    "role": "member",
-   "townHallLevel": 5,
-   "expLevel": 21,
+   "townHallLevel": 6,
+   "expLevel": 22,
    "league": {
     "id": 29000000,
     "name": "Unranked",
