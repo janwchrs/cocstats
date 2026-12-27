@@ -85,10 +85,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 3,
-   "value": 5690,
+   "value": 5691,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 5690",
+   "completionInfo": "Total obstacles removed: 5691",
    "village": "home"
   },
   {
@@ -427,10 +427,10 @@
   {
    "name": "Aggressive Capitalism",
    "stars": 3,
-   "value": 2052825,
+   "value": 2068250,
    "target": 1000000,
    "info": "Loot 1000000 Capital Gold during Raid attacks",
-   "completionInfo": "Total Capital Gold looted: 2052825",
+   "completionInfo": "Total Capital Gold looted: 2068250",
    "village": "clanCapital"
   },
   {
@@ -1101,7 +1101,7 @@
   },
   {
    "name": "Sneezy",
-   "level": 1,
+   "level": 2,
    "maxLevel": 10,
    "village": "home"
   }

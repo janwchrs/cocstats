@@ -2,10 +2,10 @@
  "state": "ongoing",
  "startTime": "20261225T070000.000Z",
  "endTime": "20261228T070000.000Z",
- "capitalTotalLoot": 124327,
- "raidsCompleted": 7,
- "totalAttacks": 104,
- "enemyDistrictsDestroyed": 31,
+ "capitalTotalLoot": 142061,
+ "raidsCompleted": 8,
+ "totalAttacks": 116,
+ "enemyDistrictsDestroyed": 35,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
@@ -16,6 +16,14 @@
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 4944
+  },
+  {
+   "tag": "#CYRJUYL8",
+   "name": "Deal With It",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 9212
   },
   {
    "tag": "#PYLVC9J8",
@@ -120,6 +128,14 @@
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 5828
+  },
+  {
+   "tag": "#LRRV88QP2",
+   "name": "It With Deal",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 8522
   },
   {
    "tag": "#RPUCRJY2Q",
@@ -1313,19 +1329,35 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/sJC0FVWPqFKYDZ6ihtGfTYqlR08xhXti6Cdp0NyS5UQ.png"
     }
    },
-   "attackCount": 14,
+   "attackCount": 16,
    "districtCount": 4,
-   "districtsDestroyed": 3,
+   "districtsDestroyed": 4,
    "districts": [
     {
      "id": 70000000,
      "name": "Capital Peak",
      "districtHallLevel": 4,
-     "destructionPercent": 68,
-     "stars": 1,
-     "attackCount": 4,
-     "totalLooted": 2930,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 6,
+     "totalLooted": 5678,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#LRRV88QP2",
+        "name": "It With Deal"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#LRRV88QP2",
+        "name": "It With Deal"
+       },
+       "destructionPercent": 85,
+       "stars": 1
+      },
       {
        "attacker": {
         "tag": "#LU9QVUCQG",
@@ -1469,6 +1501,147 @@
         "name": "smittz"
        },
        "destructionPercent": 0,
+       "stars": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#2GJQJVVC0",
+    "name": "اسود سوريا",
+    "level": 4,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/soLzsonUkv9kLrdlBEQO_myjfVTnX1Mn0yE1LAvpaGQ.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/soLzsonUkv9kLrdlBEQO_myjfVTnX1Mn0yE1LAvpaGQ.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/soLzsonUkv9kLrdlBEQO_myjfVTnX1Mn0yE1LAvpaGQ.png"
+    }
+   },
+   "attackCount": 10,
+   "districtCount": 4,
+   "districtsDestroyed": 3,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 4,
+     "destructionPercent": 89,
+     "stars": 1,
+     "attackCount": 3,
+     "totalLooted": 4460,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#CYRJUYL8",
+        "name": "Deal With It"
+       },
+       "destructionPercent": 89,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#CYRJUYL8",
+        "name": "Deal With It"
+       },
+       "destructionPercent": 52,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#CYRJUYL8",
+        "name": "Deal With It"
+       },
+       "destructionPercent": 38,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 4110,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#CYRJUYL8",
+        "name": "Deal With It"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#CYRJUYL8",
+        "name": "Deal With It"
+       },
+       "destructionPercent": 40,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 3787,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#CYRJUYL8",
+        "name": "Deal With It"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#LRRV88QP2",
+        "name": "It With Deal"
+       },
+       "destructionPercent": 93,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#LRRV88QP2",
+        "name": "It With Deal"
+       },
+       "destructionPercent": 44,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000003,
+     "name": "Balloon Lagoon",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 2629,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#LRRV88QP2",
+        "name": "It With Deal"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#LRRV88QP2",
+        "name": "It With Deal"
+       },
+       "destructionPercent": 45,
        "stars": 0
       }
      ]

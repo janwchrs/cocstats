@@ -2,10 +2,10 @@
  "state": "ongoing",
  "startTime": "20261225T070000.000Z",
  "endTime": "20261228T070000.000Z",
- "capitalTotalLoot": 257706,
- "raidsCompleted": 4,
- "totalAttacks": 64,
- "enemyDistrictsDestroyed": 22,
+ "capitalTotalLoot": 335739,
+ "raidsCompleted": 5,
+ "totalAttacks": 83,
+ "enemyDistrictsDestroyed": 30,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
@@ -66,12 +66,36 @@
    "capitalResourcesLooted": 23560
   },
   {
+   "tag": "#P0LG9JRGL",
+   "name": "TSCHASDIN",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 21509
+  },
+  {
    "tag": "#8Y2LUYJPU",
    "name": "MaDs",
    "attacks": 6,
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 31381
+  },
+  {
+   "tag": "#PLGQUCGLJ",
+   "name": "jajaja",
+   "attacks": 3,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 15578
+  },
+  {
+   "tag": "#Q9PGY90L8",
+   "name": "Louis",
+   "attacks": 3,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 13100
   },
   {
    "tag": "#G9VRCRULP",
@@ -92,10 +116,18 @@
   {
    "tag": "#GQRJVGRQY",
    "name": "Pizza-Bär",
-   "attacks": 5,
+   "attacks": 6,
    "attackLimit": 5,
    "bonusAttackLimit": 1,
-   "capitalResourcesLooted": 22868
+   "capitalResourcesLooted": 28704
+  },
+  {
+   "tag": "#YRRJ08PLR",
+   "name": "Shadow",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 22010
   }
  ],
  "attackLog": [
@@ -766,18 +798,52 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/Z1VqRX2jmJb2_A8ozF92GfRH3YEy_6DSRKG4YtasMOA.png"
     }
    },
-   "attackCount": 11,
+   "attackCount": 23,
    "districtCount": 9,
-   "districtsDestroyed": 4,
+   "districtsDestroyed": 9,
    "districts": [
     {
      "id": 70000000,
      "name": "Capital Peak",
      "districtHallLevel": 10,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 13910,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#Q9PGY90L8",
+        "name": "Louis"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#Q9PGY90L8",
+        "name": "Louis"
+       },
+       "destructionPercent": 70,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#YRRJ08PLR",
+        "name": "Shadow"
+       },
+       "destructionPercent": 51,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#YRRJ08PLR",
+        "name": "Shadow"
+       },
+       "destructionPercent": 24,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000001,
@@ -899,11 +965,27 @@
      "id": 70000005,
      "name": "Dragon Cliffs",
      "districtHallLevel": 5,
-     "destructionPercent": 47,
-     "stars": 0,
-     "attackCount": 1,
-     "totalLooted": 3985,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11441,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#YRRJ08PLR",
+        "name": "Shadow"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#YRRJ08PLR",
+        "name": "Shadow"
+       },
+       "destructionPercent": 71,
+       "stars": 1
+      },
       {
        "attacker": {
         "tag": "#GJPY9CYC",
@@ -918,11 +1000,19 @@
      "id": 70000006,
      "name": "Golem Quarry",
      "districtHallLevel": 5,
-     "destructionPercent": 52,
-     "stars": 2,
-     "attackCount": 1,
-     "totalLooted": 5915,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 11751,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#GQRJVGRQY",
+        "name": "Pizza-Bär"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
       {
        "attacker": {
         "tag": "#G22P88JVG",
@@ -930,6 +1020,200 @@
        },
        "destructionPercent": 52,
        "stars": 2
+      }
+     ]
+    },
+    {
+     "id": 70000007,
+     "name": "Skeleton Park",
+     "districtHallLevel": 4,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 11603,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#PLGQUCGLJ",
+        "name": "jajaja"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#PLGQUCGLJ",
+        "name": "jajaja"
+       },
+       "destructionPercent": 56,
+       "stars": 2
+      }
+     ]
+    },
+    {
+     "id": 70000008,
+     "name": "Goblin Mines",
+     "districtHallLevel": 4,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11829,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#YRRJ08PLR",
+        "name": "Shadow"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#YRRJ08PLR",
+        "name": "Shadow"
+       },
+       "destructionPercent": 73,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#PLGQUCGLJ",
+        "name": "jajaja"
+       },
+       "destructionPercent": 40,
+       "stars": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#20UU88JJC",
+    "name": "*BLACKHOLE*",
+    "level": 19,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/J0cy_3GOToUupWpfEBOgjHL4qIaVsj8IElaBJQHnjek.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/J0cy_3GOToUupWpfEBOgjHL4qIaVsj8IElaBJQHnjek.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/J0cy_3GOToUupWpfEBOgjHL4qIaVsj8IElaBJQHnjek.png"
+    }
+   },
+   "attackCount": 7,
+   "districtCount": 9,
+   "districtsDestroyed": 3,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 10,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000003,
+     "name": "Balloon Lagoon",
+     "districtHallLevel": 5,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11055,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#P0LG9JRGL",
+        "name": "TSCHASDIN"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#P0LG9JRGL",
+        "name": "TSCHASDIN"
+       },
+       "destructionPercent": 64,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#P0LG9JRGL",
+        "name": "TSCHASDIN"
+       },
+       "destructionPercent": 34,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000004,
+     "name": "Builder's Workshop",
+     "districtHallLevel": 4,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000005,
+     "name": "Dragon Cliffs",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000006,
+     "name": "Golem Quarry",
+     "districtHallLevel": 5,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 10454,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#P0LG9JRGL",
+        "name": "TSCHASDIN"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#P0LG9JRGL",
+        "name": "TSCHASDIN"
+       },
+       "destructionPercent": 82,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#P0LG9JRGL",
+        "name": "TSCHASDIN"
+       },
+       "destructionPercent": 40,
+       "stars": 0
       }
      ]
     },
@@ -946,10 +1230,20 @@
      "id": 70000008,
      "name": "Goblin Mines",
      "districtHallLevel": 4,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 1,
+     "totalLooted": 5890,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#Q9PGY90L8",
+        "name": "Louis"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      }
+     ]
     }
    ]
   }

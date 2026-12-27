@@ -17,7 +17,7 @@
  },
  "clanLevel": 3,
  "clanPoints": 20750,
- "clanBuilderBasePoints": 19339,
+ "clanBuilderBasePoints": 19359,
  "clanCapitalPoints": 824,
  "capitalLeague": {
   "id": 85000004,
@@ -164,7 +164,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/yS8XBv_a_SNtCpcofsWMFaojRNwO504Py7HyDCBCjYU.png"
     }
    },
-   "trophies": 402,
+   "trophies": 419,
    "builderBaseTrophies": 3130,
    "clanRank": 3,
    "previousClanRank": 3,
@@ -377,7 +377,7 @@
     }
    },
    "trophies": 258,
-   "builderBaseTrophies": 2709,
+   "builderBaseTrophies": 2664,
    "clanRank": 7,
    "previousClanRank": 7,
    "donations": 148,
@@ -430,7 +430,7 @@
     }
    },
    "trophies": 248,
-   "builderBaseTrophies": 1014,
+   "builderBaseTrophies": 1051,
    "clanRank": 8,
    "previousClanRank": 8,
    "donations": 78,
@@ -710,7 +710,7 @@
    "name": "princessa",
    "role": "admin",
    "townHallLevel": 11,
-   "expLevel": 99,
+   "expLevel": 100,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1060,8 +1060,8 @@
    "tag": "#R9URP9VG8",
    "name": "Gene",
    "role": "member",
-   "townHallLevel": 7,
-   "expLevel": 39,
+   "townHallLevel": 8,
+   "expLevel": 40,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1131,8 +1131,8 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/CmM-Tihn6ojPGJstmTK_HC-QairrpYLyRhdKhQjkacQ.png"
     }
    },
-   "trophies": 186,
-   "builderBaseTrophies": 1007,
+   "trophies": 256,
+   "builderBaseTrophies": 1077,
    "clanRank": 22,
    "previousClanRank": 22,
    "donations": 22,
@@ -1167,7 +1167,7 @@
    "name": "Cadfael",
    "role": "member",
    "townHallLevel": 8,
-   "expLevel": 38,
+   "expLevel": 39,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1339,7 +1339,7 @@
    "name": "CreePahYT",
    "role": "member",
    "townHallLevel": 7,
-   "expLevel": 18,
+   "expLevel": 19,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1491,7 +1491,7 @@
    "name": "Stormrider",
    "role": "member",
    "townHallLevel": 11,
-   "expLevel": 79,
+   "expLevel": 80,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1663,7 +1663,7 @@
    "name": "smittz",
    "role": "member",
    "townHallLevel": 11,
-   "expLevel": 83,
+   "expLevel": 84,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1681,7 +1681,7 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 2266,
+   "builderBaseTrophies": 2323,
    "clanRank": 35,
    "previousClanRank": 35,
    "donations": 49,
@@ -1855,7 +1855,7 @@
    "name": "Niklas",
    "role": "member",
    "townHallLevel": 6,
-   "expLevel": 27,
+   "expLevel": 28,
    "league": {
     "id": 29000000,
     "name": "Unranked",
