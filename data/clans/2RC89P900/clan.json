@@ -17,7 +17,7 @@
  },
  "clanLevel": 3,
  "clanPoints": 20750,
- "clanBuilderBasePoints": 19347,
+ "clanBuilderBasePoints": 19326,
  "clanCapitalPoints": 824,
  "capitalLeague": {
   "id": 85000004,
@@ -62,7 +62,7 @@
    "builderBaseTrophies": 4207,
    "clanRank": 1,
    "previousClanRank": 1,
-   "donations": 37,
+   "donations": 104,
    "donationsReceived": 0,
    "playerHouse": {
     "elements": [
@@ -324,7 +324,7 @@
     }
    },
    "trophies": 291,
-   "builderBaseTrophies": 1971,
+   "builderBaseTrophies": 1984,
    "clanRank": 6,
    "previousClanRank": 6,
    "donations": 178,
@@ -377,7 +377,7 @@
     }
    },
    "trophies": 258,
-   "builderBaseTrophies": 2802,
+   "builderBaseTrophies": 2753,
    "clanRank": 7,
    "previousClanRank": 8,
    "donations": 148,
@@ -403,8 +403,8 @@
     ]
    },
    "builderBaseLeague": {
-    "id": 44000024,
-    "name": "Iron League II"
+    "id": 44000023,
+    "name": "Iron League III"
    }
   },
   {
@@ -515,12 +515,12 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/lzneKpnJ_ADL1Xb1rceH7-svqRN1UaLnI7ldd8BbyxI.png"
     }
    },
-   "trophies": 332,
+   "trophies": 372,
    "builderBaseTrophies": 1442,
    "clanRank": 10,
    "previousClanRank": 10,
    "donations": 11,
-   "donationsReceived": 238,
+   "donationsReceived": 305,
    "playerHouse": {
     "elements": [
      {
@@ -780,7 +780,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/7Alm6gwA1lYoRn5m8vrXAfbTKIK2fFU7OxfYhYwWJYM.png"
     }
    },
-   "trophies": 230,
+   "trophies": 239,
    "builderBaseTrophies": 1981,
    "clanRank": 15,
    "previousClanRank": 15,
@@ -1253,7 +1253,7 @@
    "name": "Mikelklops",
    "role": "member",
    "townHallLevel": 7,
-   "expLevel": 33,
+   "expLevel": 34,
    "league": {
     "id": 29000000,
     "name": "Unranked",

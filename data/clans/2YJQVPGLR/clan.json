@@ -17,7 +17,7 @@
  },
  "clanLevel": 19,
  "clanPoints": 78400,
- "clanBuilderBasePoints": 33732,
+ "clanBuilderBasePoints": 33736,
  "clanCapitalPoints": 2448,
  "capitalLeague": {
   "id": 85000012,
@@ -64,7 +64,7 @@
    "clanRank": 1,
    "previousClanRank": 1,
    "donations": 1354,
-   "donationsReceived": 2738,
+   "donationsReceived": 2802,
    "playerHouse": {
     "elements": [
      {
@@ -117,7 +117,7 @@
    "builderBaseTrophies": 4267,
    "clanRank": 2,
    "previousClanRank": 2,
-   "donations": 1448,
+   "donations": 1512,
    "donationsReceived": 609,
    "playerHouse": {
     "elements": [
@@ -1387,7 +1387,7 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 2772,
+   "builderBaseTrophies": 2805,
    "clanRank": 26,
    "previousClanRank": 26,
    "donations": 0,
@@ -1413,8 +1413,8 @@
     ]
    },
    "builderBaseLeague": {
-    "id": 44000023,
-    "name": "Iron League III"
+    "id": 44000024,
+    "name": "Iron League II"
    }
   },
   {
