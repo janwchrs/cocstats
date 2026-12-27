@@ -2,10 +2,10 @@
  "state": "ongoing",
  "startTime": "20261225T070000.000Z",
  "endTime": "20261228T070000.000Z",
- "capitalTotalLoot": 335739,
+ "capitalTotalLoot": 345965,
  "raidsCompleted": 5,
- "totalAttacks": 83,
- "enemyDistrictsDestroyed": 30,
+ "totalAttacks": 85,
+ "enemyDistrictsDestroyed": 31,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
@@ -92,10 +92,10 @@
   {
    "tag": "#Q9PGY90L8",
    "name": "Louis",
-   "attacks": 3,
+   "attacks": 5,
    "attackLimit": 5,
    "bonusAttackLimit": 1,
-   "capitalResourcesLooted": 13100
+   "capitalResourcesLooted": 23326
   },
   {
    "tag": "#G9VRCRULP",
@@ -1098,9 +1098,9 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/J0cy_3GOToUupWpfEBOgjHL4qIaVsj8IElaBJQHnjek.png"
     }
    },
-   "attackCount": 7,
+   "attackCount": 9,
    "districtCount": 9,
-   "districtsDestroyed": 3,
+   "districtsDestroyed": 4,
    "districts": [
     {
      "id": 70000000,
@@ -1221,10 +1221,28 @@
      "id": 70000007,
      "name": "Skeleton Park",
      "districtHallLevel": 4,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 10226,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#Q9PGY90L8",
+        "name": "Louis"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#Q9PGY90L8",
+        "name": "Louis"
+       },
+       "destructionPercent": 66,
+       "stars": 2
+      }
+     ]
     },
     {
      "id": 70000008,
@@ -1926,6 +1944,114 @@
        "stars": 0
       }
      ]
+    }
+   ]
+  },
+  {
+   "attacker": {
+    "tag": "#VRVCYLR",
+    "name": "UnityOne",
+    "level": 35,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/1HJL9Vnw25bTUDx5dR4N9wtfPZyKLe9ILBsajfTJwQs.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/1HJL9Vnw25bTUDx5dR4N9wtfPZyKLe9ILBsajfTJwQs.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/1HJL9Vnw25bTUDx5dR4N9wtfPZyKLe9ILBsajfTJwQs.png"
+    }
+   },
+   "attackCount": 1,
+   "districtCount": 9,
+   "districtsDestroyed": 0,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 10,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000003,
+     "name": "Balloon Lagoon",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000004,
+     "name": "Builder's Workshop",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000005,
+     "name": "Dragon Cliffs",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000006,
+     "name": "Golem Quarry",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000007,
+     "name": "Skeleton Park",
+     "districtHallLevel": 4,
+     "destructionPercent": 45,
+     "stars": 1,
+     "attackCount": 1,
+     "totalLooted": 4545,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#YVY29L9P",
+        "name": "The Destroyer"
+       },
+       "destructionPercent": 45,
+       "stars": 1
+      }
+     ]
+    },
+    {
+     "id": 70000008,
+     "name": "Goblin Mines",
+     "districtHallLevel": 4,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
     }
    ]
   }

@@ -2,7 +2,7 @@
  "tag": "#RYCJ9QCC9",
  "name": "DonJaw",
  "townHallLevel": 9,
- "expLevel": 59,
+ "expLevel": 60,
  "trophies": 239,
  "bestTrophies": 303,
  "warStars": 3,
@@ -15,7 +15,7 @@
  "warPreference": "in",
  "donations": 53,
  "donationsReceived": 134,
- "clanCapitalContributions": 44657,
+ "clanCapitalContributions": 57778,
  "clan": {
   "tag": "#2RC89P900",
   "name": "Neo Sunrise",
@@ -73,10 +73,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 2,
-   "value": 359,
+   "value": 361,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 359",
+   "completionInfo": "Total obstacles removed: 361",
    "village": "home"
   },
   {
@@ -415,19 +415,19 @@
   {
    "name": "Aggressive Capitalism",
    "stars": 1,
-   "value": 25505,
+   "value": 36415,
    "target": 250000,
    "info": "Loot 250000 Capital Gold during Raid attacks",
-   "completionInfo": "Total Capital Gold looted: 25505",
+   "completionInfo": "Total Capital Gold looted: 36415",
    "village": "clanCapital"
   },
   {
    "name": "Most Valuable Clanmate",
    "stars": 1,
-   "value": 44657,
+   "value": 57778,
    "target": 500000,
    "info": "Contribute 500000 Capital Gold to upgrades in the Clan Capital",
-   "completionInfo": "Total Capital Gold contributed: 44657",
+   "completionInfo": "Total Capital Gold contributed: 57778",
    "village": "clanCapital"
   },
   {

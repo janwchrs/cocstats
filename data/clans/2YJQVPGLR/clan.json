@@ -17,7 +17,7 @@
  },
  "clanLevel": 19,
  "clanPoints": 78400,
- "clanBuilderBasePoints": 33598,
+ "clanBuilderBasePoints": 33740,
  "clanCapitalPoints": 2448,
  "capitalLeague": {
   "id": 85000012,
@@ -34,7 +34,7 @@
   "id": 48000012,
   "name": "Crystal League I"
  },
- "members": 41,
+ "members": 42,
  "memberList": [
   {
    "tag": "#G22P88JVG",
@@ -59,7 +59,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
     }
    },
-   "trophies": 875,
+   "trophies": 893,
    "builderBaseTrophies": 3782,
    "clanRank": 1,
    "previousClanRank": 1,
@@ -166,7 +166,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
     }
    },
-   "trophies": 351,
+   "trophies": 363,
    "builderBaseTrophies": 3730,
    "clanRank": 3,
    "previousClanRank": 3,
@@ -537,7 +537,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
     }
    },
-   "trophies": 561,
+   "trophies": 590,
    "builderBaseTrophies": 3331,
    "clanRank": 10,
    "previousClanRank": 10,
@@ -1557,6 +1557,59 @@
    }
   },
   {
+   "tag": "#GR9002GC",
+   "name": "Dennis",
+   "role": "member",
+   "townHallLevel": 19,
+   "expLevel": 249,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png"
+    }
+   },
+   "trophies": 0,
+   "builderBaseTrophies": 2582,
+   "clanRank": 30,
+   "previousClanRank": 0,
+   "donations": 0,
+   "donationsReceived": 0,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000001
+     },
+     {
+      "type": "walls",
+      "id": 82000049
+     },
+     {
+      "type": "roof",
+      "id": 82000010
+     },
+     {
+      "type": "decoration",
+      "id": 82000061
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000022,
+    "name": "Brass League I"
+   }
+  },
+  {
    "tag": "#9J9JRGRG8",
    "name": "Ghost Winner",
    "role": "admin",
@@ -1580,7 +1633,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 4764,
-   "clanRank": 30,
+   "clanRank": 31,
    "previousClanRank": 31,
    "donations": 121,
    "donationsReceived": 440,
@@ -1633,7 +1686,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 996,
-   "clanRank": 31,
+   "clanRank": 32,
    "previousClanRank": 32,
    "donations": 0,
    "donationsReceived": 0,
@@ -1686,7 +1739,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 2585,
-   "clanRank": 32,
+   "clanRank": 33,
    "previousClanRank": 33,
    "donations": 0,
    "donationsReceived": 0,
@@ -1739,7 +1792,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 2607,
-   "clanRank": 33,
+   "clanRank": 34,
    "previousClanRank": 34,
    "donations": 0,
    "donationsReceived": 0,
@@ -1793,7 +1846,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 4190,
-   "clanRank": 34,
+   "clanRank": 35,
    "previousClanRank": 35,
    "donations": 284,
    "donationsReceived": 64,
@@ -1847,7 +1900,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 3539,
-   "clanRank": 35,
+   "clanRank": 36,
    "previousClanRank": 36,
    "donations": 0,
    "donationsReceived": 0,
@@ -1900,7 +1953,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 3400,
-   "clanRank": 36,
+   "clanRank": 37,
    "previousClanRank": 37,
    "donations": 0,
    "donationsReceived": 0,
@@ -1953,7 +2006,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 2702,
-   "clanRank": 37,
+   "clanRank": 38,
    "previousClanRank": 38,
    "donations": 0,
    "donationsReceived": 0,
@@ -2006,7 +2059,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 2504,
-   "clanRank": 38,
+   "clanRank": 39,
    "previousClanRank": 39,
    "donations": 0,
    "donationsReceived": 0,
@@ -2059,7 +2112,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 2974,
-   "clanRank": 39,
+   "clanRank": 40,
    "previousClanRank": 40,
    "donations": 0,
    "donationsReceived": 0,
@@ -2112,7 +2165,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 2647,
-   "clanRank": 40,
+   "clanRank": 41,
    "previousClanRank": 41,
    "donations": 203,
    "donationsReceived": 0,
@@ -2165,7 +2218,7 @@
    },
    "trophies": 0,
    "builderBaseTrophies": 2410,
-   "clanRank": 41,
+   "clanRank": 42,
    "previousClanRank": 42,
    "donations": 0,
    "donationsReceived": 0,

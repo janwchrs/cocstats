@@ -2,20 +2,20 @@
  "state": "ongoing",
  "startTime": "20261225T070000.000Z",
  "endTime": "20261228T070000.000Z",
- "capitalTotalLoot": 142061,
- "raidsCompleted": 8,
- "totalAttacks": 116,
- "enemyDistrictsDestroyed": 35,
+ "capitalTotalLoot": 154474,
+ "raidsCompleted": 9,
+ "totalAttacks": 124,
+ "enemyDistrictsDestroyed": 38,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
   {
    "tag": "#C0J8QL0R",
    "name": "nuja",
-   "attacks": 4,
+   "attacks": 6,
    "attackLimit": 5,
    "bonusAttackLimit": 1,
-   "capitalResourcesLooted": 4944
+   "capitalResourcesLooted": 6336
   },
   {
    "tag": "#CYRJUYL8",
@@ -120,6 +120,14 @@
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 6215
+  },
+  {
+   "tag": "#RYCJ9QCC9",
+   "name": "DonJaw",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 11021
   },
   {
    "tag": "#RYJL80R00",
@@ -1518,19 +1526,35 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/soLzsonUkv9kLrdlBEQO_myjfVTnX1Mn0yE1LAvpaGQ.png"
     }
    },
-   "attackCount": 10,
+   "attackCount": 12,
    "districtCount": 4,
-   "districtsDestroyed": 3,
+   "districtsDestroyed": 4,
    "districts": [
     {
      "id": 70000000,
      "name": "Capital Peak",
      "districtHallLevel": 4,
-     "destructionPercent": 89,
-     "stars": 1,
-     "attackCount": 3,
-     "totalLooted": 4460,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 5,
+     "totalLooted": 5852,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#C0J8QL0R",
+        "name": "nuja"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#C0J8QL0R",
+        "name": "nuja"
+       },
+       "destructionPercent": 97,
+       "stars": 2
+      },
       {
        "attacker": {
         "tag": "#CYRJUYL8",
@@ -1643,6 +1667,113 @@
        },
        "destructionPercent": 45,
        "stars": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#2R0QP0JGR",
+    "name": "kurdistan",
+    "level": 6,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/-sVrHOrgMo272AO4U9N44Ci1JHq6_bqFWH4dbytLPbI.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/-sVrHOrgMo272AO4U9N44Ci1JHq6_bqFWH4dbytLPbI.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/-sVrHOrgMo272AO4U9N44Ci1JHq6_bqFWH4dbytLPbI.png"
+    }
+   },
+   "attackCount": 6,
+   "districtCount": 4,
+   "districtsDestroyed": 2,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 4,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 4026,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 38,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 3605,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 37,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000003,
+     "name": "Balloon Lagoon",
+     "districtHallLevel": 1,
+     "destructionPercent": 80,
+     "stars": 2,
+     "attackCount": 2,
+     "totalLooted": 3390,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 80,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#RYCJ9QCC9",
+        "name": "DonJaw"
+       },
+       "destructionPercent": 45,
+       "stars": 1
       }
      ]
     }

@@ -17,7 +17,7 @@
  },
  "clanLevel": 3,
  "clanPoints": 20750,
- "clanBuilderBasePoints": 19359,
+ "clanBuilderBasePoints": 19472,
  "clanCapitalPoints": 824,
  "capitalLeague": {
   "id": 85000004,
@@ -62,7 +62,7 @@
    "builderBaseTrophies": 4207,
    "clanRank": 1,
    "previousClanRank": 1,
-   "donations": 171,
+   "donations": 238,
    "donationsReceived": 0,
    "playerHouse": {
     "elements": [
@@ -462,8 +462,8 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/ieEdz9Mqbo7g9iJfXwTnIh7Iwz-37aPEmWma1ENEwXE.png"
     }
    },
-   "trophies": 114,
-   "builderBaseTrophies": 2774,
+   "trophies": 190,
+   "builderBaseTrophies": 2894,
    "clanRank": 9,
    "previousClanRank": 9,
    "donations": 204,
@@ -489,8 +489,8 @@
     ]
    },
    "builderBaseLeague": {
-    "id": 44000023,
-    "name": "Iron League III"
+    "id": 44000024,
+    "name": "Iron League II"
    }
   },
   {
@@ -763,7 +763,7 @@
    "name": "DonJaw",
    "role": "member",
    "townHallLevel": 9,
-   "expLevel": 59,
+   "expLevel": 60,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1079,7 +1079,7 @@
     }
    },
    "trophies": 267,
-   "builderBaseTrophies": 1017,
+   "builderBaseTrophies": 1141,
    "clanRank": 21,
    "previousClanRank": 21,
    "donations": 21,
@@ -1105,8 +1105,8 @@
     ]
    },
    "builderBaseLeague": {
-    "id": 44000010,
-    "name": "Stone League V"
+    "id": 44000011,
+    "name": "Stone League IV"
    }
   },
   {
@@ -1185,7 +1185,7 @@
     }
    },
    "trophies": 78,
-   "builderBaseTrophies": 1308,
+   "builderBaseTrophies": 1387,
    "clanRank": 23,
    "previousClanRank": 23,
    "donations": 86,
@@ -1681,11 +1681,11 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 2323,
+   "builderBaseTrophies": 2363,
    "clanRank": 35,
    "previousClanRank": 35,
    "donations": 49,
-   "donationsReceived": 335,
+   "donationsReceived": 402,
    "playerHouse": {
     "elements": [
      {
