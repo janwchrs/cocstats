@@ -2,10 +2,10 @@
  "state": "ongoing",
  "startTime": "20261225T070000.000Z",
  "endTime": "20261228T070000.000Z",
- "capitalTotalLoot": 345965,
+ "capitalTotalLoot": 384460,
  "raidsCompleted": 5,
- "totalAttacks": 85,
- "enemyDistrictsDestroyed": 31,
+ "totalAttacks": 94,
+ "enemyDistrictsDestroyed": 35,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
@@ -32,6 +32,14 @@
    "attackLimit": 5,
    "bonusAttackLimit": 0,
    "capitalResourcesLooted": 20350
+  },
+  {
+   "tag": "#GG9VVRUJ0",
+   "name": "LordGünther",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 26891
   },
   {
    "tag": "#GYJ0LULJP",
@@ -84,10 +92,10 @@
   {
    "tag": "#PLGQUCGLJ",
    "name": "jajaja",
-   "attacks": 3,
+   "attacks": 6,
    "attackLimit": 5,
    "bonusAttackLimit": 1,
-   "capitalResourcesLooted": 15578
+   "capitalResourcesLooted": 27182
   },
   {
    "tag": "#Q9PGY90L8",
@@ -1098,9 +1106,9 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/J0cy_3GOToUupWpfEBOgjHL4qIaVsj8IElaBJQHnjek.png"
     }
    },
-   "attackCount": 9,
+   "attackCount": 18,
    "districtCount": 9,
-   "districtsDestroyed": 4,
+   "districtsDestroyed": 8,
    "districts": [
     {
      "id": 70000000,
@@ -1115,19 +1123,63 @@
      "id": 70000001,
      "name": "Barbarian Camp",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11604,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#PLGQUCGLJ",
+        "name": "jajaja"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#PLGQUCGLJ",
+        "name": "jajaja"
+       },
+       "destructionPercent": 74,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#PLGQUCGLJ",
+        "name": "jajaja"
+       },
+       "destructionPercent": 25,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000002,
      "name": "Wizard Valley",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 9563,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#GG9VVRUJ0",
+        "name": "LordGünther"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#GG9VVRUJ0",
+        "name": "LordGünther"
+       },
+       "destructionPercent": 56,
+       "stars": 1
+      }
+     ]
     },
     {
      "id": 70000003,
@@ -1168,19 +1220,55 @@
      "id": 70000004,
      "name": "Builder's Workshop",
      "districtHallLevel": 4,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 8163,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#GG9VVRUJ0",
+        "name": "LordGünther"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#GG9VVRUJ0",
+        "name": "LordGünther"
+       },
+       "destructionPercent": 64,
+       "stars": 1
+      }
+     ]
     },
     {
      "id": 70000005,
      "name": "Dragon Cliffs",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 9165,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#GG9VVRUJ0",
+        "name": "LordGünther"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#GG9VVRUJ0",
+        "name": "LordGünther"
+       },
+       "destructionPercent": 56,
+       "stars": 2
+      }
+     ]
     },
     {
      "id": 70000006,
@@ -1958,9 +2046,9 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/1HJL9Vnw25bTUDx5dR4N9wtfPZyKLe9ILBsajfTJwQs.png"
     }
    },
-   "attackCount": 1,
+   "attackCount": 7,
    "districtCount": 9,
-   "districtsDestroyed": 0,
+   "districtsDestroyed": 2,
    "districts": [
     {
      "id": 70000000,
@@ -1993,10 +2081,28 @@
      "id": 70000003,
      "name": "Balloon Lagoon",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 10804,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#J2YCRPP0",
+        "name": "moo"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#J2YCRPP0",
+        "name": "moo"
+       },
+       "destructionPercent": 50,
+       "stars": 2
+      }
+     ]
     },
     {
      "id": 70000004,
@@ -2020,20 +2126,54 @@
      "id": 70000006,
      "name": "Golem Quarry",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11434,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#J2YCRPP0",
+        "name": "moo"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#J2YCRPP0",
+        "name": "moo"
+       },
+       "destructionPercent": 94,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#J2YCRPP0",
+        "name": "moo"
+       },
+       "destructionPercent": 48,
+       "stars": 1
+      }
+     ]
     },
     {
      "id": 70000007,
      "name": "Skeleton Park",
      "districtHallLevel": 4,
-     "destructionPercent": 45,
-     "stars": 1,
-     "attackCount": 1,
-     "totalLooted": 4545,
+     "destructionPercent": 87,
+     "stars": 2,
+     "attackCount": 2,
+     "totalLooted": 9430,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#J2YCRPP0",
+        "name": "moo"
+       },
+       "destructionPercent": 87,
+       "stars": 2
+      },
       {
        "attacker": {
         "tag": "#YVY29L9P",

@@ -17,7 +17,7 @@
  },
  "clanLevel": 3,
  "clanPoints": 20750,
- "clanBuilderBasePoints": 19472,
+ "clanBuilderBasePoints": 19464,
  "clanCapitalPoints": 824,
  "capitalLeague": {
   "id": 85000004,
@@ -164,7 +164,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/yS8XBv_a_SNtCpcofsWMFaojRNwO504Py7HyDCBCjYU.png"
     }
    },
-   "trophies": 419,
+   "trophies": 433,
    "builderBaseTrophies": 3130,
    "clanRank": 3,
    "previousClanRank": 3,
@@ -270,7 +270,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/a3zg3PSqri2WrWD8tGzKs0hJ5OrND1Rx1SJ45f5O0gE.png"
     }
    },
-   "trophies": 458,
+   "trophies": 476,
    "builderBaseTrophies": 2510,
    "clanRank": 5,
    "previousClanRank": 5,
@@ -359,7 +359,7 @@
    "name": "Werner",
    "role": "member",
    "townHallLevel": 11,
-   "expLevel": 104,
+   "expLevel": 105,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -377,7 +377,7 @@
     }
    },
    "trophies": 258,
-   "builderBaseTrophies": 2664,
+   "builderBaseTrophies": 2681,
    "clanRank": 7,
    "previousClanRank": 7,
    "donations": 148,
@@ -1253,7 +1253,7 @@
    "name": "Mikelklops",
    "role": "member",
    "townHallLevel": 7,
-   "expLevel": 34,
+   "expLevel": 35,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1681,7 +1681,7 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 2363,
+   "builderBaseTrophies": 2330,
    "clanRank": 35,
    "previousClanRank": 35,
    "donations": 49,
