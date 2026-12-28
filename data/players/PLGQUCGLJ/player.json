@@ -4,7 +4,7 @@
  "townHallLevel": 17,
  "townHallWeaponLevel": 1,
  "expLevel": 213,
- "trophies": 338,
+ "trophies": 0,
  "bestTrophies": 5073,
  "warStars": 283,
  "attackWins": 0,
@@ -14,8 +14,8 @@
  "bestBuilderBaseTrophies": 5119,
  "role": "member",
  "warPreference": "in",
- "donations": 98,
- "donationsReceived": 429,
+ "donations": 0,
+ "donationsReceived": 0,
  "clanCapitalContributions": 2447967,
  "clan": {
   "tag": "#2YJQVPGLR",
@@ -47,13 +47,13 @@
    "trophies": 5011
   },
   "currentSeason": {
-   "trophies": 338
+   "trophies": 0
   }
  },
- "currentLeagueGroupTag": "#9YYR2RR",
- "currentLeagueSeasonId": 1797829200,
- "previousLeagueGroupTag": "#9PCJ9C8",
- "previousLeagueSeasonId": 1797224400,
+ "currentLeagueGroupTag": "#9YV2Q99",
+ "currentLeagueSeasonId": 1798434000,
+ "previousLeagueGroupTag": "#9YYR2RR",
+ "previousLeagueSeasonId": 1797829200,
  "achievements": [
   {
    "name": "Bigger Coffers",

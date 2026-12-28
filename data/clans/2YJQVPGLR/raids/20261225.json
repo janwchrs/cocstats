@@ -1,13 +1,13 @@
 {
- "state": "ongoing",
+ "state": "ended",
  "startTime": "20261225T070000.000Z",
  "endTime": "20261228T070000.000Z",
  "capitalTotalLoot": 384460,
  "raidsCompleted": 5,
  "totalAttacks": 94,
  "enemyDistrictsDestroyed": 35,
- "offensiveReward": 0,
- "defensiveReward": 0,
+ "offensiveReward": 198,
+ "defensiveReward": 213,
  "members": [
   {
    "tag": "#G9CC8YGLP",
@@ -2046,9 +2046,9 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/1HJL9Vnw25bTUDx5dR4N9wtfPZyKLe9ILBsajfTJwQs.png"
     }
    },
-   "attackCount": 7,
+   "attackCount": 13,
    "districtCount": 9,
-   "districtsDestroyed": 2,
+   "districtsDestroyed": 5,
    "districts": [
     {
      "id": 70000000,
@@ -2063,10 +2063,36 @@
      "id": 70000001,
      "name": "Barbarian Camp",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11874,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#2JQJU20YR",
+        "name": "Spartan"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#2JQJU20YR",
+        "name": "Spartan"
+       },
+       "destructionPercent": 77,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#2JQJU20YR",
+        "name": "Spartan"
+       },
+       "destructionPercent": 37,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000002,
@@ -2108,10 +2134,28 @@
      "id": 70000004,
      "name": "Builder's Workshop",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 11182,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#2JQJU20YR",
+        "name": "Spartan"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#2JQJU20YR",
+        "name": "Spartan"
+       },
+       "destructionPercent": 60,
+       "stars": 1
+      }
+     ]
     },
     {
      "id": 70000005,
@@ -2161,11 +2205,19 @@
      "id": 70000007,
      "name": "Skeleton Park",
      "districtHallLevel": 4,
-     "destructionPercent": 87,
-     "stars": 2,
-     "attackCount": 2,
-     "totalLooted": 9430,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 12071,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#2JQJU20YR",
+        "name": "Spartan"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
       {
        "attacker": {
         "tag": "#J2YCRPP0",
