@@ -175,10 +175,10 @@
   {
    "name": "Unbreakable",
    "stars": 2,
-   "value": 462,
+   "value": 463,
    "target": 500,
    "info": "Successfully defend against 500 attacks",
-   "completionInfo": "Total defenses won: 462",
+   "completionInfo": "Total defenses won: 463",
    "village": "home"
   },
   {
