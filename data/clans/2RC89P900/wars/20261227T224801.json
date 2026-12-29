@@ -24,14 +24,14 @@
     "name": "Marco",
     "townhallLevel": 14,
     "mapPosition": 1,
-    "opponentAttacks": 1,
+    "opponentAttacks": 2,
     "bestOpponentAttack": {
-     "attackerTag": "#GLC9V0RPY",
+     "attackerTag": "#UJ82UP2G",
      "defenderTag": "#PYLVC9J8",
      "stars": 1,
-     "destructionPercentage": 61,
-     "order": 12,
-     "duration": 101
+     "destructionPercentage": 77,
+     "order": 21,
+     "duration": 114
     }
    },
    {
@@ -203,7 +203,15 @@
       "duration": 47
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#QCJ8888YJ",
+     "defenderTag": "#RPVY9RCRV",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 22,
+     "duration": 96
+    }
    },
    {
     "tag": "#90CU9LC2Q",
@@ -228,7 +236,15 @@
       "duration": 149
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#UJ82UP2G",
+     "defenderTag": "#90CU9LC2Q",
+     "stars": 1,
+     "destructionPercentage": 88,
+     "order": 20,
+     "duration": 152
+    }
    },
    {
     "tag": "#QL0ULQVQQ",
@@ -253,7 +269,15 @@
       "duration": 64
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#QCJ8888YJ",
+     "defenderTag": "#QL0ULQVQQ",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 23,
+     "duration": 85
+    }
    }
   ]
  },
@@ -266,9 +290,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/S05h7I0fdo9cYSOjZdcysRCjyTGTplIN6VV13sVhUlo.png"
   },
   "clanLevel": 2,
-  "attacks": 6,
-  "stars": 15,
-  "destructionPercentage": 54.4,
+  "attacks": 10,
+  "stars": 22,
+  "destructionPercentage": 84.8,
   "members": [
    {
     "tag": "#R9CJ09GVV",
@@ -290,6 +314,24 @@
     "name": "MAN OF STEEL",
     "townhallLevel": 14,
     "mapPosition": 2,
+    "attacks": [
+     {
+      "attackerTag": "#UJ82UP2G",
+      "defenderTag": "#90CU9LC2Q",
+      "stars": 1,
+      "destructionPercentage": 88,
+      "order": 20,
+      "duration": 152
+     },
+     {
+      "attackerTag": "#UJ82UP2G",
+      "defenderTag": "#PYLVC9J8",
+      "stars": 1,
+      "destructionPercentage": 77,
+      "order": 21,
+      "duration": 114
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#90CU9LC2Q",
@@ -320,6 +362,24 @@
     "name": "princebirn",
     "townhallLevel": 14,
     "mapPosition": 4,
+    "attacks": [
+     {
+      "attackerTag": "#QCJ8888YJ",
+      "defenderTag": "#RPVY9RCRV",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 22,
+      "duration": 96
+     },
+     {
+      "attackerTag": "#QCJ8888YJ",
+      "defenderTag": "#QL0ULQVQQ",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 23,
+      "duration": 85
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#LU9QVUCQG",
