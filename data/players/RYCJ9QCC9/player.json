@@ -9,7 +9,7 @@
  "attackWins": 0,
  "defenseWins": 0,
  "builderHallLevel": 7,
- "builderBaseTrophies": 1976,
+ "builderBaseTrophies": 1940,
  "bestBuilderBaseTrophies": 2089,
  "role": "member",
  "warPreference": "in",
@@ -73,10 +73,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 2,
-   "value": 409,
+   "value": 410,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 409",
+   "completionInfo": "Total obstacles removed: 410",
    "village": "home"
   },
   {
@@ -289,10 +289,10 @@
   {
    "name": "Un-Build It",
    "stars": 2,
-   "value": 206,
+   "value": 209,
    "target": 2000,
    "info": "Destroy 2000 Builder Halls in Builder Battles",
-   "completionInfo": "Total Builder Halls destroyed: 206",
+   "completionInfo": "Total Builder Halls destroyed: 209",
    "village": "builderBase"
   },
   {
@@ -361,10 +361,10 @@
   {
    "name": "Well Seasoned",
    "stars": 2,
-   "value": 16990,
+   "value": 17440,
    "target": 50000,
    "info": "Earn 50000 points in Season Challenges",
-   "completionInfo": "Total Season Challenges points: 16990",
+   "completionInfo": "Total Season Challenges points: 17440",
    "village": "home"
   },
   {
@@ -851,14 +851,14 @@
    "maxLevel": 115,
    "equipment": [
     {
-     "name": "Invisibility Vial",
-     "level": 9,
-     "maxLevel": 18,
+     "name": "Frozen Arrow",
+     "level": 6,
+     "maxLevel": 27,
      "village": "home"
     },
     {
-     "name": "Archer Puppet",
-     "level": 2,
+     "name": "Invisibility Vial",
+     "level": 9,
      "maxLevel": 18,
      "village": "home"
     }
@@ -873,7 +873,7 @@
   },
   {
    "name": "Minion Prince",
-   "level": 7,
+   "level": 8,
    "maxLevel": 100,
    "equipment": [
     {
@@ -896,6 +896,12 @@
   {
    "name": "Giant Gauntlet",
    "level": 8,
+   "maxLevel": 27,
+   "village": "home"
+  },
+  {
+   "name": "Frozen Arrow",
+   "level": 6,
    "maxLevel": 27,
    "village": "home"
   },
