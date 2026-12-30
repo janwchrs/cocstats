@@ -17,7 +17,7 @@
  },
  "clanLevel": 4,
  "clanPoints": 22050,
- "clanBuilderBasePoints": 19518,
+ "clanBuilderBasePoints": 19501,
  "clanCapitalPoints": 974,
  "capitalLeague": {
   "id": 85000004,
@@ -164,7 +164,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/yS8XBv_a_SNtCpcofsWMFaojRNwO504Py7HyDCBCjYU.png"
     }
    },
-   "trophies": 122,
+   "trophies": 180,
    "builderBaseTrophies": 3131,
    "clanRank": 3,
    "previousClanRank": 3,
@@ -323,7 +323,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/XazuJHG2wjBq39KEA4g4hh1nKJQwVO0fRoVDPHvWwAY.png"
     }
    },
-   "trophies": 126,
+   "trophies": 225,
    "builderBaseTrophies": 1051,
    "clanRank": 6,
    "previousClanRank": 6,
@@ -356,7 +356,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/XazuJHG2wjBq39KEA4g4hh1nKJQwVO0fRoVDPHvWwAY.png"
     }
    },
-   "trophies": 0,
+   "trophies": 40,
    "builderBaseTrophies": 2100,
    "clanRank": 7,
    "previousClanRank": 7,
@@ -462,7 +462,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/ieEdz9Mqbo7g9iJfXwTnIh7Iwz-37aPEmWma1ENEwXE.png"
     }
    },
-   "trophies": 14,
+   "trophies": 43,
    "builderBaseTrophies": 2880,
    "clanRank": 9,
    "previousClanRank": 9,
@@ -834,7 +834,7 @@
     }
    },
    "trophies": 57,
-   "builderBaseTrophies": 1994,
+   "builderBaseTrophies": 2017,
    "clanRank": 16,
    "previousClanRank": 16,
    "donations": 0,
@@ -860,8 +860,8 @@
     ]
    },
    "builderBaseLeague": {
-    "id": 44000019,
-    "name": "Copper League I"
+    "id": 44000020,
+    "name": "Brass League III"
    }
   },
   {
@@ -886,7 +886,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/CoTrW7nhyiNIDCI4WHUK-0BuhOxibwd_tfASdtmMWFE.png"
     }
    },
-   "trophies": 51,
+   "trophies": 179,
    "builderBaseTrophies": 181,
    "clanRank": 17,
    "previousClanRank": 18,
@@ -1008,7 +1008,7 @@
    "name": "Gene",
    "role": "member",
    "townHallLevel": 8,
-   "expLevel": 42,
+   "expLevel": 43,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1026,7 +1026,7 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 1237,
+   "builderBaseTrophies": 1249,
    "clanRank": 20,
    "previousClanRank": 20,
    "donations": 0,
@@ -1060,8 +1060,8 @@
    "tag": "#RYJL80R00",
    "name": "Bömuslus",
    "role": "member",
-   "townHallLevel": 7,
-   "expLevel": 32,
+   "townHallLevel": 8,
+   "expLevel": 33,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1220,7 +1220,7 @@
    "name": "4tgt-16",
    "role": "member",
    "townHallLevel": 7,
-   "expLevel": 34,
+   "expLevel": 35,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1356,7 +1356,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/CiSJYHyhMuloCpIIJ3n5-xCnRWrEd9vcq_zu6Ahkl3o.png"
     }
    },
-   "trophies": 46,
+   "trophies": 86,
    "builderBaseTrophies": 271,
    "clanRank": 27,
    "previousClanRank": 39,
@@ -1378,7 +1378,7 @@
      },
      {
       "type": "decoration",
-      "id": 82000063
+      "id": 82000060
      }
     ]
    },
@@ -1734,7 +1734,7 @@
     }
    },
    "trophies": 0,
-   "builderBaseTrophies": 2283,
+   "builderBaseTrophies": 2234,
    "clanRank": 36,
    "previousClanRank": 35,
    "donations": 0,
