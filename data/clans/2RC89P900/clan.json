@@ -17,7 +17,7 @@
  },
  "clanLevel": 4,
  "clanPoints": 22050,
- "clanBuilderBasePoints": 19547,
+ "clanBuilderBasePoints": 19518,
  "clanCapitalPoints": 974,
  "capitalLeague": {
   "id": 85000004,
@@ -25,8 +25,8 @@
  },
  "requiredTrophies": 0,
  "warFrequency": "always",
- "warWinStreak": 3,
- "warWins": 10,
+ "warWinStreak": 4,
+ "warWins": 11,
  "warTies": 1,
  "warLosses": 7,
  "isWarLogPublic": true,
@@ -146,7 +146,7 @@
    "tag": "#PYLVC9J8",
    "name": "Marco",
    "role": "leader",
-   "townHallLevel": 14,
+   "townHallLevel": 15,
    "expLevel": 193,
    "league": {
     "id": 29000000,
@@ -409,8 +409,8 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/3kJYaYpDwKF8AEkwRLkm-947_t2mAhpEQcZJYulPPIA.png"
     }
    },
-   "trophies": 110,
-   "builderBaseTrophies": 2736,
+   "trophies": 190,
+   "builderBaseTrophies": 2678,
    "clanRank": 8,
    "previousClanRank": 8,
    "donations": 0,
@@ -975,7 +975,7 @@
    "trophies": 63,
    "builderBaseTrophies": 1068,
    "clanRank": 19,
-   "previousClanRank": 20,
+   "previousClanRank": 19,
    "donations": 0,
    "donationsReceived": 0,
    "playerHouse": {
@@ -1028,7 +1028,7 @@
    "trophies": 0,
    "builderBaseTrophies": 1237,
    "clanRank": 20,
-   "previousClanRank": 19,
+   "previousClanRank": 20,
    "donations": 0,
    "donationsReceived": 20,
    "playerHouse": {

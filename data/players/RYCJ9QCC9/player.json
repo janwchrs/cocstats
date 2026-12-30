@@ -73,10 +73,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 2,
-   "value": 408,
+   "value": 409,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 408",
+   "completionInfo": "Total obstacles removed: 409",
    "village": "home"
   },
   {
@@ -827,12 +827,12 @@
  "heroes": [
   {
    "name": "Barbarian King",
-   "level": 26,
+   "level": 27,
    "maxLevel": 115,
    "equipment": [
     {
      "name": "Blizzard Axe",
-     "level": 11,
+     "level": 12,
      "maxLevel": 33,
      "village": "home"
     },
@@ -901,7 +901,7 @@
   },
   {
    "name": "Blizzard Axe",
-   "level": 11,
+   "level": 12,
    "maxLevel": 33,
    "village": "home"
   },
