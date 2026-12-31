@@ -73,10 +73,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 2,
-   "value": 414,
+   "value": 415,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 414",
+   "completionInfo": "Total obstacles removed: 415",
    "village": "home"
   },
   {
@@ -853,7 +853,7 @@
   },
   {
    "name": "Archer Queen",
-   "level": 15,
+   "level": 16,
    "maxLevel": 115,
    "equipment": [
     {

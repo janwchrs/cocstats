@@ -4,7 +4,7 @@
  "townHallLevel": 17,
  "townHallWeaponLevel": 1,
  "expLevel": 214,
- "trophies": 137,
+ "trophies": 156,
  "bestTrophies": 5073,
  "warStars": 283,
  "attackWins": 0,
@@ -47,7 +47,7 @@
    "trophies": 5011
   },
   "currentSeason": {
-   "trophies": 137
+   "trophies": 156
   }
  },
  "currentLeagueGroupTag": "#9YV2Q99",
@@ -85,10 +85,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 3,
-   "value": 5706,
+   "value": 5708,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 5706",
+   "completionInfo": "Total obstacles removed: 5708",
    "village": "home"
   },
   {

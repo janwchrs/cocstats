@@ -40,7 +40,7 @@
    "tag": "#CYRJUYL8",
    "name": "Deal With It",
    "role": "member",
-   "townHallLevel": 17,
+   "townHallLevel": 18,
    "expLevel": 245,
    "league": {
     "id": 29000000,
@@ -164,7 +164,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/yS8XBv_a_SNtCpcofsWMFaojRNwO504Py7HyDCBCjYU.png"
     }
    },
-   "trophies": 193,
+   "trophies": 343,
    "builderBaseTrophies": 3131,
    "clanRank": 3,
    "previousClanRank": 3,
@@ -1187,7 +1187,7 @@
    "trophies": 210,
    "builderBaseTrophies": 603,
    "clanRank": 23,
-   "previousClanRank": 24,
+   "previousClanRank": 25,
    "donations": 0,
    "donationsReceived": 0,
    "builderBaseLeague": {
@@ -1200,7 +1200,7 @@
    "name": "Mikelklops",
    "role": "member",
    "townHallLevel": 7,
-   "expLevel": 38,
+   "expLevel": 39,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1273,7 +1273,7 @@
    "trophies": 148,
    "builderBaseTrophies": 1439,
    "clanRank": 25,
-   "previousClanRank": 25,
+   "previousClanRank": 24,
    "donations": 0,
    "donationsReceived": 0,
    "builderBaseLeague": {
@@ -1544,7 +1544,7 @@
    "name": "Stormrider",
    "role": "member",
    "townHallLevel": 11,
-   "expLevel": 80,
+   "expLevel": 81,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1663,7 +1663,7 @@
    "name": "ohan",
    "role": "member",
    "townHallLevel": 12,
-   "expLevel": 111,
+   "expLevel": 112,
    "league": {
     "id": 29000000,
     "name": "Unranked",
