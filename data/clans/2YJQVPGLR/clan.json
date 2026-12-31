@@ -17,7 +17,7 @@
  },
  "clanLevel": 19,
  "clanPoints": 77450,
- "clanBuilderBasePoints": 34008,
+ "clanBuilderBasePoints": 34015,
  "clanCapitalPoints": 2495,
  "capitalLeague": {
   "id": 85000012,
@@ -202,7 +202,7 @@
    "name": "Nemo",
    "role": "member",
    "townHallLevel": 18,
-   "expLevel": 197,
+   "expLevel": 198,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -219,8 +219,8 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png"
     }
    },
-   "trophies": 653,
-   "builderBaseTrophies": 3194,
+   "trophies": 695,
+   "builderBaseTrophies": 3223,
    "clanRank": 4,
    "previousClanRank": 4,
    "donations": 0,
@@ -246,8 +246,8 @@
     ]
    },
    "builderBaseLeague": {
-    "id": 44000025,
-    "name": "Iron League I"
+    "id": 44000026,
+    "name": "Steel League III"
    }
   },
   {
@@ -802,7 +802,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/yIfqSgrhiYRcuMbAPCoeCj1FTmfylCLxnrAljEZc8K0.png"
     }
    },
-   "trophies": 156,
+   "trophies": 164,
    "builderBaseTrophies": 4674,
    "clanRank": 15,
    "previousClanRank": 15,
@@ -909,7 +909,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/WkqDvnK0CXI-Nc0TNTKG_fSuzRYoLRC54HFOdMCxVTI.png"
     }
    },
-   "trophies": 69,
+   "trophies": 92,
    "builderBaseTrophies": 3051,
    "clanRank": 17,
    "previousClanRank": 17,
@@ -1015,10 +1015,10 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/uizNRh8glQZuAbLdCa-EQSf3oJnge3nqoXHjtQ6O8pw.png"
     }
    },
-   "trophies": 469,
+   "trophies": 525,
    "builderBaseTrophies": 3561,
    "clanRank": 19,
-   "previousClanRank": 20,
+   "previousClanRank": 19,
    "donations": 0,
    "donationsReceived": 0,
    "playerHouse": {
@@ -1071,7 +1071,7 @@
    "trophies": 124,
    "builderBaseTrophies": 1707,
    "clanRank": 20,
-   "previousClanRank": 19,
+   "previousClanRank": 20,
    "donations": 0,
    "donationsReceived": 0,
    "playerHouse": {
@@ -1283,7 +1283,7 @@
    "trophies": 0,
    "builderBaseTrophies": 2814,
    "clanRank": 24,
-   "previousClanRank": 25,
+   "previousClanRank": 24,
    "donations": 0,
    "donationsReceived": 0,
    "playerHouse": {
@@ -1336,7 +1336,7 @@
    "trophies": 0,
    "builderBaseTrophies": 2866,
    "clanRank": 25,
-   "previousClanRank": 24,
+   "previousClanRank": 25,
    "donations": 0,
    "donationsReceived": 0,
    "playerHouse": {
