@@ -621,7 +621,7 @@
   },
   {
    "name": "Balloon",
-   "level": 11,
+   "level": 12,
    "maxLevel": 14,
    "village": "home"
   },
@@ -1447,6 +1447,12 @@
   },
   {
    "name": "Flame Blower",
+   "level": 1,
+   "maxLevel": 18,
+   "village": "home"
+  },
+  {
+   "name": "Electro Fangs",
    "level": 1,
    "maxLevel": 18,
    "village": "home"

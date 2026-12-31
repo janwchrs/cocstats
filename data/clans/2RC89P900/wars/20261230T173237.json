@@ -15,23 +15,39 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/WCvNCLQ_FHg05Zn1-Xv1Eu1oACkMWdJF-X9YR1qm3I0.png"
   },
   "clanLevel": 4,
-  "attacks": 10,
-  "stars": 22,
-  "destructionPercentage": 50.466667,
+  "attacks": 15,
+  "stars": 36,
+  "destructionPercentage": 83.73333,
   "members": [
    {
     "tag": "#C0J8QL0R",
     "name": "nuja",
     "townhallLevel": 11,
     "mapPosition": 8,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#R9CRQUQVQ",
+     "defenderTag": "#C0J8QL0R",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 17,
+     "duration": 78
+    }
    },
    {
     "tag": "#PYLVC9J8",
     "name": "Marco",
     "townhallLevel": 15,
     "mapPosition": 2,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#Q98UV8VQJ",
+     "defenderTag": "#PYLVC9J8",
+     "stars": 2,
+     "destructionPercentage": 78,
+     "order": 11,
+     "duration": 85
+    }
    },
    {
     "tag": "#LV28RJLPP",
@@ -70,6 +86,24 @@
     "name": "Loni",
     "townhallLevel": 14,
     "mapPosition": 4,
+    "attacks": [
+     {
+      "attackerTag": "#LU9QVUCQG",
+      "defenderTag": "#Q2LV00292",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 15,
+      "duration": 164
+     },
+     {
+      "attackerTag": "#LU9QVUCQG",
+      "defenderTag": "#R2P2PYY9V",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 20,
+      "duration": 88
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -87,13 +121,39 @@
       "duration": 159
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#Q98UV8VQJ",
+     "defenderTag": "#L0YYCPLQ8",
+     "stars": 2,
+     "destructionPercentage": 61,
+     "order": 12,
+     "duration": 78
+    }
    },
    {
     "tag": "#R9URP9VG8",
     "name": "Gene",
     "townhallLevel": 8,
     "mapPosition": 13,
+    "attacks": [
+     {
+      "attackerTag": "#R9URP9VG8",
+      "defenderTag": "#R9GG2UQJL",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 22,
+      "duration": 95
+     },
+     {
+      "attackerTag": "#R9URP9VG8",
+      "defenderTag": "#GV9JGY8UC",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 23,
+      "duration": 55
+     }
+    ],
     "opponentAttacks": 0
    },
    {
@@ -144,7 +204,15 @@
       "duration": 86
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#R9CRQUQVQ",
+     "defenderTag": "#QGGQRVVP9",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 16,
+     "duration": 96
+    }
    },
    {
     "tag": "#RPLJ2VQ9J",
@@ -158,7 +226,15 @@
     "name": "Rootstar",
     "townhallLevel": 12,
     "mapPosition": 5,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#R2P2PYY9V",
+     "defenderTag": "#RPVY9RCRV",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 13,
+     "duration": 103
+    }
    },
    {
     "tag": "#90CU9LC2Q",
@@ -182,14 +258,40 @@
     "name": "DonJaw",
     "townhallLevel": 9,
     "mapPosition": 10,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#R8900RQRC",
+     "defenderTag": "#RYCJ9QCC9",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 18,
+     "duration": 109
+    }
    },
    {
     "tag": "#LRRV88QP2",
     "name": "It With Deal",
     "townhallLevel": 12,
     "mapPosition": 6,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#LRRV88QP2",
+      "defenderTag": "#R9CRQUQVQ",
+      "stars": 2,
+      "destructionPercentage": 99,
+      "order": 21,
+      "duration": 160
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#R2P2PYY9V",
+     "defenderTag": "#LRRV88QP2",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 14,
+     "duration": 122
+    }
    },
    {
     "tag": "#GUQ2UYRGY",
@@ -214,7 +316,15 @@
       "duration": 115
      }
     ],
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#R8900RQRC",
+     "defenderTag": "#GUQ2UYRGY",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 19,
+     "duration": 116
+    }
    }
   ]
  },
@@ -227,9 +337,9 @@
    "medium": "https://api-assets.clashofclans.com/badges/200/SqaIM6GjDXdWJR34OVDmu_5EWzrUk5EQtgi0Mbprx1I.png"
   },
   "clanLevel": 6,
-  "attacks": 0,
-  "stars": 0,
-  "destructionPercentage": 0.0,
+  "attacks": 8,
+  "stars": 22,
+  "destructionPercentage": 49.266666,
   "members": [
    {
     "tag": "#GJPLYP0JL",
@@ -295,6 +405,24 @@
     "name": "meim@n",
     "townhallLevel": 9,
     "mapPosition": 10,
+    "attacks": [
+     {
+      "attackerTag": "#R8900RQRC",
+      "defenderTag": "#RYCJ9QCC9",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 18,
+      "duration": 109
+     },
+     {
+      "attackerTag": "#R8900RQRC",
+      "defenderTag": "#GUQ2UYRGY",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 19,
+      "duration": 116
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#GUQ2UYRGY",
@@ -310,13 +438,39 @@
     "name": "ابوحسن",
     "townhallLevel": 8,
     "mapPosition": 13,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#R9URP9VG8",
+     "defenderTag": "#R9GG2UQJL",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 22,
+     "duration": 95
+    }
    },
    {
     "tag": "#Q98UV8VQJ",
     "name": "KASIRGA 06",
     "townhallLevel": 15,
     "mapPosition": 1,
+    "attacks": [
+     {
+      "attackerTag": "#Q98UV8VQJ",
+      "defenderTag": "#PYLVC9J8",
+      "stars": 2,
+      "destructionPercentage": 78,
+      "order": 11,
+      "duration": 85
+     },
+     {
+      "attackerTag": "#Q98UV8VQJ",
+      "defenderTag": "#L0YYCPLQ8",
+      "stars": 2,
+      "destructionPercentage": 61,
+      "order": 12,
+      "duration": 78
+     }
+    ],
     "opponentAttacks": 1,
     "bestOpponentAttack": {
      "attackerTag": "#L0YYCPLQ8",
@@ -347,14 +501,66 @@
     "name": "waw",
     "townhallLevel": 14,
     "mapPosition": 5,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#R2P2PYY9V",
+      "defenderTag": "#RPVY9RCRV",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 13,
+      "duration": 103
+     },
+     {
+      "attackerTag": "#R2P2PYY9V",
+      "defenderTag": "#LRRV88QP2",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 14,
+      "duration": 122
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#LU9QVUCQG",
+     "defenderTag": "#R2P2PYY9V",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 20,
+     "duration": 88
+    }
    },
    {
     "tag": "#R9CRQUQVQ",
     "name": "Нед Старк",
     "townhallLevel": 13,
     "mapPosition": 6,
-    "opponentAttacks": 0
+    "attacks": [
+     {
+      "attackerTag": "#R9CRQUQVQ",
+      "defenderTag": "#QGGQRVVP9",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 16,
+      "duration": 96
+     },
+     {
+      "attackerTag": "#R9CRQUQVQ",
+      "defenderTag": "#C0J8QL0R",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 17,
+      "duration": 78
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#LRRV88QP2",
+     "defenderTag": "#R9CRQUQVQ",
+     "stars": 2,
+     "destructionPercentage": 99,
+     "order": 21,
+     "duration": 160
+    }
    },
    {
     "tag": "#R09YVQLVQ",
@@ -376,7 +582,15 @@
     "name": "мегаладон",
     "townhallLevel": 13,
     "mapPosition": 4,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#LU9QVUCQG",
+     "defenderTag": "#Q2LV00292",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 15,
+     "duration": 164
+    }
    },
    {
     "tag": "#R0PQYLRUY",
@@ -398,7 +612,15 @@
     "name": "Rinat",
     "townhallLevel": 9,
     "mapPosition": 12,
-    "opponentAttacks": 0
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#R9URP9VG8",
+     "defenderTag": "#GV9JGY8UC",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 23,
+     "duration": 55
+    }
    }
   ]
  }
