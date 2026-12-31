@@ -17,7 +17,7 @@
  },
  "clanLevel": 19,
  "clanPoints": 77450,
- "clanBuilderBasePoints": 34015,
+ "clanBuilderBasePoints": 34026,
  "clanCapitalPoints": 2495,
  "capitalLeague": {
   "id": 85000012,
@@ -59,7 +59,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
     }
    },
-   "trophies": 281,
+   "trophies": 349,
    "builderBaseTrophies": 4267,
    "clanRank": 1,
    "previousClanRank": 1,
@@ -1016,7 +1016,7 @@
     }
    },
    "trophies": 525,
-   "builderBaseTrophies": 3561,
+   "builderBaseTrophies": 3583,
    "clanRank": 19,
    "previousClanRank": 19,
    "donations": 0,
@@ -1068,7 +1068,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/uizNRh8glQZuAbLdCa-EQSf3oJnge3nqoXHjtQ6O8pw.png"
     }
    },
-   "trophies": 124,
+   "trophies": 134,
    "builderBaseTrophies": 1707,
    "clanRank": 20,
    "previousClanRank": 20,
@@ -1090,7 +1090,7 @@
      },
      {
       "type": "decoration",
-      "id": 82000138
+      "id": 82000062
      }
     ]
    },
@@ -2199,7 +2199,7 @@
    "name": "PizzaMine1134",
    "role": "member",
    "townHallLevel": 16,
-   "expLevel": 130,
+   "expLevel": 131,
    "league": {
     "id": 29000000,
     "name": "Unranked",
