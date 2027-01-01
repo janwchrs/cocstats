@@ -17,7 +17,7 @@
  },
  "clanLevel": 4,
  "clanPoints": 22050,
- "clanBuilderBasePoints": 19537,
+ "clanBuilderBasePoints": 19531,
  "clanCapitalPoints": 974,
  "capitalLeague": {
   "id": 85000004,
@@ -111,7 +111,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/WkqDvnK0CXI-Nc0TNTKG_fSuzRYoLRC54HFOdMCxVTI.png"
     }
    },
-   "trophies": 411,
+   "trophies": 424,
    "builderBaseTrophies": 2496,
    "clanRank": 2,
    "previousClanRank": 2,
@@ -165,7 +165,7 @@
     }
    },
    "trophies": 343,
-   "builderBaseTrophies": 3131,
+   "builderBaseTrophies": 3118,
    "clanRank": 3,
    "previousClanRank": 3,
    "donations": 0,
@@ -200,7 +200,7 @@
    "name": "Niklas_GER",
    "role": "member",
    "townHallLevel": 14,
-   "expLevel": 186,
+   "expLevel": 187,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -376,7 +376,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/XazuJHG2wjBq39KEA4g4hh1nKJQwVO0fRoVDPHvWwAY.png"
     }
    },
-   "trophies": 225,
+   "trophies": 265,
    "builderBaseTrophies": 1051,
    "clanRank": 7,
    "previousClanRank": 7,
@@ -1220,7 +1220,7 @@
    "trophies": 199,
    "builderBaseTrophies": 1448,
    "clanRank": 24,
-   "previousClanRank": 25,
+   "previousClanRank": 24,
    "donations": 0,
    "donationsReceived": 0,
    "builderBaseLeague": {
@@ -1253,7 +1253,7 @@
    "trophies": 185,
    "builderBaseTrophies": 1370,
    "clanRank": 25,
-   "previousClanRank": 24,
+   "previousClanRank": 25,
    "donations": 0,
    "donationsReceived": 0,
    "playerHouse": {
