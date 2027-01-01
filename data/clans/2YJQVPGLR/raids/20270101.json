@@ -1,0 +1,300 @@
+{
+ "state": "ongoing",
+ "startTime": "20270101T070000.000Z",
+ "endTime": "20270104T070000.000Z",
+ "capitalTotalLoot": 89696,
+ "raidsCompleted": 0,
+ "totalAttacks": 18,
+ "enemyDistrictsDestroyed": 8,
+ "offensiveReward": 0,
+ "defensiveReward": 0,
+ "members": [
+  {
+   "tag": "#GG9VVRUJ0",
+   "name": "LordGünther",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 32297
+  },
+  {
+   "tag": "#G22P88JVG",
+   "name": "Jay",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 31200
+  },
+  {
+   "tag": "#8Y2LUYJPU",
+   "name": "MaDs",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 26199
+  }
+ ],
+ "attackLog": [
+  {
+   "defender": {
+    "tag": "#Y9JL0QLL",
+    "name": "Boomtown",
+    "level": 16,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/Cg6wqY6riPRehyTsw87lztVZvIaQgS4yPQlAuRmR7bc.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/Cg6wqY6riPRehyTsw87lztVZvIaQgS4yPQlAuRmR7bc.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/Cg6wqY6riPRehyTsw87lztVZvIaQgS4yPQlAuRmR7bc.png"
+    }
+   },
+   "attackCount": 18,
+   "districtCount": 9,
+   "districtsDestroyed": 8,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 10,
+     "destructionPercent": 45,
+     "stars": 0,
+     "attackCount": 1,
+     "totalLooted": 4670,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#8Y2LUYJPU",
+        "name": "MaDs"
+       },
+       "destructionPercent": 45,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 5,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11667,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#8Y2LUYJPU",
+        "name": "MaDs"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#8Y2LUYJPU",
+        "name": "MaDs"
+       },
+       "destructionPercent": 70,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#8Y2LUYJPU",
+        "name": "MaDs"
+       },
+       "destructionPercent": 45,
+       "stars": 1
+      }
+     ]
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 5,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 9862,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#8Y2LUYJPU",
+        "name": "MaDs"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#8Y2LUYJPU",
+        "name": "MaDs"
+       },
+       "destructionPercent": 41,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000003,
+     "name": "Balloon Lagoon",
+     "districtHallLevel": 5,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 10537,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#G22P88JVG",
+        "name": "Jay"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#G22P88JVG",
+        "name": "Jay"
+       },
+       "destructionPercent": 55,
+       "stars": 2
+      }
+     ]
+    },
+    {
+     "id": 70000004,
+     "name": "Builder's Workshop",
+     "districtHallLevel": 5,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 10653,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#G22P88JVG",
+        "name": "Jay"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#G22P88JVG",
+        "name": "Jay"
+       },
+       "destructionPercent": 71,
+       "stars": 1
+      }
+     ]
+    },
+    {
+     "id": 70000005,
+     "name": "Dragon Cliffs",
+     "districtHallLevel": 5,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 10010,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#G22P88JVG",
+        "name": "Jay"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#G22P88JVG",
+        "name": "Jay"
+       },
+       "destructionPercent": 41,
+       "stars": 1
+      }
+     ]
+    },
+    {
+     "id": 70000006,
+     "name": "Golem Quarry",
+     "districtHallLevel": 5,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 10453,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#GG9VVRUJ0",
+        "name": "LordGünther"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#GG9VVRUJ0",
+        "name": "LordGünther"
+       },
+       "destructionPercent": 76,
+       "stars": 2
+      }
+     ]
+    },
+    {
+     "id": 70000007,
+     "name": "Skeleton Park",
+     "districtHallLevel": 4,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 10621,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#GG9VVRUJ0",
+        "name": "LordGünther"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#GG9VVRUJ0",
+        "name": "LordGünther"
+       },
+       "destructionPercent": 50,
+       "stars": 2
+      }
+     ]
+    },
+    {
+     "id": 70000008,
+     "name": "Goblin Mines",
+     "districtHallLevel": 4,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 11223,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#GG9VVRUJ0",
+        "name": "LordGünther"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#GG9VVRUJ0",
+        "name": "LordGünther"
+       },
+       "destructionPercent": 70,
+       "stars": 1
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "defenseLog": []
+}

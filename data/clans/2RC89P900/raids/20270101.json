@@ -1,0 +1,426 @@
+{
+ "state": "ongoing",
+ "startTime": "20270101T070000.000Z",
+ "endTime": "20270104T070000.000Z",
+ "capitalTotalLoot": 21882,
+ "raidsCompleted": 2,
+ "totalAttacks": 15,
+ "enemyDistrictsDestroyed": 5,
+ "offensiveReward": 0,
+ "defensiveReward": 0,
+ "members": [
+  {
+   "tag": "#PYLVC9J8",
+   "name": "Marco",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 8289
+  },
+  {
+   "tag": "#R9URP9VG8",
+   "name": "Gene",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 9072
+  },
+  {
+   "tag": "#RPVY9RCRV",
+   "name": "Rootstar",
+   "attacks": 3,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 4521
+  }
+ ],
+ "attackLog": [
+  {
+   "defender": {
+    "tag": "#2RVJ0LRCL",
+    "name": "ASGARD Clash",
+    "level": 5,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/7fyeXYBnlyxqmfeRVkorDneXYbZ1ZjiTXxx7oU7baE0.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/7fyeXYBnlyxqmfeRVkorDneXYbZ1ZjiTXxx7oU7baE0.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/7fyeXYBnlyxqmfeRVkorDneXYbZ1ZjiTXxx7oU7baE0.png"
+    }
+   },
+   "attackCount": 13,
+   "districtCount": 4,
+   "districtsDestroyed": 4,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 4,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 5739,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#R9URP9VG8",
+        "name": "Gene"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#R9URP9VG8",
+        "name": "Gene"
+       },
+       "destructionPercent": 85,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#R9URP9VG8",
+        "name": "Gene"
+       },
+       "destructionPercent": 49,
+       "stars": 0
+      },
+      {
+       "attacker": {
+        "tag": "#R9URP9VG8",
+        "name": "Gene"
+       },
+       "destructionPercent": 38,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 4411,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#PYLVC9J8",
+        "name": "Marco"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#PYLVC9J8",
+        "name": "Marco"
+       },
+       "destructionPercent": 90,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#PYLVC9J8",
+        "name": "Marco"
+       },
+       "destructionPercent": 44,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 3878,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#PYLVC9J8",
+        "name": "Marco"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#PYLVC9J8",
+        "name": "Marco"
+       },
+       "destructionPercent": 81,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#PYLVC9J8",
+        "name": "Marco"
+       },
+       "destructionPercent": 27,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000003,
+     "name": "Balloon Lagoon",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 4521,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#RPVY9RCRV",
+        "name": "Rootstar"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#RPVY9RCRV",
+        "name": "Rootstar"
+       },
+       "destructionPercent": 73,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#RPVY9RCRV",
+        "name": "Rootstar"
+       },
+       "destructionPercent": 47,
+       "stars": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "defender": {
+    "tag": "#2RU0RJ200",
+    "name": "Baexem AZC",
+    "level": 6,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/pU_iNeMEsjQ0XgdODee-i2hMrSRWvkd0-_wlTdKZqAo.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/pU_iNeMEsjQ0XgdODee-i2hMrSRWvkd0-_wlTdKZqAo.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/pU_iNeMEsjQ0XgdODee-i2hMrSRWvkd0-_wlTdKZqAo.png"
+    }
+   },
+   "attackCount": 2,
+   "districtCount": 4,
+   "districtsDestroyed": 1,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 4,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 2,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 1,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000003,
+     "name": "Balloon Lagoon",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 3333,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#R9URP9VG8",
+        "name": "Gene"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#R9URP9VG8",
+        "name": "Gene"
+       },
+       "destructionPercent": 43,
+       "stars": 0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "defenseLog": [
+  {
+   "attacker": {
+    "tag": "#2ULUYG9UL",
+    "name": "Immortal Empire",
+    "level": 5,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/h-Rram7bayHSuYehN6q-mSPLGc_FMHB8-918zVu3kKE.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/h-Rram7bayHSuYehN6q-mSPLGc_FMHB8-918zVu3kKE.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/h-Rram7bayHSuYehN6q-mSPLGc_FMHB8-918zVu3kKE.png"
+    }
+   },
+   "attackCount": 11,
+   "districtCount": 4,
+   "districtsDestroyed": 4,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 4,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 4569,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#GYQVCC8LY",
+        "name": "Xavok"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#GYQVCC8LY",
+        "name": "Xavok"
+       },
+       "destructionPercent": 71,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#GYQVCC8LY",
+        "name": "Xavok"
+       },
+       "destructionPercent": 37,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 4135,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#GYQVCC8LY",
+        "name": "Xavok"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#GYQVCC8LY",
+        "name": "Xavok"
+       },
+       "destructionPercent": 67,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#L9YV0RRRR",
+        "name": "creize❤️"
+       },
+       "destructionPercent": 32,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 2,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 3818,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#L9YV0RRRR",
+        "name": "creize❤️"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#L9YV0RRRR",
+        "name": "creize❤️"
+       },
+       "destructionPercent": 62,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#L9YV0RRRR",
+        "name": "creize❤️"
+       },
+       "destructionPercent": 41,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000003,
+     "name": "Balloon Lagoon",
+     "districtHallLevel": 1,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 3899,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#L9YV0RRRR",
+        "name": "creize❤️"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#L9YV0RRRR",
+        "name": "creize❤️"
+       },
+       "destructionPercent": 42,
+       "stars": 0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
