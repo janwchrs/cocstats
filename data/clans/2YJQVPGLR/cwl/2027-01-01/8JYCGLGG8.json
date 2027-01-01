@@ -1,0 +1,249 @@
+{
+ "state": "preparation",
+ "teamSize": 15,
+ "preparationStartTime": "20270101T213434.000Z",
+ "startTime": "20270102T213433.000Z",
+ "endTime": "20270103T213433.000Z",
+ "clan": {
+  "tag": "#2LRJR2Y0U",
+  "name": "OrbisNostri",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/d60nUTkExn4zzlytroPzXHol3qZQphC71-WMgZfe7_A.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/d60nUTkExn4zzlytroPzXHol3qZQphC71-WMgZfe7_A.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/d60nUTkExn4zzlytroPzXHol3qZQphC71-WMgZfe7_A.png"
+  },
+  "clanLevel": 16,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0.0,
+  "members": [
+   {
+    "tag": "#809Q80JLQ",
+    "name": "E=M•C^2",
+    "townhallLevel": 19,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2JLRJVL99",
+    "name": "Smarti ;-)",
+    "townhallLevel": 18,
+    "mapPosition": 6,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#VLY8RCVP",
+    "name": "spiderschwein",
+    "townhallLevel": 18,
+    "mapPosition": 5,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#8R8G9V9YU",
+    "name": "AktivSeinVater",
+    "townhallLevel": 18,
+    "mapPosition": 4,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#PCJ0J88JY",
+    "name": "Titus",
+    "townhallLevel": 15,
+    "mapPosition": 17,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GR9UJ90CR",
+    "name": "Amaterasu",
+    "townhallLevel": 19,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2QVRR2VLR",
+    "name": "RiFaT OnE",
+    "townhallLevel": 18,
+    "mapPosition": 8,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#L0LY8RUJQ",
+    "name": "anonym fighter✌",
+    "townhallLevel": 16,
+    "mapPosition": 10,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2GUQ90CJ",
+    "name": "mucks",
+    "townhallLevel": 17,
+    "mapPosition": 9,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2QVLYVL08",
+    "name": "Ritter",
+    "townhallLevel": 19,
+    "mapPosition": 7,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GPCUUY9LU",
+    "name": "LỢI ĐEN CR7",
+    "townhallLevel": 19,
+    "mapPosition": 3,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#PVRP8L9YU",
+    "name": "Innominatus",
+    "townhallLevel": 16,
+    "mapPosition": 16,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QJJCUC80Q",
+    "name": "Absolute crayz",
+    "townhallLevel": 17,
+    "mapPosition": 12,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#9QQY9UUVP",
+    "name": "s̷h̷a̷r̷b̷e̷l̷",
+    "townhallLevel": 16,
+    "mapPosition": 11,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#L9LLQJRJU",
+    "name": "denni",
+    "townhallLevel": 15,
+    "mapPosition": 21,
+    "opponentAttacks": 0
+   }
+  ]
+ },
+ "opponent": {
+  "tag": "#2QJRPQCVP",
+  "name": "بامرام ها",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/4nrBF9jh2_rpXQUFPej-mlX7ZhupVISy2Gc-5hYHDCk.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/4nrBF9jh2_rpXQUFPej-mlX7ZhupVISy2Gc-5hYHDCk.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/4nrBF9jh2_rpXQUFPej-mlX7ZhupVISy2Gc-5hYHDCk.png"
+  },
+  "clanLevel": 19,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0.0,
+  "members": [
+   {
+    "tag": "#QYU8892VP",
+    "name": "فرهاد",
+    "townhallLevel": 19,
+    "mapPosition": 6,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#PLL9Y0C9J",
+    "name": "((destroy))",
+    "townhallLevel": 18,
+    "mapPosition": 7,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GQQLL8CLL",
+    "name": "❤️Aisel❤️",
+    "townhallLevel": 16,
+    "mapPosition": 24,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#28RYQ289",
+    "name": "iman68",
+    "townhallLevel": 19,
+    "mapPosition": 3,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QUYLPGVUJ",
+    "name": "سبلان",
+    "townhallLevel": 19,
+    "mapPosition": 5,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2QVC0ULJG",
+    "name": "the master",
+    "townhallLevel": 17,
+    "mapPosition": 16,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2YQLVY908",
+    "name": "Sh@d0W_F!nd",
+    "townhallLevel": 16,
+    "mapPosition": 25,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#22Y9JUJC",
+    "name": "ShadowFiend^_^",
+    "townhallLevel": 18,
+    "mapPosition": 9,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#G8JL8092V",
+    "name": "❣️ali❣️",
+    "townhallLevel": 19,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#G8JGLC9PL",
+    "name": "❣️KING❣️",
+    "townhallLevel": 18,
+    "mapPosition": 10,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#28RQ2RGYL",
+    "name": "ahmad",
+    "townhallLevel": 19,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#LQCVR02LU",
+    "name": "⌬inferno⌲",
+    "townhallLevel": 18,
+    "mapPosition": 11,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QJYUJ9QG9",
+    "name": "Devil",
+    "townhallLevel": 17,
+    "mapPosition": 20,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#YCPJQCRQ",
+    "name": "amir",
+    "townhallLevel": 19,
+    "mapPosition": 4,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QUUQVCQ8R",
+    "name": "♣️King♣️",
+    "townhallLevel": 18,
+    "mapPosition": 8,
+    "opponentAttacks": 0
+   }
+  ]
+ },
+ "warStartTime": "20270102T213433.000Z",
+ "warTag": "#8JYCGLGG8"
+}

@@ -1,0 +1,249 @@
+{
+ "state": "preparation",
+ "teamSize": 15,
+ "preparationStartTime": "20270101T172256.000Z",
+ "startTime": "20270102T172256.000Z",
+ "endTime": "20270103T172256.000Z",
+ "clan": {
+  "tag": "#2CGCRPGL8",
+  "name": "Los Lideres",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/hwxb3soejDVYdJZxioTqd8Lbc3LxkQ7m8VgME9xFwAc.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/hwxb3soejDVYdJZxioTqd8Lbc3LxkQ7m8VgME9xFwAc.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/hwxb3soejDVYdJZxioTqd8Lbc3LxkQ7m8VgME9xFwAc.png"
+  },
+  "clanLevel": 6,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0.0,
+  "members": [
+   {
+    "tag": "#GUCURCVLJ",
+    "name": "Demeulemeester",
+    "townhallLevel": 9,
+    "mapPosition": 14,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R2C8G9GL0",
+    "name": "Sirius",
+    "townhallLevel": 11,
+    "mapPosition": 10,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GLYC8Q02R",
+    "name": "marin2",
+    "townhallLevel": 11,
+    "mapPosition": 9,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GQPJ0V80V",
+    "name": "HiRam⁠ツ",
+    "townhallLevel": 11,
+    "mapPosition": 6,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#PRVUPQPJV",
+    "name": "Mini Roney",
+    "townhallLevel": 13,
+    "mapPosition": 3,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#PC92J2GCP",
+    "name": "Sato",
+    "townhallLevel": 10,
+    "mapPosition": 13,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R289LQ8CV",
+    "name": "gonza",
+    "townhallLevel": 11,
+    "mapPosition": 8,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R2GJ8CQJV",
+    "name": "(ni-co)",
+    "townhallLevel": 11,
+    "mapPosition": 11,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#9LJPQ9QYG",
+    "name": "Roney",
+    "townhallLevel": 14,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R2J920VCP",
+    "name": "ANDRES.F.R.J",
+    "townhallLevel": 16,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#RPP8J899P",
+    "name": "Mariana",
+    "townhallLevel": 12,
+    "mapPosition": 5,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#LU2LCLGUP",
+    "name": "Ram Furler",
+    "townhallLevel": 12,
+    "mapPosition": 4,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GUG9CGP9Q",
+    "name": "david",
+    "townhallLevel": 11,
+    "mapPosition": 7,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R0L20JUJR",
+    "name": "kxx89",
+    "townhallLevel": 11,
+    "mapPosition": 12,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GQJRJJVV8",
+    "name": "Zack",
+    "townhallLevel": 8,
+    "mapPosition": 15,
+    "opponentAttacks": 0
+   }
+  ]
+ },
+ "opponent": {
+  "tag": "#2CJGUUVV8",
+  "name": "KNIGHT TEMPLAR",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/dT2Sa0BXXMkSyIlDo9qCtqS1y7PkfrGNIcj80Ht3i5k.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/dT2Sa0BXXMkSyIlDo9qCtqS1y7PkfrGNIcj80Ht3i5k.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/dT2Sa0BXXMkSyIlDo9qCtqS1y7PkfrGNIcj80Ht3i5k.png"
+  },
+  "clanLevel": 4,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0.0,
+  "members": [
+   {
+    "tag": "#GRGJLVY9C",
+    "name": "zzuya",
+    "townhallLevel": 12,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R8PRLVYU9",
+    "name": "ALEXKHAN",
+    "townhallLevel": 12,
+    "mapPosition": 3,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R08CR88RR",
+    "name": "ALEX",
+    "townhallLevel": 10,
+    "mapPosition": 11,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GPVGPQ0U9",
+    "name": "VICKY MAUL",
+    "townhallLevel": 10,
+    "mapPosition": 10,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R90Y9RUGC",
+    "name": "Elzio",
+    "townhallLevel": 10,
+    "mapPosition": 6,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#RPLUVUPUV",
+    "name": "PLENGER",
+    "townhallLevel": 10,
+    "mapPosition": 8,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QVPGJJJPQ",
+    "name": "KEP KEP",
+    "townhallLevel": 11,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R2VLYU2RR",
+    "name": "GREMORY",
+    "townhallLevel": 11,
+    "mapPosition": 4,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#RYYQY2LVQ",
+    "name": "yannnto",
+    "townhallLevel": 9,
+    "mapPosition": 14,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#RP9L0RUJC",
+    "name": "ceo_mbg",
+    "townhallLevel": 11,
+    "mapPosition": 5,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#RYY9Y2Y0V",
+    "name": "tidak kenal",
+    "townhallLevel": 9,
+    "mapPosition": 15,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#RYPV08QCP",
+    "name": "gremory01",
+    "townhallLevel": 10,
+    "mapPosition": 9,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R0QR0G292",
+    "name": "sky.v.",
+    "townhallLevel": 10,
+    "mapPosition": 7,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R2CVGYGGC",
+    "name": "ADISAPUTRA",
+    "townhallLevel": 9,
+    "mapPosition": 13,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#LU9URU9C2",
+    "name": "kodokes",
+    "townhallLevel": 9,
+    "mapPosition": 12,
+    "opponentAttacks": 0
+   }
+  ]
+ },
+ "warStartTime": "20270102T172256.000Z",
+ "warTag": "#8RVUL9C02"
+}

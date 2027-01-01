@@ -1,6 +1,39 @@
 [
  {
   "result": "win",
+  "endTime": "20270101T163238.000Z",
+  "teamSize": 15,
+  "attacksPerMember": 2,
+  "battleModifier": "none",
+  "clan": {
+   "tag": "#2RC89P900",
+   "name": "Neo Sunrise",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/WCvNCLQ_FHg05Zn1-Xv1Eu1oACkMWdJF-X9YR1qm3I0.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/WCvNCLQ_FHg05Zn1-Xv1Eu1oACkMWdJF-X9YR1qm3I0.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/WCvNCLQ_FHg05Zn1-Xv1Eu1oACkMWdJF-X9YR1qm3I0.png"
+   },
+   "clanLevel": 4,
+   "attacks": 26,
+   "stars": 45,
+   "destructionPercentage": 100.0,
+   "expEarned": 196
+  },
+  "opponent": {
+   "tag": "#2CJ28U0R9",
+   "name": "ram",
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/SqaIM6GjDXdWJR34OVDmu_5EWzrUk5EQtgi0Mbprx1I.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/SqaIM6GjDXdWJR34OVDmu_5EWzrUk5EQtgi0Mbprx1I.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/SqaIM6GjDXdWJR34OVDmu_5EWzrUk5EQtgi0Mbprx1I.png"
+   },
+   "clanLevel": 6,
+   "stars": 40,
+   "destructionPercentage": 89.6
+  }
+ },
+ {
+  "result": "win",
   "endTime": "20261229T214802.000Z",
   "teamSize": 10,
   "attacksPerMember": 2,

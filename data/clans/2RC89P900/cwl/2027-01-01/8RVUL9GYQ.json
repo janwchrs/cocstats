@@ -1,0 +1,249 @@
+{
+ "state": "preparation",
+ "teamSize": 15,
+ "preparationStartTime": "20270101T172256.000Z",
+ "startTime": "20270102T172254.000Z",
+ "endTime": "20270103T172254.000Z",
+ "clan": {
+  "tag": "#2CC8LJVJQ",
+  "name": "French Smurf",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/3r6yqJqIGGgYhaJPpCvT1hhee6nMpEYBTjr2TJtbgI8.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/3r6yqJqIGGgYhaJPpCvT1hhee6nMpEYBTjr2TJtbgI8.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/3r6yqJqIGGgYhaJPpCvT1hhee6nMpEYBTjr2TJtbgI8.png"
+  },
+  "clanLevel": 4,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0.0,
+  "members": [
+   {
+    "tag": "#LYQL02J8Q",
+    "name": "Bobby",
+    "townhallLevel": 11,
+    "mapPosition": 33,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#G8QULYCLU",
+    "name": "ewan",
+    "townhallLevel": 11,
+    "mapPosition": 31,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GJCVGGPJJ",
+    "name": "cocotte",
+    "townhallLevel": 10,
+    "mapPosition": 45,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GCUUYYJGQ",
+    "name": "Pikaval",
+    "townhallLevel": 11,
+    "mapPosition": 35,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GGY2QLP8G",
+    "name": "SEBIKLEWI",
+    "townhallLevel": 11,
+    "mapPosition": 20,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R8U80RR08",
+    "name": "megatron",
+    "townhallLevel": 11,
+    "mapPosition": 34,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#YC90C2JQ",
+    "name": "Ädämäi",
+    "townhallLevel": 16,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R8G0JQPQG",
+    "name": "oui",
+    "townhallLevel": 10,
+    "mapPosition": 37,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GVGJ02RY8",
+    "name": "Finito Pipo",
+    "townhallLevel": 12,
+    "mapPosition": 10,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GRL0CUCQR",
+    "name": "nosiol",
+    "townhallLevel": 11,
+    "mapPosition": 26,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R90R0QCL0",
+    "name": "drakarys",
+    "townhallLevel": 11,
+    "mapPosition": 30,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#80RJPPLGG",
+    "name": "yssan",
+    "townhallLevel": 14,
+    "mapPosition": 3,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#CQ8VRJPU",
+    "name": "la taupe",
+    "townhallLevel": 12,
+    "mapPosition": 8,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#LLJVRQPUJ",
+    "name": "Braiszz",
+    "townhallLevel": 15,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QQ9YC0R2Y",
+    "name": "tamere",
+    "townhallLevel": 12,
+    "mapPosition": 15,
+    "opponentAttacks": 0
+   }
+  ]
+ },
+ "opponent": {
+  "tag": "#82GL088R",
+  "name": "Clash of Titans",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/3yI8_XeuD5YLQkdBF07gYcd-qzltGpeuEZgm9UL38a4.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/3yI8_XeuD5YLQkdBF07gYcd-qzltGpeuEZgm9UL38a4.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/3yI8_XeuD5YLQkdBF07gYcd-qzltGpeuEZgm9UL38a4.png"
+  },
+  "clanLevel": 9,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0.0,
+  "members": [
+   {
+    "tag": "#PPQGLV8P",
+    "name": "mad dog v",
+    "townhallLevel": 11,
+    "mapPosition": 10,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#G2P9RGPJ0",
+    "name": "Fettabsaugung",
+    "townhallLevel": 3,
+    "mapPosition": 16,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#9C0P222",
+    "name": "Bambussprosse",
+    "townhallLevel": 11,
+    "mapPosition": 9,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#Q8P9L2PYV",
+    "name": "Monke Chung",
+    "townhallLevel": 10,
+    "mapPosition": 13,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#URY292RV",
+    "name": "BashBoss",
+    "townhallLevel": 11,
+    "mapPosition": 11,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#9G09JQ8LL",
+    "name": "ARandomNickname",
+    "townhallLevel": 12,
+    "mapPosition": 8,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2UQ8GVY00",
+    "name": "Supercel",
+    "townhallLevel": 18,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QQG9QLJU0",
+    "name": "辉煌Orbán支持者",
+    "townhallLevel": 12,
+    "mapPosition": 6,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QLVLUVL02",
+    "name": "BattleH",
+    "townhallLevel": 12,
+    "mapPosition": 7,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#V9CY9GVY",
+    "name": "krug41",
+    "townhallLevel": 12,
+    "mapPosition": 5,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#80J02QRV8",
+    "name": "Drago Blutfaust",
+    "townhallLevel": 14,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#Q9Q899Y0R",
+    "name": "Lil Chungus",
+    "townhallLevel": 16,
+    "mapPosition": 3,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GUYLPQRJ0",
+    "name": "GeorgeFent",
+    "townhallLevel": 4,
+    "mapPosition": 15,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QPQYG00CP",
+    "name": "Monke",
+    "townhallLevel": 8,
+    "mapPosition": 14,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#20CC9Q88V",
+    "name": "rsigermany",
+    "townhallLevel": 13,
+    "mapPosition": 4,
+    "opponentAttacks": 0
+   }
+  ]
+ },
+ "warStartTime": "20270102T172254.000Z",
+ "warTag": "#8RVUL9GYQ"
+}

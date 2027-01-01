@@ -1,0 +1,249 @@
+{
+ "state": "preparation",
+ "teamSize": 15,
+ "preparationStartTime": "20270101T172256.000Z",
+ "startTime": "20270102T172254.000Z",
+ "endTime": "20270103T172254.000Z",
+ "clan": {
+  "tag": "#2U98VLGQR",
+  "name": "هلاوييس249",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/9M-tGYYl4ox8IEH-ZP8jJQkqQ6y_EHnu3IhE9Dqg27A.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/9M-tGYYl4ox8IEH-ZP8jJQkqQ6y_EHnu3IhE9Dqg27A.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/9M-tGYYl4ox8IEH-ZP8jJQkqQ6y_EHnu3IhE9Dqg27A.png"
+  },
+  "clanLevel": 3,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0.0,
+  "members": [
+   {
+    "tag": "#GJG9QC9VR",
+    "name": "حسين",
+    "townhallLevel": 10,
+    "mapPosition": 13,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GC2GCR2LP",
+    "name": "إيڤار",
+    "townhallLevel": 10,
+    "mapPosition": 9,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GRUR2RP29",
+    "name": "DoSG",
+    "townhallLevel": 10,
+    "mapPosition": 8,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R0Y9008VG",
+    "name": "سلام",
+    "townhallLevel": 11,
+    "mapPosition": 3,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#G88GGR88U",
+    "name": "alexander",
+    "townhallLevel": 11,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R0VQVPYY0",
+    "name": "صقر الجديان2",
+    "townhallLevel": 11,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R2J009Y9Y",
+    "name": "محمد",
+    "townhallLevel": 10,
+    "mapPosition": 7,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R90RRGUYR",
+    "name": "سِـلَفُـࢪࢪ¹⤹✘",
+    "townhallLevel": 10,
+    "mapPosition": 11,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#RP82GJ08Y",
+    "name": "أيهاب",
+    "townhallLevel": 10,
+    "mapPosition": 14,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R9QYGRQPG",
+    "name": "abood",
+    "townhallLevel": 10,
+    "mapPosition": 10,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#G28V8CL9C",
+    "name": "?!",
+    "townhallLevel": 10,
+    "mapPosition": 12,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R92URP2VC",
+    "name": "علي حسين",
+    "townhallLevel": 10,
+    "mapPosition": 5,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#RPCU9QCLR",
+    "name": "المدمر",
+    "townhallLevel": 11,
+    "mapPosition": 4,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#RPYJR2JL2",
+    "name": "star boy",
+    "townhallLevel": 10,
+    "mapPosition": 6,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#RL90V9Q9C",
+    "name": "يوسف",
+    "townhallLevel": 10,
+    "mapPosition": 15,
+    "opponentAttacks": 0
+   }
+  ]
+ },
+ "opponent": {
+  "tag": "#89299VQV",
+  "name": "Chaos Squad",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/zNRhkSZr3Wb2b_vDCkce3OuYIIyUhfdyKO_nz0TWMzk.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/zNRhkSZr3Wb2b_vDCkce3OuYIIyUhfdyKO_nz0TWMzk.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/zNRhkSZr3Wb2b_vDCkce3OuYIIyUhfdyKO_nz0TWMzk.png"
+  },
+  "clanLevel": 21,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0.0,
+  "members": [
+   {
+    "tag": "#YUGCYVY2",
+    "name": "santi",
+    "townhallLevel": 13,
+    "mapPosition": 11,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#UCL0LL88",
+    "name": "tomas",
+    "townhallLevel": 15,
+    "mapPosition": 7,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#QGG8829J",
+    "name": "m1k3",
+    "townhallLevel": 15,
+    "mapPosition": 8,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#8UULJQP29",
+    "name": "Temos225",
+    "townhallLevel": 14,
+    "mapPosition": 10,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#PCY89909Q",
+    "name": "Britt",
+    "townhallLevel": 19,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#9YVUYLRYQ",
+    "name": "arya",
+    "townhallLevel": 12,
+    "mapPosition": 13,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#29PJC2998",
+    "name": "NOVA",
+    "townhallLevel": 14,
+    "mapPosition": 9,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#8YRY9GQV",
+    "name": "sloth",
+    "townhallLevel": 18,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#9GQY9GLRQ",
+    "name": "Vilhelm t. grea",
+    "townhallLevel": 16,
+    "mapPosition": 5,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#Q20QGJ9CQ",
+    "name": "DTB.JAKE",
+    "townhallLevel": 11,
+    "mapPosition": 14,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2PLLC9GJ2",
+    "name": "lil_cat15",
+    "townhallLevel": 18,
+    "mapPosition": 4,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GP9Q0LLR8",
+    "name": "ItzRuinz",
+    "townhallLevel": 11,
+    "mapPosition": 15,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#98G88URC",
+    "name": "The BattleBee",
+    "townhallLevel": 13,
+    "mapPosition": 12,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#88JL82QLQ",
+    "name": "MRFABULLOUSSSS",
+    "townhallLevel": 17,
+    "mapPosition": 6,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2QRU8U90L",
+    "name": "Lisa Renee'",
+    "townhallLevel": 17,
+    "mapPosition": 3,
+    "opponentAttacks": 0
+   }
+  ]
+ },
+ "warStartTime": "20270102T172254.000Z",
+ "warTag": "#8RVUL9RRC"
+}

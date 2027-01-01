@@ -1,0 +1,249 @@
+{
+ "state": "preparation",
+ "teamSize": 15,
+ "preparationStartTime": "20270101T213620.000Z",
+ "startTime": "20270102T213434.000Z",
+ "endTime": "20270103T213434.000Z",
+ "clan": {
+  "tag": "#QGJG02J8",
+  "name": "Sempre Juntos",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/WYDWH-n4pRmwaGPD8Bg8lX6F9PJMCf7otOHOOC0vE58.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/WYDWH-n4pRmwaGPD8Bg8lX6F9PJMCf7otOHOOC0vE58.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/WYDWH-n4pRmwaGPD8Bg8lX6F9PJMCf7otOHOOC0vE58.png"
+  },
+  "clanLevel": 24,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0.0,
+  "members": [
+   {
+    "tag": "#8L8GLRURP",
+    "name": "Ângela♣️",
+    "townhallLevel": 18,
+    "mapPosition": 13,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2PGCGGCVJ",
+    "name": "jeferson Pvh BR",
+    "townhallLevel": 19,
+    "mapPosition": 10,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#L0GGLV2JY",
+    "name": "Diego nuno",
+    "townhallLevel": 19,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GUG8PVPU8",
+    "name": "~TreeeeeeM~",
+    "townhallLevel": 18,
+    "mapPosition": 14,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#9GQ0C9PQ",
+    "name": "MRL_CJT",
+    "townhallLevel": 19,
+    "mapPosition": 6,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#28JY8RQYR",
+    "name": "magoP",
+    "townhallLevel": 19,
+    "mapPosition": 4,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0YG20CQG",
+    "name": "✌vanderli✌",
+    "townhallLevel": 17,
+    "mapPosition": 18,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#9LQJVURL2",
+    "name": "Kaos",
+    "townhallLevel": 19,
+    "mapPosition": 9,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GPL88JUV",
+    "name": "Paulo soares",
+    "townhallLevel": 19,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#8PYQVCYPR",
+    "name": "Tai",
+    "townhallLevel": 19,
+    "mapPosition": 3,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2Q29GYJ29",
+    "name": "Bruno22",
+    "townhallLevel": 18,
+    "mapPosition": 12,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#G82L9RV8P",
+    "name": "⚡️Dotado⚡️",
+    "townhallLevel": 18,
+    "mapPosition": 15,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#G2R0L0V9U",
+    "name": "cah",
+    "townhallLevel": 18,
+    "mapPosition": 17,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#Q2CCQYYJG",
+    "name": "⚡️Anderson⚡️",
+    "townhallLevel": 17,
+    "mapPosition": 23,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#RG2U0QJ",
+    "name": "J3FInNHO",
+    "townhallLevel": 17,
+    "mapPosition": 20,
+    "opponentAttacks": 0
+   }
+  ]
+ },
+ "opponent": {
+  "tag": "#22UUL28Q",
+  "name": "Fantasy soccer",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/GF4mop7rei2YMOHjy6CLOt6pX9RllgNfNGr3UtgoKRE.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/GF4mop7rei2YMOHjy6CLOt6pX9RllgNfNGr3UtgoKRE.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/GF4mop7rei2YMOHjy6CLOt6pX9RllgNfNGr3UtgoKRE.png"
+  },
+  "clanLevel": 24,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0.0,
+  "members": [
+   {
+    "tag": "#2PU9RJ9L9",
+    "name": "MARtUX96",
+    "townhallLevel": 19,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#JL89998P",
+    "name": "piumapazza",
+    "townhallLevel": 13,
+    "mapPosition": 23,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#JRVPV9RP",
+    "name": "Kevin",
+    "townhallLevel": 18,
+    "mapPosition": 6,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#LVVLC8JPG",
+    "name": "♤♤KING♤♤",
+    "townhallLevel": 18,
+    "mapPosition": 4,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0G9YVYQ",
+    "name": "Gioun",
+    "townhallLevel": 19,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#C89L99JV",
+    "name": "MILITO98",
+    "townhallLevel": 17,
+    "mapPosition": 9,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#JJL28CQY",
+    "name": "armando30",
+    "townhallLevel": 16,
+    "mapPosition": 11,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#8900VR90U",
+    "name": "i7zKRATOSi7z",
+    "townhallLevel": 15,
+    "mapPosition": 16,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GQPC828U0",
+    "name": "Xoon",
+    "townhallLevel": 16,
+    "mapPosition": 12,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GPLJGJRLQ",
+    "name": "Luca",
+    "townhallLevel": 13,
+    "mapPosition": 20,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2YQY0QYV8",
+    "name": "ase792",
+    "townhallLevel": 15,
+    "mapPosition": 14,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#9Q20U8RQ2",
+    "name": "CARBOO",
+    "townhallLevel": 16,
+    "mapPosition": 13,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#CY0J9QLP",
+    "name": "zio giuseppe",
+    "townhallLevel": 18,
+    "mapPosition": 3,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#29UGR0JJ2",
+    "name": "Daly",
+    "townhallLevel": 18,
+    "mapPosition": 7,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#LRC820VPR",
+    "name": "lucaà",
+    "townhallLevel": 17,
+    "mapPosition": 10,
+    "opponentAttacks": 0
+   }
+  ]
+ },
+ "warStartTime": "20270102T213434.000Z",
+ "warTag": "#8JYCGLC8J"
+}

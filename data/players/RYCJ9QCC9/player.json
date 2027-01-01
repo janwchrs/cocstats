@@ -2,14 +2,14 @@
  "tag": "#RYCJ9QCC9",
  "name": "DonJaw",
  "townHallLevel": 9,
- "expLevel": 61,
+ "expLevel": 62,
  "trophies": 206,
  "bestTrophies": 303,
  "warStars": 3,
  "attackWins": 0,
  "defenseWins": 0,
  "builderHallLevel": 7,
- "builderBaseTrophies": 1953,
+ "builderBaseTrophies": 1989,
  "bestBuilderBaseTrophies": 2089,
  "role": "member",
  "warPreference": "in",
@@ -73,10 +73,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 2,
-   "value": 419,
+   "value": 421,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 419",
+   "completionInfo": "Total obstacles removed: 421",
    "village": "home"
   },
   {
@@ -163,10 +163,10 @@
   {
    "name": "Unbreakable",
    "stars": 1,
-   "value": 12,
+   "value": 13,
    "target": 250,
    "info": "Successfully defend against 250 attacks",
-   "completionInfo": "Total defenses won: 12",
+   "completionInfo": "Total defenses won: 13",
    "village": "home"
   },
   {
@@ -289,10 +289,10 @@
   {
    "name": "Un-Build It",
    "stars": 2,
-   "value": 214,
+   "value": 216,
    "target": 2000,
    "info": "Destroy 2000 Builder Halls in Builder Battles",
-   "completionInfo": "Total Builder Halls destroyed: 214",
+   "completionInfo": "Total Builder Halls destroyed: 216",
    "village": "builderBase"
   },
   {
@@ -361,10 +361,10 @@
   {
    "name": "Well Seasoned",
    "stars": 2,
-   "value": 17890,
+   "value": 18040,
    "target": 50000,
    "info": "Earn 50000 points in Season Challenges",
-   "completionInfo": "Total Season Challenges points: 17890",
+   "completionInfo": "Total Season Challenges points: 18040",
    "village": "home"
   },
   {
@@ -858,7 +858,7 @@
    "equipment": [
     {
      "name": "Frozen Arrow",
-     "level": 6,
+     "level": 7,
      "maxLevel": 27,
      "village": "home"
     },
@@ -879,7 +879,7 @@
   },
   {
    "name": "Minion Prince",
-   "level": 9,
+   "level": 10,
    "maxLevel": 100,
    "equipment": [
     {
@@ -907,7 +907,7 @@
   },
   {
    "name": "Frozen Arrow",
-   "level": 6,
+   "level": 7,
    "maxLevel": 27,
    "village": "home"
   },
@@ -993,7 +993,7 @@
   },
   {
    "name": "Freeze Spell",
-   "level": 1,
+   "level": 2,
    "maxLevel": 8,
    "village": "home"
   },

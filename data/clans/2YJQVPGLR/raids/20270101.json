@@ -2,13 +2,29 @@
  "state": "ongoing",
  "startTime": "20270101T070000.000Z",
  "endTime": "20270104T070000.000Z",
- "capitalTotalLoot": 89696,
- "raidsCompleted": 0,
- "totalAttacks": 18,
- "enemyDistrictsDestroyed": 8,
+ "capitalTotalLoot": 177685,
+ "raidsCompleted": 1,
+ "totalAttacks": 44,
+ "enemyDistrictsDestroyed": 16,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
+  {
+   "tag": "#L9CPPYGQ8",
+   "name": "cooler boy",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 12246
+  },
+  {
+   "tag": "#L9PVP880Y",
+   "name": "Nemo",
+   "attacks": 1,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 5002
+  },
   {
    "tag": "#GG9VVRUJ0",
    "name": "LordGünther",
@@ -16,6 +32,22 @@
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 32297
+  },
+  {
+   "tag": "#GYJ0LULJP",
+   "name": "Emilie",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 25464
+  },
+  {
+   "tag": "#98VUCPJ9V",
+   "name": "Mr. T",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 27529
   },
   {
    "tag": "#G22P88JVG",
@@ -32,6 +64,22 @@
    "attackLimit": 5,
    "bonusAttackLimit": 1,
    "capitalResourcesLooted": 26199
+  },
+  {
+   "tag": "#Q9PGY90L8",
+   "name": "Louis",
+   "attacks": 1,
+   "attackLimit": 5,
+   "bonusAttackLimit": 0,
+   "capitalResourcesLooted": 5260
+  },
+  {
+   "tag": "#G9VRCRULP",
+   "name": "PizzaMine1134",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 12488
   }
  ],
  "attackLog": [
@@ -46,19 +94,59 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/Cg6wqY6riPRehyTsw87lztVZvIaQgS4yPQlAuRmR7bc.png"
     }
    },
-   "attackCount": 18,
+   "attackCount": 23,
    "districtCount": 9,
-   "districtsDestroyed": 8,
+   "districtsDestroyed": 9,
    "districts": [
     {
      "id": 70000000,
      "name": "Capital Peak",
      "districtHallLevel": 10,
-     "destructionPercent": 45,
-     "stars": 0,
-     "attackCount": 1,
-     "totalLooted": 4670,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 6,
+     "totalLooted": 13466,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#L9CPPYGQ8",
+        "name": "cooler boy"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#L9CPPYGQ8",
+        "name": "cooler boy"
+       },
+       "destructionPercent": 82,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#L9CPPYGQ8",
+        "name": "cooler boy"
+       },
+       "destructionPercent": 73,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#L9CPPYGQ8",
+        "name": "cooler boy"
+       },
+       "destructionPercent": 65,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#L9CPPYGQ8",
+        "name": "cooler boy"
+       },
+       "destructionPercent": 59,
+       "stars": 1
+      },
       {
        "attacker": {
         "tag": "#8Y2LUYJPU",
@@ -294,7 +382,530 @@
      ]
     }
    ]
+  },
+  {
+   "defender": {
+    "tag": "#2P8088R2V",
+    "name": "вінниця",
+    "level": 20,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/NqqDlFkUwITnQm95KLROtFN92uXPaZoIPU34ULwfhis.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/NqqDlFkUwITnQm95KLROtFN92uXPaZoIPU34ULwfhis.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/NqqDlFkUwITnQm95KLROtFN92uXPaZoIPU34ULwfhis.png"
+    }
+   },
+   "attackCount": 21,
+   "districtCount": 9,
+   "districtsDestroyed": 7,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 10,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 5,
+     "destructionPercent": 32,
+     "stars": 0,
+     "attackCount": 1,
+     "totalLooted": 2340,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#G9VRCRULP",
+        "name": "PizzaMine1134"
+       },
+       "destructionPercent": 32,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 5,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 10348,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#98VUCPJ9V",
+        "name": "Mr. T"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#98VUCPJ9V",
+        "name": "Mr. T"
+       },
+       "destructionPercent": 35,
+       "stars": 1
+      }
+     ]
+    },
+    {
+     "id": 70000003,
+     "name": "Balloon Lagoon",
+     "districtHallLevel": 5,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 10830,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#98VUCPJ9V",
+        "name": "Mr. T"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#Q9PGY90L8",
+        "name": "Louis"
+       },
+       "destructionPercent": 52,
+       "stars": 2
+      }
+     ]
+    },
+    {
+     "id": 70000004,
+     "name": "Builder's Workshop",
+     "districtHallLevel": 5,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11611,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#98VUCPJ9V",
+        "name": "Mr. T"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#98VUCPJ9V",
+        "name": "Mr. T"
+       },
+       "destructionPercent": 86,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#98VUCPJ9V",
+        "name": "Mr. T"
+       },
+       "destructionPercent": 41,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000005,
+     "name": "Dragon Cliffs",
+     "districtHallLevel": 5,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 5,
+     "totalLooted": 10148,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#G9VRCRULP",
+        "name": "PizzaMine1134"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#G9VRCRULP",
+        "name": "PizzaMine1134"
+       },
+       "destructionPercent": 81,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#G9VRCRULP",
+        "name": "PizzaMine1134"
+       },
+       "destructionPercent": 62,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#G9VRCRULP",
+        "name": "PizzaMine1134"
+       },
+       "destructionPercent": 44,
+       "stars": 0
+      },
+      {
+       "attacker": {
+        "tag": "#G9VRCRULP",
+        "name": "PizzaMine1134"
+       },
+       "destructionPercent": 22,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000006,
+     "name": "Golem Quarry",
+     "districtHallLevel": 5,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 10787,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#L9PVP880Y",
+        "name": "Nemo"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#GYJ0LULJP",
+        "name": "Emilie"
+       },
+       "destructionPercent": 52,
+       "stars": 2
+      }
+     ]
+    },
+    {
+     "id": 70000007,
+     "name": "Skeleton Park",
+     "districtHallLevel": 4,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11549,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#GYJ0LULJP",
+        "name": "Emilie"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#GYJ0LULJP",
+        "name": "Emilie"
+       },
+       "destructionPercent": 54,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#GYJ0LULJP",
+        "name": "Emilie"
+       },
+       "destructionPercent": 28,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000008,
+     "name": "Goblin Mines",
+     "districtHallLevel": 4,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11580,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#GYJ0LULJP",
+        "name": "Emilie"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#GYJ0LULJP",
+        "name": "Emilie"
+       },
+       "destructionPercent": 56,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#L9CPPYGQ8",
+        "name": "cooler boy"
+       },
+       "destructionPercent": 32,
+       "stars": 0
+      }
+     ]
+    }
+   ]
   }
  ],
- "defenseLog": []
+ "defenseLog": [
+  {
+   "attacker": {
+    "tag": "#20Y8UYV0U",
+    "name": "Tia do Bátima",
+    "level": 22,
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/3tugyMrwymXiLz9ybrvDdR7qC_QpoH4hMWXXOHfEZEk.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/3tugyMrwymXiLz9ybrvDdR7qC_QpoH4hMWXXOHfEZEk.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/3tugyMrwymXiLz9ybrvDdR7qC_QpoH4hMWXXOHfEZEk.png"
+    }
+   },
+   "attackCount": 16,
+   "districtCount": 9,
+   "districtsDestroyed": 6,
+   "districts": [
+    {
+     "id": 70000000,
+     "name": "Capital Peak",
+     "districtHallLevel": 10,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000001,
+     "name": "Barbarian Camp",
+     "districtHallLevel": 5,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11457,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#8RJQYJGC9",
+        "name": "★CORINGA★"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#8RJQYJGC9",
+        "name": "★CORINGA★"
+       },
+       "destructionPercent": 62,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#8RJQYJGC9",
+        "name": "★CORINGA★"
+       },
+       "destructionPercent": 39,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000002,
+     "name": "Wizard Valley",
+     "districtHallLevel": 5,
+     "destructionPercent": 0,
+     "stars": 0,
+     "attackCount": 0,
+     "totalLooted": 0
+    },
+    {
+     "id": 70000003,
+     "name": "Balloon Lagoon",
+     "districtHallLevel": 5,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 10948,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#LJC2JQ9RV",
+        "name": "Pierre"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#LJC2JQ9RV",
+        "name": "Pierre"
+       },
+       "destructionPercent": 47,
+       "stars": 1
+      }
+     ]
+    },
+    {
+     "id": 70000004,
+     "name": "Builder's Workshop",
+     "districtHallLevel": 5,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 11254,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#8RJQYJGC9",
+        "name": "★CORINGA★"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#8RJQYJGC9",
+        "name": "★CORINGA★"
+       },
+       "destructionPercent": 58,
+       "stars": 2
+      }
+     ]
+    },
+    {
+     "id": 70000005,
+     "name": "Dragon Cliffs",
+     "districtHallLevel": 5,
+     "destructionPercent": 29,
+     "stars": 0,
+     "attackCount": 1,
+     "totalLooted": 2585,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#8RJQYJGC9",
+        "name": "★CORINGA★"
+       },
+       "destructionPercent": 29,
+       "stars": 0
+      }
+     ]
+    },
+    {
+     "id": 70000006,
+     "name": "Golem Quarry",
+     "districtHallLevel": 5,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11006,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#2UPVG98GL",
+        "name": "Thiago Reis"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#2UPVG98GL",
+        "name": "Thiago Reis"
+       },
+       "destructionPercent": 83,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#2UPVG98GL",
+        "name": "Thiago Reis"
+       },
+       "destructionPercent": 32,
+       "stars": 1
+      }
+     ]
+    },
+    {
+     "id": 70000007,
+     "name": "Skeleton Park",
+     "districtHallLevel": 4,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 11766,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#29LRP2YU9",
+        "name": "WEBERᶜʳᶦᵃ✌"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#29LRP2YU9",
+        "name": "WEBERᶜʳᶦᵃ✌"
+       },
+       "destructionPercent": 82,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#29LRP2YU9",
+        "name": "WEBERᶜʳᶦᵃ✌"
+       },
+       "destructionPercent": 44,
+       "stars": 1
+      }
+     ]
+    },
+    {
+     "id": 70000008,
+     "name": "Goblin Mines",
+     "districtHallLevel": 4,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 11530,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#2UPVG98GL",
+        "name": "Thiago Reis"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#2UPVG98GL",
+        "name": "Thiago Reis"
+       },
+       "destructionPercent": 63,
+       "stars": 2
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

@@ -1,0 +1,249 @@
+{
+ "state": "preparation",
+ "teamSize": 15,
+ "preparationStartTime": "20270101T213513.000Z",
+ "startTime": "20270102T213435.000Z",
+ "endTime": "20270103T213435.000Z",
+ "clan": {
+  "tag": "#VYUYRPP",
+  "name": "Kunkle Clan",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/kku8QYnkTU4Oz8sp1crghI1AWyue5xueoMcB5X5gXtw.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/kku8QYnkTU4Oz8sp1crghI1AWyue5xueoMcB5X5gXtw.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/kku8QYnkTU4Oz8sp1crghI1AWyue5xueoMcB5X5gXtw.png"
+  },
+  "clanLevel": 23,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0.0,
+  "members": [
+   {
+    "tag": "#PY8UQRQY0",
+    "name": "Dobin",
+    "townhallLevel": 15,
+    "mapPosition": 20,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#PGCLQUR",
+    "name": "Chapdog50",
+    "townhallLevel": 17,
+    "mapPosition": 8,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GGUVQCYY",
+    "name": "ANDREW",
+    "townhallLevel": 19,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GGL02CV9",
+    "name": "#{A-a-ron}#_2_3",
+    "townhallLevel": 19,
+    "mapPosition": 4,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2802C0YVY",
+    "name": "Amerikrianian",
+    "townhallLevel": 19,
+    "mapPosition": 3,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#8CPYL8V8",
+    "name": "Kratos",
+    "townhallLevel": 18,
+    "mapPosition": 6,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#298J0RUVP",
+    "name": "gnomar",
+    "townhallLevel": 17,
+    "mapPosition": 9,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#8020UPJR",
+    "name": "$(A_DOG)$\"!12!\"",
+    "townhallLevel": 19,
+    "mapPosition": 5,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#Y0JL8Q0PQ",
+    "name": "Dan",
+    "townhallLevel": 15,
+    "mapPosition": 18,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#Y0VLV0JY",
+    "name": "big ed",
+    "townhallLevel": 18,
+    "mapPosition": 7,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GV0PV928",
+    "name": "XGN Gucci Flops",
+    "townhallLevel": 16,
+    "mapPosition": 12,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#CPPYLJP",
+    "name": "sammy",
+    "townhallLevel": 15,
+    "mapPosition": 15,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#88QUGR028",
+    "name": "The Great Warri",
+    "townhallLevel": 19,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#JJGL800P",
+    "name": "David_baller",
+    "townhallLevel": 17,
+    "mapPosition": 11,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#8L20RRR9Q",
+    "name": "Tolik05.06",
+    "townhallLevel": 17,
+    "mapPosition": 10,
+    "opponentAttacks": 0
+   }
+  ]
+ },
+ "opponent": {
+  "tag": "#2LC98PQQR",
+  "name": "IRAN",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/n5m5V2HNlXlJrOeg3oqB5q5k0sGugumW5mHe7iQaazw.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/n5m5V2HNlXlJrOeg3oqB5q5k0sGugumW5mHe7iQaazw.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/n5m5V2HNlXlJrOeg3oqB5q5k0sGugumW5mHe7iQaazw.png"
+  },
+  "clanLevel": 21,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0.0,
+  "members": [
+   {
+    "tag": "#8RVRU0VUG",
+    "name": "ⓣⓘⓣⓐⓝツ",
+    "townhallLevel": 18,
+    "mapPosition": 8,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#YR2RCGLLC",
+    "name": "reza",
+    "townhallLevel": 19,
+    "mapPosition": 3,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#G9PGCGQVR",
+    "name": "Alex Ferguson",
+    "townhallLevel": 16,
+    "mapPosition": 20,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2L0PPYPU9",
+    "name": "ll._.شاهوك._.ll",
+    "townhallLevel": 18,
+    "mapPosition": 9,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#8Y82L8YJP",
+    "name": "منیر اکبر",
+    "townhallLevel": 17,
+    "mapPosition": 11,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#8GPVGU9YR",
+    "name": "⚡️b-a-h-m-a-n⚡️",
+    "townhallLevel": 16,
+    "mapPosition": 18,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2Q0UR998L",
+    "name": "_/\\/\\fri/\\/\\_",
+    "townhallLevel": 17,
+    "mapPosition": 15,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2GP2RJVC2",
+    "name": "s.e",
+    "townhallLevel": 18,
+    "mapPosition": 4,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#LJY8J8P2U",
+    "name": "⚡TIGER SISTAN⚡",
+    "townhallLevel": 19,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GGPP8R8C",
+    "name": "Killer",
+    "townhallLevel": 19,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#8GP0VQPL2",
+    "name": "WoLF",
+    "townhallLevel": 16,
+    "mapPosition": 24,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#Q0QLGRPP8",
+    "name": "☆ابو عزرائیل ☆",
+    "townhallLevel": 17,
+    "mapPosition": 12,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#8PY82009R",
+    "name": "بهمن",
+    "townhallLevel": 18,
+    "mapPosition": 5,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#LPGPURQPJ",
+    "name": "man united",
+    "townhallLevel": 18,
+    "mapPosition": 6,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#LPU8J9QGL",
+    "name": "silas",
+    "townhallLevel": 17,
+    "mapPosition": 13,
+    "opponentAttacks": 0
+   }
+  ]
+ },
+ "warStartTime": "20270102T213435.000Z",
+ "warTag": "#8JYCGLRUL"
+}
