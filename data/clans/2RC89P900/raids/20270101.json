@@ -2,13 +2,21 @@
  "state": "ongoing",
  "startTime": "20270101T070000.000Z",
  "endTime": "20270104T070000.000Z",
- "capitalTotalLoot": 115139,
+ "capitalTotalLoot": 117024,
  "raidsCompleted": 7,
- "totalAttacks": 72,
- "enemyDistrictsDestroyed": 26,
+ "totalAttacks": 74,
+ "enemyDistrictsDestroyed": 27,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
+  {
+   "tag": "#C0J8QL0R",
+   "name": "nuja",
+   "attacks": 2,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 1885
+  },
   {
    "tag": "#CYRJUYL8",
    "name": "Deal With It",
@@ -996,9 +1004,9 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/ZzYpRe7tYGsbWVgRrQP1j3f73Bgw85o573bDiXB_JWQ.png"
     }
    },
-   "attackCount": 8,
+   "attackCount": 10,
    "districtCount": 4,
-   "districtsDestroyed": 2,
+   "districtsDestroyed": 3,
    "districts": [
     {
      "id": 70000000,
@@ -1013,11 +1021,27 @@
      "id": 70000001,
      "name": "Barbarian Camp",
      "districtHallLevel": 2,
-     "destructionPercent": 71,
-     "stars": 2,
-     "attackCount": 2,
-     "totalLooted": 2500,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 4,
+     "totalLooted": 4385,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#C0J8QL0R",
+        "name": "nuja"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#C0J8QL0R",
+        "name": "nuja"
+       },
+       "destructionPercent": 86,
+       "stars": 2
+      },
       {
        "attacker": {
         "tag": "#CYRJUYL8",

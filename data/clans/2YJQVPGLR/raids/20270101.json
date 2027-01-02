@@ -2,10 +2,10 @@
  "state": "ongoing",
  "startTime": "20270101T070000.000Z",
  "endTime": "20270104T070000.000Z",
- "capitalTotalLoot": 200718,
+ "capitalTotalLoot": 215299,
  "raidsCompleted": 2,
- "totalAttacks": 50,
- "enemyDistrictsDestroyed": 18,
+ "totalAttacks": 53,
+ "enemyDistrictsDestroyed": 19,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
@@ -20,10 +20,10 @@
   {
    "tag": "#L9PVP880Y",
    "name": "Nemo",
-   "attacks": 3,
+   "attacks": 6,
    "attackLimit": 5,
    "bonusAttackLimit": 1,
-   "capitalResourcesLooted": 14392
+   "capitalResourcesLooted": 28973
   },
   {
    "tag": "#GG9VVRUJ0",
@@ -734,9 +734,9 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/I8gAATsHLACQSQptqq-I99Og2gFNr1cD27hDy5wl_B8.png"
     }
    },
-   "attackCount": 0,
+   "attackCount": 3,
    "districtCount": 9,
-   "districtsDestroyed": 0,
+   "districtsDestroyed": 1,
    "districts": [
     {
      "id": 70000000,
@@ -760,10 +760,20 @@
      "id": 70000002,
      "name": "Wizard Valley",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 67,
+     "stars": 1,
+     "attackCount": 1,
+     "totalLooted": 4835,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#L9PVP880Y",
+        "name": "Nemo"
+       },
+       "destructionPercent": 67,
+       "stars": 1
+      }
+     ]
     },
     {
      "id": 70000003,
@@ -805,10 +815,28 @@
      "id": 70000007,
      "name": "Skeleton Park",
      "districtHallLevel": 4,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 2,
+     "totalLooted": 9746,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#L9PVP880Y",
+        "name": "Nemo"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#L9PVP880Y",
+        "name": "Nemo"
+       },
+       "destructionPercent": 58,
+       "stars": 2
+      }
+     ]
     },
     {
      "id": 70000008,
@@ -834,18 +862,36 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/3tugyMrwymXiLz9ybrvDdR7qC_QpoH4hMWXXOHfEZEk.png"
     }
    },
-   "attackCount": 16,
+   "attackCount": 26,
    "districtCount": 9,
-   "districtsDestroyed": 6,
+   "districtsDestroyed": 8,
    "districts": [
     {
      "id": 70000000,
      "name": "Capital Peak",
      "districtHallLevel": 10,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 74,
+     "stars": 2,
+     "attackCount": 2,
+     "totalLooted": 8590,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#RY2GPR9V",
+        "name": "Clyde"
+       },
+       "destructionPercent": 74,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#RY2GPR9V",
+        "name": "Clyde"
+       },
+       "destructionPercent": 55,
+       "stars": 1
+      }
+     ]
     },
     {
      "id": 70000001,
@@ -886,10 +932,36 @@
      "id": 70000002,
      "name": "Wizard Valley",
      "districtHallLevel": 5,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 10628,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#RY2GPR9V",
+        "name": "Clyde"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#RY2GPR9V",
+        "name": "Clyde"
+       },
+       "destructionPercent": 84,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#RY2GPR9V",
+        "name": "Clyde"
+       },
+       "destructionPercent": 66,
+       "stars": 2
+      }
+     ]
     },
     {
      "id": 70000003,
@@ -949,11 +1021,51 @@
      "id": 70000005,
      "name": "Dragon Cliffs",
      "districtHallLevel": 5,
-     "destructionPercent": 29,
-     "stars": 0,
-     "attackCount": 1,
-     "totalLooted": 2585,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 6,
+     "totalLooted": 11698,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#8JPYLUVUQ",
+        "name": "FACTOR X"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#8JPYLUVUQ",
+        "name": "FACTOR X"
+       },
+       "destructionPercent": 99,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#8JPYLUVUQ",
+        "name": "FACTOR X"
+       },
+       "destructionPercent": 89,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#8JPYLUVUQ",
+        "name": "FACTOR X"
+       },
+       "destructionPercent": 67,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#8JPYLUVUQ",
+        "name": "FACTOR X"
+       },
+       "destructionPercent": 50,
+       "stars": 1
+      },
       {
        "attacker": {
         "tag": "#8RJQYJGC9",
