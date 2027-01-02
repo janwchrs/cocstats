@@ -2,13 +2,21 @@
  "state": "ongoing",
  "startTime": "20270101T070000.000Z",
  "endTime": "20270104T070000.000Z",
- "capitalTotalLoot": 107460,
+ "capitalTotalLoot": 115139,
  "raidsCompleted": 7,
- "totalAttacks": 66,
- "enemyDistrictsDestroyed": 24,
+ "totalAttacks": 72,
+ "enemyDistrictsDestroyed": 26,
  "offensiveReward": 0,
  "defensiveReward": 0,
  "members": [
+  {
+   "tag": "#CYRJUYL8",
+   "name": "Deal With It",
+   "attacks": 6,
+   "attackLimit": 5,
+   "bonusAttackLimit": 1,
+   "capitalResourcesLooted": 7679
+  },
   {
    "tag": "#PYLVC9J8",
    "name": "Marco",
@@ -988,9 +996,9 @@
      "medium": "https://api-assets.clashofclans.com/badges/200/ZzYpRe7tYGsbWVgRrQP1j3f73Bgw85o573bDiXB_JWQ.png"
     }
    },
-   "attackCount": 2,
+   "attackCount": 8,
    "districtCount": 4,
-   "districtsDestroyed": 0,
+   "districtsDestroyed": 2,
    "districts": [
     {
      "id": 70000000,
@@ -1005,29 +1013,81 @@
      "id": 70000001,
      "name": "Barbarian Camp",
      "districtHallLevel": 2,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 71,
+     "stars": 2,
+     "attackCount": 2,
+     "totalLooted": 2500,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#CYRJUYL8",
+        "name": "Deal With It"
+       },
+       "destructionPercent": 71,
+       "stars": 2
+      },
+      {
+       "attacker": {
+        "tag": "#CYRJUYL8",
+        "name": "Deal With It"
+       },
+       "destructionPercent": 23,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000002,
      "name": "Wizard Valley",
      "districtHallLevel": 2,
-     "destructionPercent": 0,
-     "stars": 0,
-     "attackCount": 0,
-     "totalLooted": 0
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 4659,
+     "attacks": [
+      {
+       "attacker": {
+        "tag": "#CYRJUYL8",
+        "name": "Deal With It"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
+      {
+       "attacker": {
+        "tag": "#CYRJUYL8",
+        "name": "Deal With It"
+       },
+       "destructionPercent": 53,
+       "stars": 1
+      },
+      {
+       "attacker": {
+        "tag": "#CYRJUYL8",
+        "name": "Deal With It"
+       },
+       "destructionPercent": 28,
+       "stars": 0
+      }
+     ]
     },
     {
      "id": 70000003,
      "name": "Balloon Lagoon",
      "districtHallLevel": 1,
-     "destructionPercent": 98,
-     "stars": 2,
-     "attackCount": 2,
-     "totalLooted": 4130,
+     "destructionPercent": 100,
+     "stars": 3,
+     "attackCount": 3,
+     "totalLooted": 4650,
      "attacks": [
+      {
+       "attacker": {
+        "tag": "#CYRJUYL8",
+        "name": "Deal With It"
+       },
+       "destructionPercent": 100,
+       "stars": 3
+      },
       {
        "attacker": {
         "tag": "#RP2URVC2V",

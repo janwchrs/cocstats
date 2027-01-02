@@ -159,13 +159,6 @@
     "opponentAttacks": 0
    },
    {
-    "tag": "#Y200JJJ88",
-    "name": "Samu435",
-    "townhallLevel": 16,
-    "mapPosition": 19,
-    "opponentAttacks": 0
-   },
-   {
     "tag": "#L9PVP880Y",
     "name": "Nemo",
     "townhallLevel": 18,
@@ -184,6 +177,20 @@
     "name": "LordGünther",
     "townhallLevel": 19,
     "mapPosition": 5,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#9J9JRGRG8",
+    "name": "Ghost Winner",
+    "townhallLevel": 19,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#Q8Y90JLRP",
+    "name": "ANUBIS",
+    "townhallLevel": 16,
+    "mapPosition": 20,
     "opponentAttacks": 0
    },
    {
@@ -212,13 +219,6 @@
     "name": "TSCHASDIN",
     "townhallLevel": 19,
     "mapPosition": 4,
-    "opponentAttacks": 0
-   },
-   {
-    "tag": "#PLGQUCGLJ",
-    "name": "jajaja",
-    "townhallLevel": 17,
-    "mapPosition": 16,
     "opponentAttacks": 0
    },
    {
