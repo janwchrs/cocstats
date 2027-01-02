@@ -73,10 +73,10 @@
   {
    "name": "Nice and Tidy",
    "stars": 2,
-   "value": 421,
+   "value": 422,
    "target": 500,
    "info": "Remove 500 obstacles (trees, rocks, bushes)",
-   "completionInfo": "Total obstacles removed: 421",
+   "completionInfo": "Total obstacles removed: 422",
    "village": "home"
   },
   {
@@ -361,10 +361,10 @@
   {
    "name": "Well Seasoned",
    "stars": 2,
-   "value": 18040,
+   "value": 18080,
    "target": 50000,
    "info": "Earn 50000 points in Season Challenges",
-   "completionInfo": "Total Season Challenges points: 18040",
+   "completionInfo": "Total Season Challenges points: 18080",
    "village": "home"
   },
   {

@@ -255,7 +255,7 @@
    "name": "TSCHASDIN",
    "role": "admin",
    "townHallLevel": 19,
-   "expLevel": 215,
+   "expLevel": 216,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -272,7 +272,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png"
     }
    },
-   "trophies": 583,
+   "trophies": 703,
    "builderBaseTrophies": 3082,
    "clanRank": 5,
    "previousClanRank": 5,

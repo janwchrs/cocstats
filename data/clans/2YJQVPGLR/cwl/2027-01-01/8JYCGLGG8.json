@@ -138,10 +138,10 @@
   "destructionPercentage": 0.0,
   "members": [
    {
-    "tag": "#QYU8892VP",
-    "name": "فرهاد",
-    "townhallLevel": 19,
-    "mapPosition": 6,
+    "tag": "#9RCRY2Y0Q",
+    "name": "شهنوازے",
+    "townhallLevel": 18,
+    "mapPosition": 15,
     "opponentAttacks": 0
    },
    {
@@ -149,13 +149,6 @@
     "name": "((destroy))",
     "townhallLevel": 18,
     "mapPosition": 7,
-    "opponentAttacks": 0
-   },
-   {
-    "tag": "#GQQLL8CLL",
-    "name": "❤️Aisel❤️",
-    "townhallLevel": 16,
-    "mapPosition": 24,
     "opponentAttacks": 0
    },
    {
@@ -180,13 +173,6 @@
     "opponentAttacks": 0
    },
    {
-    "tag": "#2YQLVY908",
-    "name": "Sh@d0W_F!nd",
-    "townhallLevel": 16,
-    "mapPosition": 25,
-    "opponentAttacks": 0
-   },
-   {
     "tag": "#22Y9JUJC",
     "name": "ShadowFiend^_^",
     "townhallLevel": 18,
@@ -194,10 +180,24 @@
     "opponentAttacks": 0
    },
    {
+    "tag": "#88L8VVLY2",
+    "name": "علیرضا",
+    "townhallLevel": 17,
+    "mapPosition": 17,
+    "opponentAttacks": 0
+   },
+   {
     "tag": "#G8JL8092V",
     "name": "❣️ali❣️",
     "townhallLevel": 19,
     "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#R08JJ0P8",
+    "name": "khan0098",
+    "townhallLevel": 17,
+    "mapPosition": 26,
     "opponentAttacks": 0
    },
    {

@@ -392,7 +392,7 @@
    "name": "Werner",
    "role": "member",
    "townHallLevel": 11,
-   "expLevel": 105,
+   "expLevel": 106,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -833,7 +833,7 @@
      "large": "https://api-assets.clashofclans.com/leaguetiers/326/7Alm6gwA1lYoRn5m8vrXAfbTKIK2fFU7OxfYhYwWJYM.png"
     }
    },
-   "trophies": 109,
+   "trophies": 149,
    "builderBaseTrophies": 2025,
    "clanRank": 16,
    "previousClanRank": 16,
@@ -955,7 +955,7 @@
    "name": "Gene",
    "role": "member",
    "townHallLevel": 8,
-   "expLevel": 45,
+   "expLevel": 46,
    "league": {
     "id": 29000000,
     "name": "Unranked",
@@ -1233,7 +1233,7 @@
    "name": "Mikelklops",
    "role": "member",
    "townHallLevel": 8,
-   "expLevel": 40,
+   "expLevel": 41,
    "league": {
     "id": 29000000,
     "name": "Unranked",

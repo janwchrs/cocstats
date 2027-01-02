@@ -18,13 +18,6 @@
   "destructionPercentage": 0.0,
   "members": [
    {
-    "tag": "#PY8UQRQY0",
-    "name": "Dobin",
-    "townhallLevel": 15,
-    "mapPosition": 20,
-    "opponentAttacks": 0
-   },
-   {
     "tag": "#PGCLQUR",
     "name": "Chapdog50",
     "townhallLevel": 17,
@@ -36,6 +29,20 @@
     "name": "ANDREW",
     "townhallLevel": 19,
     "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#G9YVQP0CR",
+    "name": "ImVyb",
+    "townhallLevel": 14,
+    "mapPosition": 22,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#2CPQ82V9",
+    "name": "super dad",
+    "townhallLevel": 17,
+    "mapPosition": 16,
     "opponentAttacks": 0
    },
    {
@@ -74,13 +81,6 @@
     "opponentAttacks": 0
    },
    {
-    "tag": "#Y0JL8Q0PQ",
-    "name": "Dan",
-    "townhallLevel": 15,
-    "mapPosition": 18,
-    "opponentAttacks": 0
-   },
-   {
     "tag": "#Y0VLV0JY",
     "name": "big ed",
     "townhallLevel": 18,
@@ -95,17 +95,17 @@
     "opponentAttacks": 0
    },
    {
-    "tag": "#CPPYLJP",
-    "name": "sammy",
-    "townhallLevel": 15,
-    "mapPosition": 15,
-    "opponentAttacks": 0
-   },
-   {
     "tag": "#88QUGR028",
     "name": "The Great Warri",
     "townhallLevel": 19,
     "mapPosition": 2,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#9U0CJ9LYV",
+    "name": "K9DOKI",
+    "townhallLevel": 16,
+    "mapPosition": 17,
     "opponentAttacks": 0
    },
    {

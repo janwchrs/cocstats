@@ -18,6 +18,13 @@
   "destructionPercentage": 0.0,
   "members": [
    {
+    "tag": "#PRY9CUVLR",
+    "name": "KING THE WOLF",
+    "townhallLevel": 16,
+    "mapPosition": 25,
+    "opponentAttacks": 0
+   },
+   {
     "tag": "#8L8GLRURP",
     "name": "Ângela♣️",
     "townhallLevel": 18,
@@ -67,10 +74,10 @@
     "opponentAttacks": 0
    },
    {
-    "tag": "#9LQJVURL2",
-    "name": "Kaos",
+    "tag": "#8R9V2GCL",
+    "name": "Eddy",
     "townhallLevel": 19,
-    "mapPosition": 9,
+    "mapPosition": 7,
     "opponentAttacks": 0
    },
    {
@@ -102,10 +109,10 @@
     "opponentAttacks": 0
    },
    {
-    "tag": "#G2R0L0V9U",
-    "name": "cah",
-    "townhallLevel": 18,
-    "mapPosition": 17,
+    "tag": "#2PPVRRUUQ",
+    "name": "lt",
+    "townhallLevel": 17,
+    "mapPosition": 22,
     "opponentAttacks": 0
    },
    {
@@ -113,13 +120,6 @@
     "name": "⚡️Anderson⚡️",
     "townhallLevel": 17,
     "mapPosition": 23,
-    "opponentAttacks": 0
-   },
-   {
-    "tag": "#RG2U0QJ",
-    "name": "J3FInNHO",
-    "townhallLevel": 17,
-    "mapPosition": 20,
     "opponentAttacks": 0
    }
   ]

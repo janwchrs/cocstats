@@ -18,24 +18,10 @@
   "destructionPercentage": 0.0,
   "members": [
    {
-    "tag": "#LLLPY8LUP",
-    "name": "Jose Manuel B",
-    "townhallLevel": 18,
-    "mapPosition": 18,
-    "opponentAttacks": 0
-   },
-   {
     "tag": "#2YJ08GYYV",
     "name": "mr_troll_15",
     "townhallLevel": 18,
     "mapPosition": 15,
-    "opponentAttacks": 0
-   },
-   {
-    "tag": "#QGL0R22Y",
-    "name": "Javitito",
-    "townhallLevel": 19,
-    "mapPosition": 11,
     "opponentAttacks": 0
    },
    {
@@ -53,10 +39,17 @@
     "opponentAttacks": 0
    },
    {
-    "tag": "#QJRYPCU98",
-    "name": "Why always me",
+    "tag": "#8YY9JRPJL",
+    "name": "Ghost Rider",
+    "townhallLevel": 16,
+    "mapPosition": 23,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#GGRUGGV9L",
+    "name": "luciser",
     "townhallLevel": 19,
-    "mapPosition": 8,
+    "mapPosition": 7,
     "opponentAttacks": 0
    },
    {
@@ -92,6 +85,13 @@
     "name": "yoshimura",
     "townhallLevel": 19,
     "mapPosition": 3,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#YJQGPUC9J",
+    "name": "SEKY",
+    "townhallLevel": 17,
+    "mapPosition": 19,
     "opponentAttacks": 0
    },
    {
